@@ -44,8 +44,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "365 Data Centers NJ: Carlstadt (410 Commerce Blvd, ex-Sungard AVS acquired Nov 2022; 8 halls, 200,000+ sq ft; generators 4x2MW + 6x2.5MW at 40 hrs full load) + Bridgewater — in-house Operations & Facilities team (Director of Facilities, site managers; company management pages)."
   },
   {
    "id": 2705,
@@ -66,8 +67,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "365 Data Centers NJ: Carlstadt (410 Commerce Blvd, ex-Sungard AVS acquired Nov 2022; 8 halls, 200,000+ sq ft; generators 4x2MW + 6x2.5MW at 40 hrs full load) + Bridgewater — in-house Operations & Facilities team (Director of Facilities, site managers; company management pages)."
   },
   {
    "id": 2630,
@@ -396,8 +398,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Cologix NJ: NNJ3 Parsippany (200 Webro Rd, 120,000 sq ft, 4.5 MW per Dec 2025 spec sheet) + NNJ2 Cedar Knolls (9 Wing Drive) — 24/7 onsite technicians/NOC, Remote Hands for reboots/cabling/hardware maintenance (operator pages, 2025)."
   },
   {
    "id": 2647,
@@ -418,8 +421,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Cologix NJ: NNJ3 Parsippany (200 Webro Rd, 120,000 sq ft, 4.5 MW per Dec 2025 spec sheet) + NNJ2 Cedar Knolls (9 Wing Drive) — 24/7 onsite technicians/NOC, Remote Hands for reboots/cabling/hardware maintenance (operator pages, 2025)."
   },
   {
    "id": 2660,
@@ -440,8 +444,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Cologix NJ: NNJ3 Parsippany (200 Webro Rd, 120,000 sq ft, 4.5 MW per Dec 2025 spec sheet) + NNJ2 Cedar Knolls (9 Wing Drive) — 24/7 onsite technicians/NOC, Remote Hands for reboots/cabling/hardware maintenance (operator pages, 2025)."
   },
   {
    "id": 2618,
@@ -594,8 +599,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "CoreSite Secaucus (NY1/NY2/NY3, 2 Emerson Lane): operator-staffed 24x7x365 field operations + remote hands (CoreSite pages); ~40 direct employees reported at the Secaucus site (NJBIZ). Night-shift Facilities & DC Operations Manager roles posted for NY2 during 2026."
   },
   {
    "id": 2699,
@@ -616,8 +622,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "CoreSite Secaucus (NY1/NY2/NY3, 2 Emerson Lane): operator-staffed 24x7x365 field operations + remote hands (CoreSite pages); ~40 direct employees reported at the Secaucus site (NJBIZ). Night-shift Facilities & DC Operations Manager roles posted for NY2 during 2026."
   },
   {
    "id": 2700,
@@ -638,8 +645,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "CoreSite Secaucus (NY1/NY2/NY3, 2 Emerson Lane): operator-staffed 24x7x365 field operations + remote hands (CoreSite pages); ~40 direct employees reported at the Secaucus site (NJBIZ). Night-shift Facilities & DC Operations Manager roles posted for NY2 during 2026."
   },
   {
    "id": 2666,
@@ -876,8 +884,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "DataBank NJ: EWR1 Newark (165 Halsey St Suite 500) + EWR2 Piscataway (25 Corporate Place South) — operator pages state facilities staffed 7/24/365 with responsive support engineers; on-site carriers connect to 165 Halsey/60 Hudson."
   },
   {
    "id": 2675,
@@ -898,8 +907,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "DataBank NJ: EWR1 Newark (165 Halsey St Suite 500) + EWR2 Piscataway (25 Corporate Place South) — operator pages state facilities staffed 7/24/365 with responsive support engineers; on-site carriers connect to 165 Halsey/60 Hudson."
   },
   {
    "id": 2614,
