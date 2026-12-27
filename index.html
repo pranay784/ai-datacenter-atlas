@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Data Center Atlas — who builds them, and how</title>
+<meta name="description" content="Interactive atlas of the world's defining AI data centers: operators, capacity, land, general contractors, foundations, envelope, MEP, power, GPU integration, phases and workforce." />
+<link rel="stylesheet" href="styles.css?v=8" />
+</head>
+<body>
+<div class="shell">
+
+  <!-- ======================= SIDEBAR ======================= -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#04121a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.2"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.2"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.2"/>
+          <rect x="14" y="14" width="7" height="7" rx="1.2"/>
+        </svg>
+      </div>
+      <div class="brand-copy">
+        <strong>ATLAS</strong>
+        <span>Data Center Intelligence</span>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Sections">
+      <div class="nav-label">Explore</div>
+      <button class="active" data-view="overview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        Overview <span class="kbd">1</span>
+      </button>
+      <button data-view="campuses">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 21V8l8-4 8 4v13"/><path d="M9 21v-6h6v6"/><path d="M9 11h.01M15 11h.01"/></svg>
+        Campuses <span class="kbd">2</span>
+      </button>
+      <button data-view="states">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2V5z"/><path d="M9 3v16M15 5v16"/></svg>
+        States <span class="kbd">3</span>
+      </button>
+      <button data-view="sites">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 20l-6-2V5l6 2 6-2 6 2v13l-6-2-6 2z"/><circle cx="12" cy="11" r="2.2"/><path d="M12 6.5v1M12 14.5v1"/></svg>
+        Site map <span class="kbd">4</span>
+      </button>
+      <button data-view="nj">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+        New Jersey <span class="kbd">5</span>
+      </button>
+      <button data-view="anatomy">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 6h18M3 12h12M3 18h6"/><circle cx="18" cy="12" r="2"/><circle cx="12" cy="18" r="2"/></svg>
+        Build anatomy <span class="kbd">6</span>
+      </button>
+      <button data-view="supply">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9L12 2z"/><path d="M12 11l8-4.5M12 11v9M12 11L4 6.5"/></svg>
+        Supply chain <span class="kbd">7</span>
+      </button>
+      <button data-view="method">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+        Method &amp; sources <span class="kbd">8</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="scope-card">
+        <b id="sideGw">—</b>
+        <small>gigawatts tracked</small>
+        <div class="scope-line"></div>
+        <div class="scope-meta"><span>Campuses</span><span id="sideCount">—</span></div>
+        <div class="scope-meta"><span>Countries</span><span id="sideCountries">—</span></div>
+        <div class="scope-meta"><span>Confidence</span><span>mixed</span></div>
+      </div>
+      <div class="scope-meta"><span>Research cut</span><span>Nov 2026</span></div>
+    </div>
+  </aside>
+
+  <!-- ======================= MAIN ======================= -->
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow" id="eyebrow">The build-out, decoded</div>
+        <h1 id="pageTitle">Who actually builds an AI data center</h1>
+        <p class="page-sub" id="pageSub">The land, the concrete, the walls, the switchgear and the GPUs — mapped across the world's defining AI campuses.</p>
+      </div>
+      <div class="top-actions">
+        <div class="live-pill"><i></i> Independent research · Nov 2026</div>
+        <button class="btn" id="exportBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 21h16"/></svg>
+          Export CSV
+        </button>
+      </div>
+    </header>
+
+    <!-- ============ OVERVIEW ============ -->
+    <section class="section active" id="view-overview">
+      <div class="grid kpis" id="kpiGrid"></div>
+
+      <div class="grid cols-2-1">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Capacity by operator</div><div class="card-sub">Announced or built gigawatts, across tracked campuses</div></div>
+            <div class="card-tag">GW</div>
+          </div>
+          <div class="bars" id="opBars"></div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Delivery status</div><div class="card-sub">Share of tracked capacity</div></div>
+          </div>
+          <div class="donut-wrap" id="statusDonut"></div>
+        </div>
+      </div>
+
+      <div class="grid cols-2-1 mt">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">When the gigawatts land</div><div class="card-sub">Construction start → energisation, tracked projects</div></div>
+            <div class="card-tag">2024–2027</div>
+          </div>
+          <div id="timeline"></div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">What they serve</div><div class="card-sub">Primary workload mix by campus count</div></div>
+          </div>
+          <div class="bars" id="workloadBars"></div>
+        </div>
+      </div>
+
+      <div class="grid cols-3-2 mt">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Capacity vs. construction workforce</div><div class="card-sub">Peak on-site headcount, bubble size = announced capex</div></div>
+          </div>
+          <div id="scatter"></div>
+          <div class="scatter-legend">
+            <span><i style="background:#38bdf8"></i> Operational</span>
+            <span><i style="background:#22d3ee"></i> Expanding</span>
+            <span><i style="background:#fbbf24"></i> Under construction</span>
+            <span><i style="background:#64748b"></i> Planned</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Regional concentration</div><div class="card-sub">Tracked capacity by region</div></div>
+          </div>
+          <div class="bars" id="regionBars"></div>
+          <div class="note" style="margin-top:16px">The United States still holds roughly three-quarters of tracked AI capacity. The fastest growth is in Texas, the Middle East and India.</div>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head">
+          <div><div class="card-title">The build, in ten phases</div><div class="card-sub">Every campus follows the same arc — only the speed changes</div></div>
+          <div class="card-tag">Typical 1 GW campus</div>
+        </div>
+        <div id="phaseStrip"></div>
+      </div>
+    </section>
+
+    <!-- ============ CAMPUSES ============ -->
+    <section class="section" id="view-campuses">
+      <div class="filters">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="q" type="search" placeholder="Search campus, operator, city, contractor, chip…" autocomplete="off" />
+        </div>
+        <div id="regionChips" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+        <select id="statusSel" class="chip" aria-label="Filter by status">
+          <option value="">All statuses</option>
+          <option>Operational</option>
+          <option>Expanding</option>
+          <option>Under construction</option>
+          <option>Planned</option>
+        </select>
+        <select id="workloadSel" class="chip" aria-label="Filter by workload">
+          <option value="">All workloads</option>
+          <option>AI training</option>
+          <option>AI inference</option>
+          <option>Cloud</option>
+          <option>Colocation</option>
+        </select>
+        <div class="table-meta" id="tableMeta"></div>
+      </div>
+      <div class="table-wrap">
+        <table id="campusTable">
+          <thead>
+            <tr>
+              <th data-sort="name">Campus <span class="arrow">▲</span></th>
+              <th data-sort="operator">Operator <span class="arrow">▲</span></th>
+              <th data-sort="region">Where <span class="arrow">▲</span></th>
+              <th data-sort="mw">Capacity <span class="arrow">▲</span></th>
+              <th data-sort="inv">Capex <span class="arrow">▲</span></th>
+              <th data-sort="status">Status <span class="arrow">▲</span></th>
+              <th data-sort="online">Online <span class="arrow">▲</span></th>
+              <th>General contractor</th>
+              <th data-sort="peak">Peak crew <span class="arrow">▲</span></th>
+              <th>Workload</th>
+            </tr>
+          </thead>
+          <tbody id="campusBody"></tbody>
+        </table>
+      </div>
+      <div class="footer-note">
+        <span>Click any row for the full build anatomy, trade packages, phase model and sources.</span>
+        <span>Contractor detail is frequently confidential — confidence is marked per field.</span>
+      </div>
+    </section>
+
+    <!-- ============ STATES ============ -->
+    <section class="section" id="view-states">
+      <p class="page-intro">
+        State-level view of the US build-out. Every jurisdiction is covered, but the two numbers below measure <b>different things</b>: the operating estate is derived from electricity consumption, while the pipeline counts building-level projects. They are not additive.
+      </p>
+
+      <div class="stat-strip" id="stateStats"></div>
+
+      <div class="grid cols-2-1 mt">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Estimated IT load by state</div><div class="card-sub">Derived from annual data-center electricity consumption</div></div>
+            <div class="map-head-right">
+              <div class="map-toggle" id="mapToggle" role="group" aria-label="Map style">
+                <button class="active" data-map="geo">Map</button>
+                <button data-map="grid">Grid</button>
+              </div>
+              <div class="card-tag" id="stateFormulaTag">MW ≈ TWh × 175.4</div>
+            </div>
+          </div>
+          <div class="map-readout" id="mapReadout">Hover or focus a state — click to open its profile</div>
+          <div class="state-map" id="stateMap" role="group" aria-label="US state map"></div>
+          <div class="map-legend" id="stateLegend"></div>
+          <div class="note" style="margin-top:14px">
+            A true Albers USA projection, colour = estimated nameplate IT load. Small states carry clickable markers. Click any state for its construction profile, grid operator, incentives and flagship campuses.
+            <button class="linkbtn" id="toSites">See exact site locations →</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Top states</div><div class="card-sub">By estimated operating IT load</div></div>
+            <div class="card-tag">GW</div>
+          </div>
+          <div class="bars" id="stateTop"></div>
+        </div>
+      </div>
+
+      <div class="grid cols-2-1 mt">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Pipeline concentration</div><div class="card-sub">Building-level projects, operating + under construction + planned</div></div>
+            <div class="card-tag">Cleanview</div>
+          </div>
+          <div class="bars" id="statePipeline"></div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Tier mix</div><div class="card-sub">Jurisdictions by market maturity</div></div>
+          </div>
+          <div id="stateTierMix"></div>
+          <div class="note" style="margin-top:14px">
+            <b>Tier 1</b> carries gigawatt-scale AI construction today. <b>Tier 2</b> is scaling fast. <b>Tier 3</b> is emerging or specialised. <b>Tier 4</b> is nascent — real facilities, but no AI-scale campus yet.
+          </div>
+        </div>
+      </div>
+
+      <div class="filters mt">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="stateQ" type="search" placeholder="Search state, operator, utility, contractor…" autocomplete="off" />
+        </div>
+        <select id="stateTierSel" class="chip" aria-label="Filter by tier">
+          <option value="">All tiers</option>
+          <option value="1">Tier 1 — gigawatt markets</option>
+          <option value="2">Tier 2 — scaling</option>
+          <option value="3">Tier 3 — emerging</option>
+          <option value="4">Tier 4 — nascent</option>
+        </select>
+        <div class="table-meta" id="stateMeta"></div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="stateTable">
+          <thead>
+            <tr>
+              <th data-ssort="name">State <span class="arrow">▲</span></th>
+              <th data-ssort="tier">Tier <span class="arrow">▲</span></th>
+              <th data-ssort="mw">Est. load <span class="arrow">▲</span></th>
+              <th data-ssort="facilities">Facilities <span class="arrow">▲</span></th>
+              <th data-ssort="projects">Pipeline <span class="arrow">▲</span></th>
+              <th>Grid / utility</th>
+              <th>Water risk</th>
+              <th>Key constraint</th>
+            </tr>
+          </thead>
+          <tbody id="stateBody"></tbody>
+        </table>
+      </div>
+      <div class="footer-note">
+        <span>Estimated load is a derived figure, not a metered or contracted capacity number.</span>
+        <span>Tier assignment is editorial, based on tracked gigawatt-scale activity.</span>
+      </div>
+    </section>
+
+    <!-- ============ SITE MAP ============ -->
+    <section class="section" id="view-sites">
+      <p class="page-intro">
+        Every site we can place, plotted at its real coordinates. The national layer shows the tracked US campuses; the New Jersey layer drops into the ten named projects behind the state dossier. Pin size is announced MW and every pin carries a precision label, because a municipality centroid is not a parcel.
+      </p>
+
+      <div class="card">
+        <div class="card-head">
+          <div><div class="card-title" id="siteMapTitle">Tracked US campuses</div><div class="card-sub" id="siteMapSub">Site or municipality coordinates, projected onto the Albers USA canvas</div></div>
+          <div class="map-head-right">
+            <div class="map-toggle" id="siteLayer" role="group" aria-label="Map layer">
+              <button class="active" data-layer="us">United States</button>
+              <button data-layer="nj">New Jersey</button>
+              <button data-layer="njall">NJ · all facilities</button>
+            </div>
+            <div class="card-tag" id="siteCount">25 sites</div>
+          </div>
+        </div>
+        <div class="map-readout" id="siteReadout">Hover or focus a pin for its site, operator and coordinates</div>
+        <div class="sites-map" id="sitesMap" role="group" aria-label="Map of tracked data centers"></div>
+        <div class="map-legend" id="siteLegend"></div>
+      </div>
+
+      <div class="grid cols-2-1 mt">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title" id="siteListTitle">Tracked US campuses</div><div class="card-sub" id="siteListSub">Sorted by announced load · click a row for the full build record</div></div>
+            <div class="table-meta" id="siteMeta"></div>
+          </div>
+          <div class="table-wrap">
+            <table id="siteTable">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Site</th>
+                  <th>Operator</th>
+                  <th>City / location</th>
+                  <th>MW</th>
+                  <th>Status</th>
+                  <th>Coordinates (WGS84)</th>
+                  <th>Precision</th>
+                </tr>
+              </thead>
+              <tbody id="siteBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">How to read a pin</div><div class="card-sub">Precision is part of the data</div></div>
+          </div>
+          <div class="precision-list" id="sitePrecision"></div>
+          <div id="siteDetail"></div>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        <span>Only named, researched sites are plotted. State facility counts (thousands of buildings) are not individually located.</span>
+        <span>Coordinates are WGS84 decimal degrees; pins are not survey markers.</span>
+        <span>Every coordinate is a Maps link — check the precision label before treating it as a parcel location.</span>
+      </div>
+    </section>
+
+    <!-- ============ NEW JERSEY ============ -->
+    <section class="section" id="view-nj">
+      <p class="page-intro" id="njIntro"></p>
+
+      <div class="stat-strip" id="njStats"></div>
+
+      <div class="grid cols-2-1 mt">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Six counts, six different answers</div><div class="card-sub">New Jersey's facility number depends entirely on what you count</div></div>
+            <div class="card-tag">Definitions</div>
+          </div>
+          <div class="table-wrap" style="max-height:none">
+            <table class="roles-table">
+              <thead><tr><th>Source</th><th>Count</th><th>What it measures</th><th>Cut</th></tr></thead>
+              <tbody id="njCounts"></tbody>
+            </table>
+          </div>
+          <div class="note" style="margin-top:12px">
+            The atlas uses <b>128</b> for the facility column and <b>28</b> for building-level pipeline. They are different denominators and are never summed.
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Why the market looks like this</div><div class="card-sub">Three structural facts</div></div>
+          </div>
+          <div id="njThesis" class="nj-thesis"></div>
+        </div>
+      </div>
+
+      <div class="grid cols-2-1 mt">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">County by county</div><div class="card-sub">Facilities and disclosed nameplate MW, where published</div></div>
+            <div class="card-tag">16 counties</div>
+          </div>
+          <div class="table-wrap" style="max-height:520px">
+            <table class="roles-table">
+              <thead><tr><th>County</th><th>Facilities</th><th>MW</th><th>What is there</th></tr></thead>
+              <tbody id="njCounties"></tbody>
+            </table>
+          </div>
+          <div class="footer-note" style="margin-top:12px">
+            <span>MW is disclosed nameplate for operating and pipeline sites, not IT load. Blank = not published.</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Where the megawatts sit</div><div class="card-sub">Disclosed MW by county</div></div>
+            <div class="card-tag">MW</div>
+          </div>
+          <div class="bars" id="njCountyBars"></div>
+          <div class="note" style="margin-top:14px">
+            Cumberland and Union are small by facility count and enormous by load. Hudson and Middlesex are the opposite: many buildings, lower average density.
+          </div>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head">
+          <div><div class="card-title">The full lifecycle, phase by phase</div><div class="card-sub">Who is in the room at each stage, and what is different in New Jersey</div></div>
+          <div class="card-tag">10 phases</div>
+        </div>
+        <div id="njLifecycle" class="nj-lifecycle"></div>
+        <div class="conf-legend">
+          <span><span class="dot v"></span>Verified - named party or primary disclosure</span>
+          <span><span class="dot r"></span>Reported - credible trade reporting, not confirmed by all parties</span>
+          <span><span class="dot m"></span>Modelled - atlas inference from the standard phase pattern</span>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head">
+          <div><div class="card-title">Named projects</div><div class="card-sub">The sites that carry the state's AI load - and who is actually building them</div></div>
+          <div class="card-tag">10 projects</div>
+        </div>
+        <div class="table-wrap" style="max-height:640px">
+          <table class="roles-table nj-project-table">
+            <thead><tr><th>Project</th><th>MW</th><th>Status</th><th>Land / developer</th><th>Builder</th><th>What is known</th></tr></thead>
+            <tbody id="njProjects"></tbody>
+          </table>
+        </div>
+        <div class="conf-legend">
+          <span><span class="dot r"></span>"Not publicly disclosed" is a finding, not a gap to fill with a guess.</span>
+        </div>
+      </div>
+
+      <div class="grid cols-1-1 mt">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Land: who sourced it, who ended up with it</div><div class="card-sub">The ownership chain behind the named sites</div></div>
+          </div>
+          <div class="table-wrap" style="max-height:none">
+            <table class="roles-table">
+              <thead><tr><th>Site</th><th>Prior owner / use</th><th>Assembled by</th><th>Now</th></tr></thead>
+              <tbody id="njLand"></tbody>
+            </table>
+          </div>
+          <div class="note" style="margin-top:12px">
+            New Jersey land is usually bought with infrastructure attached. The Kenilworth substation and mechanical plant were part of the Merck campus, which is why a 250 MW conversion was possible at all.
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Policy and consent timeline</div><div class="card-sub">What changed in 2026, and when it bites</div></div>
+          </div>
+          <div id="njPolicy" class="nj-policy"></div>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head">
+          <div><div class="card-title">Opposition and local consent</div><div class="card-sub">The projects that became fights</div></div>
+          <div class="card-tag">Politics</div>
+        </div>
+        <div class="grid cols-1-1" id="njOpposition"></div>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head">
+          <div><div class="card-title">New Jersey sources</div><div class="card-sub">Primary disclosures and trade reporting used above</div></div>
+        </div>
+        <div class="src-list" id="njSources"></div>
+      </div>
+
+      <div class="footer-note">
+        <span>Counts are not additive. MW is disclosed nameplate where published; 390 MW is the atlas's derived IT-load estimate from 2.2 TWh/year.</span>
+        <span>Contractor names are reported presence unless a project row says otherwise.</span>
+      </div>
+    </section>
+
+    <!-- ============ ANATOMY ============ -->
+    <section class="section" id="view-anatomy">
+      <p class="page-intro">
+        A gigawatt campus is not one project. It is <b>a dozen overlapping projects</b> — land, power, shell, MEP, fit-out — each with its own designers, contractors and inspection regime. This is the standard sequence used by US hyperscalers, modelled from published schedules, permit filings and contractor disclosures.
+      </p>
+
+      <div class="stat-strip">
+        <div><span>Full lifecycle</span><b>24–36 mo</b><small>Fast-track AI shell: 12–18 months</small></div>
+        <div><span>Peak on-site crew</span><b>3,000–5,000</b><small>Per 1 GW campus</small></div>
+        <div><span>Unique workers</span><b>8,000–12,000</b><small>Across the whole build</small></div>
+        <div><span>Trade packages</span><b>60–120</b><small>Typically 8–20 prime contracts</small></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div><div class="card-title">Phase overlap — a 36-month, 1 GW build</div><div class="card-sub">Bars show typical duration; most phases overlap deliberately</div></div>
+          <div class="card-tag">Month 0 = notice to proceed</div>
+        </div>
+        <div id="phaseGantt"></div>
+      </div>
+
+      <div class="grid cols-3-2 mt">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Workforce ramp</div><div class="card-sub">On-site headcount, all trades, 1 GW campus</div></div>
+          </div>
+          <div id="rampChart"></div>
+          <div class="callout" style="margin-top:16px">
+            <div><b>~4.4M</b><span>person-hours per GW (modelled)</span></div>
+            <div><b>6–9</b><span>workers per MW at peak</span></div>
+            <div><b>150–400</b><span>permanent ops staff per GW</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Where the money goes</div><div class="card-sub">Building capex, excluding compute silicon</div></div>
+          </div>
+          <div class="split-bar" id="costBar"></div>
+          <div class="cost-list" id="costList"></div>
+          <div class="note" style="margin-top:14px">Electrical and mechanical together are <b>~46%</b> of building cost. At GB300 densities the power spine, not the shell, is the schedule driver.</div>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head">
+          <div><div class="card-title">Who is on site, and when</div><div class="card-sub">Roles grouped by trade family</div></div>
+          <div class="card-tag">30+ trades</div>
+        </div>
+        <div style="overflow:auto">
+          <table class="roles-table">
+            <thead><tr><th>Group</th><th>Representative roles</th><th>Crew size</th><th>Phase</th></tr></thead>
+            <tbody id="roleRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        <span>Headcount, hours and cost shares are <b>modelled</b> industry ranges, not disclosures from any single project.</span>
+        <span>Site-specific figures appear on each campus record.</span>
+      </div>
+    </section>
+
+    <!-- ============ SUPPLY ============ -->
+    <section class="section" id="view-supply">
+      <p class="page-intro">
+        Follow the money down the stack. The entity that signs the press release — Meta, Microsoft, AWS, Oracle — usually owns the workload and the land, but <b>rarely pours the concrete or terminates the fibre</b>. Each layer below is a separate market with its own concentration risk.
+      </p>
+
+      <div class="grid cols-2-1" style="margin-bottom:16px">
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">The 12-layer build stack</div><div class="card-sub">From capital and land to the first training run</div></div>
+            <div class="card-tag">US-centric</div>
+          </div>
+          <div class="layer-grid" id="layerGrid"></div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div><div class="card-title">Concentration risk</div><div class="card-sub">Who ends up holding the schedule</div></div>
+          </div>
+          <div class="method-list">
+            <div class="method-item"><div class="n">01</div><div><b>General contractors</b>A handful of firms — Turner, DPR, Holder, Whiting-Turner, Hensel Phelps, Mortenson — hold most US hyperscale shells. A single firm can be the critical path on 20+ campuses.</div></div>
+            <div class="method-item"><div class="n">02</div><div><b>Electrical contractors</b>Rosendin, M.C. Dean, Cupertino Electric and IES absorb most of the mission-critical electrical work. Journeyman electrician shortages set the real schedule.</div></div>
+            <div class="method-item"><div class="n">03</div><div><b>Long-lead equipment</b>Switchgear, transformers, generators and CDUs are booked 18–36 months out. A transformer slot can delay a shell that is otherwise complete.</div></div>
+            <div class="method-item"><div class="n">04</div><div><b>Silicon</b>NVIDIA still anchors most AI halls; AWS Trainium, Google TPU and Huawei Ascend are the credible alternatives. Rack integration is concentrated in Supermicro, Dell, HPE, Foxconn and Quanta.</div></div>
+            <div class="method-item"><div class="n">05</div><div><b>Power</b>The interconnection queue — not concrete — is the binding constraint in Virginia, Ireland and much of the US. On-site gas is the pressure valve.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div><div class="card-title">What each layer actually delivers</div><div class="card-sub">Named firms are representative of the market, not an exhaustive or exclusive list</div></div>
+        </div>
+        <div class="layer-grid" id="layerGrid2"></div>
+      </div>
+
+      <div class="footer-note">
+        <span>Company names indicate market participation, not a confirmed contract on every campus in this atlas.</span>
+        <span>See Method for confidence definitions.</span>
+      </div>
+    </section>
+
+    <!-- ============ METHOD ============ -->
+    <section class="section" id="view-method">
+      <p class="page-intro">
+        This atlas mixes <b>public disclosures</b> with <b>careful inference</b>. Hyperscalers rarely publish a bill of quantities, and subcontracts are usually confidential. Every layer is therefore labelled, and the labels are visible in the UI.
+      </p>
+
+      <div class="grid cols-2-1">
+        <div class="card">
+          <div class="card-head"><div><div class="card-title">Confidence model</div><div class="card-sub">How to read the coloured dots</div></div></div>
+          <div class="method-list">
+            <div class="method-item"><div class="n" style="color:#34d399;border-color:rgba(52,211,153,.35)">V</div><div><b>Verified — green</b>Named in a company release, government filing, permit, or on-the-record trade-press report. Example: DPR, Rosendin and Southland on Stargate Abilene.</div></div>
+            <div class="method-item"><div class="n" style="color:#fbbf24;border-color:rgba(251,191,36,.35)">R</div><div><b>Reported — amber</b>Credible trade press or industry reporting, but not confirmed by the owner or contractor. Example: the GC portfolio assignments for Microsoft and Google.</div></div>
+            <div class="method-item"><div class="n" style="color:#64748b;border-color:rgba(100,116,139,.35)">M</div><div><b>Modelled — grey</b>Industry-standard practice used where no site-specific disclosure exists. Example: “mat slab and auger-cast piles” for a Louisiana campus. Directionally right, not a quote.</div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><div><div class="card-title">Headline numbers</div><div class="card-sub">What is counted, and what is not</div></div></div>
+          <div class="method-list">
+            <div class="method-item"><div class="n">∑</div><div><b>Capacity</b>Nameplate IT load in MW as announced. Where a campus is phased, the figure is the full build-out, not current energised load.</div></div>
+            <div class="method-item"><div class="n">$</div><div><b>Capex</b>Announced investment where available. For Abilene we show the $3.4B construction figure, not the $7.1B loan or the tenant's compute spend.</div></div>
+            <div class="method-item"><div class="n">👷</div><div><b>Workforce</b>Peak daily on-site construction headcount where disclosed; otherwise modelled at 3.5–5 workers per MW. Indirect supply-chain jobs are excluded.</div></div>
+            <div class="method-item"><div class="n">⚡</div><div><b>Compute</b>Accelerator counts are documented figures only. Planned or “multi-million” fleet claims are shown as text but excluded from totals.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head">
+          <div><div class="card-title">The state layer</div><div class="card-sub">Two different denominators, deliberately kept apart</div></div>
+          <div class="card-tag">50 states + DC</div>
+        </div>
+        <div class="grid cols-2-1" style="gap:18px">
+          <div class="method-list">
+            <div class="method-item"><div class="n">∑</div><div><b>Operating estate — derived MW</b>ElectricChoice reports facility counts and annual TWh by state. We convert with <span class="mono">MW ≈ TWh × 175.4</span> (1 TWh ÷ 8,760 h = 114 MW average draw; ÷ 0.65 utilisation). It estimates nameplate IT load — it is not a metered or contracted figure.</div></div>
+            <div class="method-item"><div class="n">▦</div><div><b>Pipeline — building-level projects</b>Cleanview counts buildings that are operating, under construction or planned. A campus with six halls counts six times, so this is not a campus count.</div></div>
+            <div class="method-item"><div class="n">≠</div><div><b>Never add the two</b>Derived operating load and the announced MW on individual campuses overlap. Adding them double-counts capacity.</div></div>
+            <div class="method-item"><div class="n">◎</div><div><b>Map — geography, not pins</b>State outlines are U.S. Census geometry in an Albers USA projection, embedded locally. Fill intensity is the derived MW estimate, not a facility count. Individual campuses are not plotted because the 33-campus set is global and curated, not exhaustive.</div></div>
+          </div>
+          <div class="note" style="border-left-color:#fbbf24;background:rgba(251,191,36,.045);align-self:start">
+            <b style="color:#fcd34d">State figures are a floor, not a ceiling.</b> Consumption-based estimates miss behind-the-meter generation that never touches the public grid, and they lag campuses energising right now. Tier assignments are editorial.
+          </div>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head"><div><div class="card-title">Known limits</div><div class="card-sub">Read this before quoting the dashboard</div></div></div>
+        <div class="grid cols-1-1" style="gap:14px">
+          <div class="note" style="border-left-color:#fbbf24;background:rgba(251,191,36,.045)">
+            <b style="color:#fcd34d">Not “all” data centers.</b> This is a curated set of 33 defining AI and hyperscale campuses, not the ~12,000 commercial data centers worldwide. Smaller colos, enterprise server rooms and most Chinese facilities are out of scope.
+          </div>
+          <div class="note" style="border-left-color:#fbbf24;background:rgba(251,191,36,.045)">
+            <b style="color:#fcd34d">Trade-level detail is thin on purpose.</b> Owners disclose the GC and sometimes the electrical/mechanical primes. They almost never disclose the concrete, rebar, envelope or cabling subcontractors. Those are marked modelled.
+          </div>
+          <div class="note" style="border-left-color:#fbbf24;background:rgba(251,191,36,.045)">
+            <b style="color:#fcd34d">Capacities are announcements.</b> A 5 GW campus may energise 1 GW this decade. Announced MW is a pipeline signal, not current load.
+          </div>
+          <div class="note" style="border-left-color:#fbbf24;background:rgba(251,191,36,.045)">
+            <b style="color:#fcd34d">Costs are not comparable.</b> Some figures are building capex, some include land and power, some include compute. Each campus note says which.
+          </div>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head"><div><div class="card-title">Primary sources</div><div class="card-sub">Company releases, trade press and public filings used for this cut</div></div></div>
+        <div class="src-list" id="allSources" style="columns:2;column-gap:32px"></div>
+      </div>
+
+      <div class="footer-note">
+        <span>Built as a single-page, dependency-free dashboard. Data cut: November 2026.</span>
+        <span>Corrections welcome — every record carries its own source list.</span>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Campus detail">
+  <div class="drawer-inner" id="drawerInner"></div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script src="usmap.js?v=8"></script>
+<script src="geo.js?v=8"></script>
+<script src="states.js?v=8"></script>
+<script src="nj.js?v=8"></script>
+<script src="njfacilities.js?v=8"></script>
+<script src="data.js?v=8"></script>
+<script src="app.js?v=8"></script>
+</body>
+</html>
