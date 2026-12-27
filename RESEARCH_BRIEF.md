@@ -137,7 +137,7 @@ pages into market intelligence ("DPR has built X MW in NJ; Etzel holds Y mainten
 | 6 Construction contracts & workforce | Partial (GCs often unnamed; trade packages mostly missing) |
 | 7 Commissioning | **Missing** |
 | 8 Operations & staffing | Partial (roles/wages; headcounts scarce) |
-| 9 Maintenance contracts | **Missing — new collection target** |
+| 9 Maintenance contracts | Partial (Dec 2026 sprint: in-house ops model + vendor-selection duties documented for all 10; vendor names/values undisclosed everywhere — that absence is the finding) |
 | 10 Power/water operations | Partial |
 | 11 Transfers & financial life | **Missing** |
 | 12 Expansion/end-of-life | Partial (life tracker stages only) |

@@ -1408,6 +1408,9 @@
               ${block("Workforce — how many", `<p>${esc(r.workforce)}</p>`)}
               ${block("Who got contracts · how much", contracts)}
               ${block("Legal record", legal)}
+              ${(() => { const m = window.NJ_MAINTENANCE && window.NJ_MAINTENANCE[p.name];
+                return m ? `<div class="njr-block njr-wide">${block("Who maintains it after build (§9)", `<p>${esc(m.model)}</p>` + m.lines.map((l) =>
+                  `<div class="njr-line">${confDot(l.conf)}<span>${esc(l.what)}</span></div>`).join(""))}</div>` : ""; })()}
             </div>
             <div class="njr-src">Sources: ${srcs}</div>
           </div>`;

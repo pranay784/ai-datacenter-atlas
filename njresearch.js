@@ -169,3 +169,72 @@ window.NJ_RESEARCH = {
     { what: "State layer: Data Center Fair Share Act (P.L.2026 c.32, signed 7 Jul 2026) — >50 MW facilities face the 85% power-cost guarantee, separate rate class and priority curtailment; BPU large-load proceedings follow from it.", conf: "verified" }
   ]
 };
+
+/* §9 — Maintenance & after-build service contracts (added Dec 2026 sprint).
+   Finding across all ten: operations are run in-house by 24/7 operator teams;
+   specialist vendors are engaged per task. No operator publishes NJ service-contract
+   values. "Undisclosed" below was searched, not assumed. */
+window.NJ_MAINTENANCE = {
+  "CoreWeave NEST 11": {
+    model: "In-house CoreWeave Global Data Center Operations. Kenilworth postings: Facilities Command Center Engineers (24/7, MOPs/EOPs, telemetry, vendor dispatch) and Data Center Technicians for hardware maintenance. No external facilities-management contractor named; contract values undisclosed. Ops hiring precedes the Jan 2027 operation date.",
+    lines: [
+      { what: "Facilities Command Center (in-house, Kenilworth) — monitors telemetry, dispatches on-site teams/vendors during maintenance and events.", conf: "reported" },
+      { what: "143 permanent positions at >=$79,000 (company commitment tied to the $250M NJEDA credit) include the operations/maintenance workforce; split by function undisclosed.", conf: "verified" }
+    ]
+  },
+  "DataOne Vineland (Nebius)": {
+    model: "In-house DataOne operations in Vineland (Operations Director posting: 'own the day-to-day running of our AI Factories, 24/7'). Facility operations engineers 'coordinate mechanical contractors, vendors, and equipment manufacturers during maintenance, repairs, inspections, testing and commissioning' — vendors exist but are unnamed publicly. Nebius runs its own GPU/IT operations inside the tenant halls. ~200 permanent jobs (Nebius).",
+    lines: [
+      { what: "Generator/plant maintenance becomes a defined scope under the Dec 2026 NJDEP consent order (consent order: 16 generators shut by 1 Jan, all removed by 16 Apr; fuel-cell transition follows). Service provider names/values undisclosed.", conf: "reported" },
+      { what: "In-house mechanical/electrical facility engineers and a Senior BMS Director role (Vineland postings) own building-systems maintenance and optimisation.", conf: "reported" }
+    ]
+  },
+  "QTS Piscataway": {
+    model: "In-house QTS operations ('Powered by People'; ITIL-certified operations personnel, 24/7 on-site security). No facilities-management contractor or service-contract value is named in any public source found for this campus.",
+    lines: [
+      { what: "Maintenance model is operator-staffed; specialist vendor names/values undisclosed.", conf: "reported" }
+    ]
+  },
+  "Iron Mountain NJE-1": {
+    model: "In-house IMDC operations: 24/7 Critical Facilities Technicians (Edison postings, $64,800–$81,000; lead technicians $78,400–$98,000) plus 24/7 Smart Hands for customer hardware work. Etzel's $28M scope (see contracts) was capital upgrade work, not ongoing maintenance. At corporate level Iron Mountain directs facilities-maintenance suppliers through a CBRE-managed North American programme (company procurement page) — a site-level NJE-1 service contract is not published.",
+    lines: [
+      { what: "OEM/vendor maintenance (chillers, generators, switchgear) coordinated by IMDC engineering; provider names per system undisclosed for this site.", conf: "reported" }
+    ]
+  },
+  "Equinix Secaucus campus": {
+    model: "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds. Equinix's own Lead/Engineer job descriptions state the model explicitly: the role 'facilitates selection of vendors for outsourced maintenance activities', directs vendors and approves their work — i.e. in-house crew + per-task outsourced vendors. No NJ vendor names or contract values published.",
+    lines: [
+      { what: "Vendor selection for outsourced maintenance is a defined duty of Secaucus Critical Facilities Lead/Engineer roles (company postings).", conf: "verified" }
+    ]
+  },
+  "Digital Realty New Jersey portfolio": {
+    model: "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton). DPR Construction's role was project delivery (10 Piscataway projects), not ongoing maintenance. No NJ facilities-management contract named or priced in public sources found.",
+    lines: [
+      { what: "Operations staffing is operator-employed; per-system service vendors undisclosed.", conf: "reported" }
+    ]
+  },
+  "Centersquare EWR3-A": {
+    model: "In-house Centersquare facilities technicians (shift roles advertised for NJ sites) under Data Center Site Managers whose remit explicitly includes 'vendor management of various vendors and suppliers, oversight of maintenance, repair, installation and operation of the facility'. Vendor names and contract values undisclosed in sources searched.",
+    lines: [
+      { what: "Remote-hands/Smart-hands customer work is delivered by site staff around the clock (operator spec sheets).", conf: "reported" }
+    ]
+  },
+  "CyrusOne NYM1": {
+    model: "In-house CyrusOne 24/7/365 Operations & Maintenance organisation — Critical Environments Operator levels 1–4 at Somerset/Totowa, and a Chief Engineer at 800 Cottontail Lane responsible for all electrical/mechanical maintenance and daily operations. No external FM contractor or contract value published for the NJ sites.",
+    lines: [
+      { what: "Somerset Chief Engineer owns E/M maintenance (named-role evidence, company site). Specialist vendor names undisclosed.", conf: "reported" }
+    ]
+  },
+  "T-Mobile Parsippany": {
+    model: "Not applicable as a data-center maintenance record: 4 Sylvan Way is a regional switching/office facility (EPA registry). Building services fall under normal corporate real-estate management; no data-center service contracts exist in the public record for this site, and the building was marketed for sale (~$16M).",
+    lines: [
+      { what: "Recorded as not-a-data-center for §9 purposes; do not carry a maintenance-contract row for it in market totals.", conf: "verified" }
+    ]
+  },
+  "CoreWeave Edison": {
+    model: "No maintenance record can exist yet in public sources: the site itself is reported/unconfirmed (no address, announcement or permit found). Operations model undisclosed.",
+    lines: [
+      { what: "Revisit only if/when a primary source (CoreWeave, borough, NJEDA) confirms the Edison build.", conf: "reported" }
+    ]
+  }
+};
