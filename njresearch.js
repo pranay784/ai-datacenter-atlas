@@ -238,3 +238,78 @@ window.NJ_MAINTENANCE = {
     ]
   }
 };
+
+/* §§1/4/7/8/11 — Originator, design team, commissioning, tenants, ownership transfers.
+   Researched Dec 2026 sprint. Undisclosed = searched public record, not found. */
+window.NJ_ORIGIN = {
+  "CoreWeave NEST 11": {
+    origin: "Onyx Equities + Machine Investment Group JV bought the former Merck campus (2000 Galloping Hill Rd) for $187.5M (2023; one source says 2022 close) and rebranded it NEST (Northeast Science & Technology Center), recruiting data-center tenants. CoreWeave leased Building 11 long-term in Oct 2024 (280,000 sq ft, $1.2B plan), then bought the building + 27 acres in Aug 2025 for $322M. Idea chain: Merck exit → Onyx/MIG campus repositioning → CoreWeave anchor conversion.",
+    design: "Design firm/GC not named in public sources found. Borough record names an independent technical review (Ostergaard report in the borough packet) and engineer Dan Miola as a project witness; rooftop air handlers + on-grade chiller plant + generator yard per that review.",
+    commissioning: "Undisclosed — no commissioning agent named publicly. Construction end Dec 2026 / operations from Jan 2027 per company/borough materials.",
+    tenants: "CoreWeave self-operated GPU cloud (no external tenant). NJEDA award requires 143 jobs at >=120% of Union County median.",
+    transfers: "Merck → Onyx/MIG JV $187.5M (2023) → CoreWeave lease (2024) → CoreWeave purchase $322M (Aug 2025). $555M construction financing reported at purchase (CPE)."
+  },
+  "DataOne Vineland (Nebius)": {
+    origin: "John Ruga (CEO, Northeast Precast) originated the site: land first planned as the Silica Sands golf course / ballfields on former sand-mining & golf-course land; NEP and affiliate LJR Real Estate LLC owned Lot 1.01, secured the developer and conveyed to DataOne Vineland LLC (deed 23 Jul 2025). DataOne + Northeast Precast partnership announced 2025 (undisclosed NEP investment).",
+    design: "Named on the public record: Northeast Precast (construction lead/GC role; city inspections May 2025–Apr 2026 list NEP as site agent), E-Finity Distributed Generation LLC (distributed generation/fuel cells), Bala Consulting Engineers, Building Theory (DataOne award credit). Full design team/values undisclosed.",
+    commissioning: "Undisclosed by name. Practical commissioning reality is documented adversely: 16 generators online Oct 2025 without air permits, 62 by Jun 2026 — energisation ran ahead of permitting (NJDEP $1.07M penalty, Dec 2026 consent order).",
+    tenants: "Anchor contract: Microsoft–Nebius $17.4B over 5 years (to 2031, expandable to $19.4B), announced Sep 2025 — Microsoft buys dedicated GPU capacity, first delivered from Vineland. Nebius is tenant/operator of the GPU halls; DataOne owns/develops the campus at 3963 S Lincoln Ave (~106 acres).",
+    transfers: "NEP/LJR Real Estate → DataOne Vineland LLC (Jul 2025, price unstated). No later sale found."
+  },
+  "QTS Piscataway": {
+    origin: "DuPont Fabros Technology developed the campus (built 2012, 'NJ1'; only the first half of the 360,000 sq ft building built out). QTS bought it in Jun 2016 for $125M (cash + revolver) amid a NJ space surplus, then expanded (+90,000 sq ft/15 MW, topped out Aug 2022).",
+    design: "Original design by DuPont Fabros (in-house development model typical for DFT); expansion design team/GC not named publicly. QTS standard 'Freedom' design referenced for its newer campuses, not confirmed for Piscataway works.",
+    commissioning: "Undisclosed by name for original build and expansion in sources searched.",
+    tenants: "Multi-tenant wholesale/colo (QTS Piscataway 1, 101 Possumtown Rd; 65 MW+ critical power, LEED Gold, ENERGY STAR). Tenant names not disclosed.",
+    transfers: "DuPont Fabros → QTS $125M (Jun 2016). QTS itself taken private by Blackstone (2021) at portfolio level — above this asset's record."
+  },
+  "Iron Mountain NJE-1": {
+    origin: "IO Data Centers converted the former New York Times printing plant (830,000 sq ft, 43 acres, 3003 Woodbridge Ave) — IO's NJ campus opened c.2011 with ~100 MW utility capacity. Iron Mountain bought IO's US operations (4 sites incl. Edison) in Dec 2017 for ~$1.32B, closed Jan 2018, because it wanted the data-center real estate + contracts.",
+    design: "Original conversion by IO Data Centers. Later capital works: Etzel Engineering & Build ($28M upgrades), Holder Construction GC / Redpoint utilities (2019), TBL Mission Critical modular delivery ($25M, 2024). Architects/engineers of record for the original conversion not named in sources searched.",
+    commissioning: "Undisclosed by named agent. Facility is TIA-942 certified, concurrently maintainable, N+1 cooling with liquid cooling available (operator page).",
+    tenants: "Multi-tenant colo + modular suites (named suites in public listings include LexisNexis). 30 MW capacity, 100% renewable matched, 18,000+ rooftop solar panels.",
+    transfers: "NYT printing plant → IO Data Centers (conversion) → Iron Mountain (Jan 2018, part of $1.32B IO US deal). 4 MW expansion under construction through 2026."
+  },
+  "Equinix Secaucus campus": {
+    origin: "Secaucus cluster grew from Switch and Data's North Bergen/Secaucus carrier hotels on Hartz Mountain land. Equinix acquired Switch and Data on 4 May 2010 for $683.4M; NY5 (800 Secaucus Rd, 275,322 sq ft tilt-up) was leased Apr 2010, opened phase 1 in 2012 and expanded in phases through 2019 (incl. an $80M NJ expansion opening).",
+    design: "Building-level architects/GCs for NY-series phases not named in sources searched. Equinix runs a global design & construction (GDC) organisation in-house (company careers/org pages).",
+    commissioning: "Undisclosed by named agent per site in sources searched.",
+    tenants: "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX. Tenant-level contracts undisclosed.",
+    transfers: "Switch and Data → Equinix $683.4M (2010). Hartz Mountain remains the Secaucus landowner/developer counterparty in leases (275 Hartz Way expansion discussions with the town are in the public record)."
+  },
+  "Digital Realty New Jersey portfolio": {
+    origin: "Digital Realty acquired 365 South Randolphville Road, Piscataway on 14 Feb 2008 for ~$20.2M as a 265,000 sq ft redevelopment project, then built phases from 2009 (DPR's first NJ project). The 2015 Telx acquisition ($1.89B) later folded NJ interconnection assets (Clifton etc.) into the same operating portfolio.",
+    design: "Named: Highland Associates — architectural & engineering services for master planning of the Piscataway campus plus PBB and tenant-suite design (incl. 1,200 kW suite work 2017–2020). DPR Construction delivered 10 projects there (62,000 sq ft, 9.75 MW critical).",
+    commissioning: "Undisclosed by named agent in sources searched; Highland/DPR scopes include commissioning oversight/close-out at portfolio level (firm pages).",
+    tenants: "Wholesale/colo suites + interconnection (EWR-series). Tenant names largely undisclosed.",
+    transfers: "2008 acquisition $20.2M (Piscataway) → phased development; Telx portfolio acquired 2015 ($1.89B) → today's 9-site NJ portfolio."
+  },
+  "Centersquare EWR3-A": {
+    origin: "The NJ campuses (EWR2 Weehawken, EWR3 Piscataway, EWR5 Secaucus) were Cyxtera assets. Brookfield bought substantially all Cyxtera data-center assets out of its Jun 2023 bankruptcy for $775M (Nov 2023), bought underlying real estate at 7 sites, merged Cyxtera + Evoque under the Centersquare brand (Apr 2024), and later paid ~$1B cash for 10 properties (portfolio to 80 facilities).",
+    design: "Original Cyxtera-era design teams not named in sources searched for EWR3. Operator spec sheets publish power/cooling/security standards (see legal note on conflicting MW figures).",
+    commissioning: "Undisclosed by named agent.",
+    tenants: "Multi-tenant fiber-linked colo (12 service providers on EWR3 spec sheet; SOC/PCI/ISO certifications). Tenant names undisclosed.",
+    transfers: "Cyxtera → Brookfield (bankruptcy sale, $775M assets, 2023) → rebranded Centersquare (2024); Brookfield simultaneously became the real-estate owner at key sites."
+  },
+  "CyrusOne NYM1": {
+    origin: "Sentinel Data Centers developed NJ-1 in Somerset (800 Cottontail Lane, 430,000 sq ft) as a multi-tenant enterprise facility. CyrusOne bought NJ-1 + NC-1 (Durham) from Sentinel for $490M combined — agreement Feb 2017, closed 28 Feb 2017 (SEC filing) — financing from forward equity + credit facility. CyrusOne itself was later taken private by KKR/GIP (2021) at portfolio level.",
+    design: "Sentinel-era architect/GC not named in sources searched. Facility specs published by CyrusOne: Tier III+, N+2, LEED Gold Core & Shell, 42-inch raised floor, 26-ft ceilings.",
+    commissioning: "Undisclosed by named agent. CyrusOne site page states design/construction/commissioning to enterprise standards (no agent named).",
+    tenants: "Regulated-industry tenants (financial, healthcare, tech per CyrusOne). Names undisclosed.",
+    transfers: "Sentinel → CyrusOne $490M for NJ-1+NC-1 (2017) → CyrusOne portfolio to KKR/GIP (2021). NYM2 Totowa (6 MW critical IT per CyrusOne) is the second NJ site."
+  },
+  "T-Mobile Parsippany": {
+    origin: "4 Sylvan Way is a T-Mobile regional switching/office campus (EPA registry FRS 110015123267) — a corporate facility, not a merchant data center. Its inclusion in data-center trackers at '40 MW' is unconfirmed, and one tracker withdrew the listing in Nov 2026 for lack of a public source.",
+    design: "Not applicable — no data-center design record exists publicly for this site.",
+    commissioning: "Not applicable.",
+    tenants: "T-Mobile internal wireless switching/office use only (per EPA registry description).",
+    transfers: "105,135 sq ft HQ building marketed for sale at ~$16M expectation under a long-term net lease to T-Mobile with ~7 years remaining (broker/press reporting). No data-center transaction."
+  },
+  "CoreWeave Edison": {
+    origin: "Undisclosed — no originator, announcement or primary source found. The ~100 MW 'under construction' record exists only in third-party registers (USDataMap/ElectricChoice). Until a CoreWeave, borough or NJEDA source appears, this row stays flagged reported/unconfirmed in every field.",
+    design: "Undisclosed — no design team named anywhere found.",
+    commissioning: "Undisclosed — no build record found.",
+    tenants: "Undisclosed — no tenant/anchor contract found.",
+    transfers: "None found — no land transaction located in public sources searched."
+  }
+};

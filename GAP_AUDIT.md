@@ -1,0 +1,60 @@
+# Gap Audit — what an analyst would ask that we cannot yet answer
+
+Cut: 27 Dec 2026. Scored against `RESEARCH_BRIEF.md` (14 sections).
+Method: field-by-field inspection of `data.js` (33 campuses), `nj.js` (10 NJ projects),
+`njresearch.js` (§§5/6/9 + new §§1/4/7/8/11), `njfacilities.js` (110 NJ facilities).
+
+## Coverage scores (measured)
+
+| Dataset | Named GC/builder | Disclosed cost | Land chain | Originator | Design team | Maintenance | Legal |
+|---|---|---|---|---|---|---|---|
+| 33 global campuses | 29/33 (text often modeled) | 33/33 headline capex (scope varies) | 33/33 text | 0/33 structured | 0/33 | 0/33 | 0/33 structured |
+| NJ-10 projects | 2/10 in dossier; +named builders in research for QTS/DataOne/IronMtn/DigitalRealty | 2/10 in dossier; research adds priced lines for 6/10 | 6/10 detailed | 10/10 (Dec 2026 sprint) | 3/10 named (Highland, NEP partners, Ostergaard review) | 10/10 model documented | 10/10 (Vineland deep; others "none found") |
+| NJ-110 register | 0/110 | MW only 59/110 | 0/110 | 0/110 | 0/110 | 0/110 | 0/110 |
+
+## Key details a builder/analyst spots missing (prioritised)
+
+1. **Whose idea / sponsor** — now researched for NJ-10 (Onyx→CoreWeave; Ruga/NEP→DataOne;
+   DuPont Fabros→QTS; IO→Iron Mountain; Switch&Data→Equinix; Digital Realty 2008 buy;
+   Brookfield/Cyxtera→Centersquare; Sentinel→CyrusOne). Missing for all 33 + 110.
+2. **Anchor tenant contracts** — found for Vineland (Microsoft–Nebius $17.4B/5yr, to $19.4B).
+   Missing elsewhere: who pre-leased what, at what $/kW, term.
+3. **Design team & delivery model** — named only where firms self-publish (Highland/
+   Digital Realty; Bala/E-Finity at Vineland). Architects/GCs of record missing for most.
+4. **Trade-package contracts** — the $ split by trade (electrical, mechanical, civil…) exists
+   for almost nothing. GC headline numbers hide this. Biggest commercial-intelligence gap.
+5. **Commissioning agent** — named for 0 facilities. Energisation dates mostly modelled.
+6. **Lenders & debt terms** — acquisition finance found (QTS revolver 2016; CyrusOne forward
+   equity 2017) but construction-loan lenders/pricing largely undisclosed.
+7. **Counsel & regulators by name** — hearing witnesses/officials partially known (Kenilworth);
+   law firms for developer/town/plaintiffs not yet systematised.
+8. **Equipment OEMs per site** — generators/UPS/cooling vendors rarely named (Etzel scope
+   items are the exception). No per-site power-train vendor list.
+9. **Workforce truth** — promised vs delivered jobs conflict (Kenilworth 1,500+/143 vs
+   600/20–25) and are now shown side-by-side; delivered headcounts need post-opening checks.
+10. **Noise / traffic / water studies** — the documents that decide hearings are referenced
+    (Vineland noise litigation) but not yet collected as records.
+11. **Interconnection queue & tariff terms** — utility named everywhere; queue position,
+    contract demand and $/kW-month unknown for all sites.
+12. **Actual performance** — PUE/WUE/load are spec-sheet values; metered actuals unpublished.
+13. **Ownership transfers** — now traced for NJ-10 (see research layer). Missing for 33/110;
+    this is where value creation (buy $125M → worth?) becomes visible.
+14. **Decommissioning & end-of-life** — no facility in any dataset has a recorded end-of-life
+    chain. N/A until first retirements, but obligations (bonds, removal) should be captured at approval.
+
+## Conflicts surfaced by research (kept visible, not averaged)
+
+- CoreWeave NEST 11: 40 MW planned load (CoreWeave) vs 250 MW campus press figure;
+  $1.8B company investment vs $889.9M borough-ordinance project cost vs $1.2B 2024 lease release.
+- CyrusOne NYM2: 6 MW critical IT (CyrusOne) vs 16 MW (third-party registers).
+- Centersquare EWR3: 54.8 MW utility (spec sheet) vs 18 MW (campus brochure).
+- T-Mobile Parsippany "40 MW": unconfirmed; EPA registry describes a switching/office facility;
+  one tracker withdrew its listing (Nov 2026).
+
+## Research order from here
+
+1. NJ-10 trade packages + OEMs (§6 deepening) — contractor self-publication mining.
+2. 33-campus originator + legal structured fields (extend `data.js` schema, then backfill).
+3. NJ-110: builder/established-year/source tier tagging (accept sparse; label confidence).
+4. Actor registry (§13) once §§1–9 data exists for ≥20 facilities.
+5. Post-opening verification pass: promised vs delivered jobs, MW energised vs announced.

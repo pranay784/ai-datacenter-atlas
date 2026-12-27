@@ -1411,6 +1411,10 @@
               ${(() => { const m = window.NJ_MAINTENANCE && window.NJ_MAINTENANCE[p.name];
                 return m ? `<div class="njr-block njr-wide">${block("Who maintains it after build (§9)", `<p>${esc(m.model)}</p>` + m.lines.map((l) =>
                   `<div class="njr-line">${confDot(l.conf)}<span>${esc(l.what)}</span></div>`).join(""))}</div>` : ""; })()}
+              ${(() => { const o = window.NJ_ORIGIN && window.NJ_ORIGIN[p.name];
+                return o ? `<div class="njr-block njr-wide"><div class="njr-label">Origin, design, commissioning, tenants &amp; transfers (§§1/4/7/8/11)</div>` +
+                  [["Whose idea it was", o.origin], ["Design team", o.design], ["Commissioning", o.commissioning], ["Tenants / anchor contract", o.tenants], ["Ownership transfers", o.transfers]].map(([k, v]) =>
+                    `<div class="njr-line"><span style="flex:none;width:150px;color:var(--cyan);font-size:10px;letter-spacing:.05em;text-transform:uppercase;padding-top:2px">${k}</span><span>${esc(v)}</span></div>`).join("") + `</div>` : ""; })()}
             </div>
             <div class="njr-src">Sources: ${srcs}</div>
           </div>`;

@@ -129,17 +129,17 @@ pages into market intelligence ("DPR has built X MW in NJ; Etzel holds Y mainten
 
 | Section | Status |
 |---|---|
-| 1 Originator/idea | **Missing** — next sprint |
+| 1 Originator/idea | Done for NJ-10 (Dec 2026 sprint); missing for 33 + 110 — see GAP_AUDIT.md |
 | 2 Land chain | Have (dossier) |
 | 3 Capital stack & incentives | Partial (credits/financing priced; lenders/debt terms missing) |
-| 4 Design team | **Missing** |
+| 4 Design team | Partial (Highland/Digital Realty; Bala/E-Finity/NEP at Vineland; Ostergaard review at Kenilworth) |
 | 5 Permitting & legal | Have for Vineland/Kenilworth; partial elsewhere |
 | 6 Construction contracts & workforce | Partial (GCs often unnamed; trade packages mostly missing) |
-| 7 Commissioning | **Missing** |
-| 8 Operations & staffing | Partial (roles/wages; headcounts scarce) |
+| 7 Commissioning | Agent named for 0 facilities (undisclosed); energisation facts recorded where documented |
+| 8 Operations & staffing | Partial + anchor tenant contract found for Vineland (Microsoft–Nebius .4B) |
 | 9 Maintenance contracts | Partial (Dec 2026 sprint: in-house ops model + vendor-selection duties documented for all 10; vendor names/values undisclosed everywhere — that absence is the finding) |
 | 10 Power/water operations | Partial |
-| 11 Transfers & financial life | **Missing** |
+| 11 Transfers & financial life | Done for NJ-10 chains (prices/dates); missing for 33 + 110 |
 | 12 Expansion/end-of-life | Partial (life tracker stages only) |
 | 13 Actor registry | **To build from §§3–9 data** |
 
