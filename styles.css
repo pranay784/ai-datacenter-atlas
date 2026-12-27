@@ -551,6 +551,17 @@ tbody tr:last-child td { border-bottom: 0; }
 .njall-pin .pin-ring { stroke: transparent; }
 .njall-pin.hot .pin-ring, .njall-pin.sel .pin-ring { stroke: #eafcff; stroke-width: 0.35; }
 .njall-pin .pin-dot { stroke: #06080c; stroke-width: 0.28; }
+.life { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-direction: column; gap: 8px; }
+.life-head { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin-bottom: 2px; }
+.life-step { display: flex; gap: 9px; align-items: flex-start; font-size: 11px; }
+.life-step b { font-weight: 500; color: var(--text); font-size: 11px; }
+.life-step small { display: block; color: var(--dim); font-size: 10px; line-height: 1.4; }
+.life-dot { width: 17px; height: 17px; flex: none; border-radius: 50%; display: grid; place-items: center; font-size: 9px; border: 1px solid var(--line-strong); color: var(--dim); margin-top: 1px; }
+.life-step.done .life-dot { background: rgba(52,211,153,0.16); border-color: rgba(52,211,153,0.55); color: #6ee7b7; }
+.life-step.current .life-dot { background: rgba(34,211,238,0.2); border-color: rgba(34,211,238,0.8); color: #a5f3fc; }
+.life-step.current b { color: #cffafe; }
+.life-step.current b b { color: var(--cyan); text-transform: uppercase; font-size: 9px; letter-spacing: 0.06em; }
+.life-step.todo { opacity: 0.55; }
 .nj-pin .pin-dot { stroke: #06080c; stroke-width: 0.35; }
 .nj-pin .pin-hit { fill: transparent; }
 .pin-num {

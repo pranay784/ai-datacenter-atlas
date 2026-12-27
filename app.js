@@ -1141,6 +1141,7 @@
           <div class="nv"><span>Coordinates</span><b class="mono"><a class="maplink" href="${mapsHref(f, 14)}" target="_blank" rel="noopener">${coordsOf(f)}</a></b></div>
           <div class="nv"><span>Precision</span><b>${(PRECISION[precisionOf(f)] || PRECISION.municipality).label}</b></div>
           <div class="sd-foot">Source: ${esc(f.source)} register · confidence <span class="conf conf-reported">${esc(f.confidence)}</span> · <a class="maplink" href="https://dcmap.us/?id=${10000000 + Number(f.id)}" target="_blank" rel="noopener">dcmap.us record</a></div>
+          ${lifeHtml(f.status)}
         </div>`;
       return;
     }
@@ -1164,6 +1165,7 @@
         ${row("Power", p.power)}
         ${row("Cooling", p.cooling)}
         ${row("Land", p.land)}
+        ${lifeHtml(p.status)}
         <p class="sd-body">${esc(p.detail)}</p>
         <div class="sd-foot">Confidence: <span class="conf conf-${esc(p.confidence)}">${esc(p.confidence)}</span></div>
       </div>`;
