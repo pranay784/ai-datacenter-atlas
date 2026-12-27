@@ -1,5 +1,17 @@
 # Gap Audit — what an analyst would ask that we cannot yet answer
 
+> **Correction 2026-12-27 (complete-research pass, audited HEAD `722063f`,
+> integration HEAD `5a4fc2e`):** the coverage table below is stale. Measured
+> audit (`docs/coverage.json`, `docs/COMPLETE_RESEARCH.md`): 33-campus
+> named-specific GC is 3/33 (16 portfolio-modeled, 5 self, 9 undisclosed),
+> not 29/33; legal populated 7/33 at audit, 22/33 by `5a4fc2e`; NJ-10
+> $-priced contracts in 4/10 projects, not 6/10; NJ-110 builder/legal/
+> maintenance notes exist on 25/110 rows (7 distinct texts copied), not
+> 0/110. Commissioning 0 named and queue/tariff 0 remain true. Table kept
+> for history; regenerate from coverage.json in Sprint 5
+> (`docs/LOCAL_CIEL_NEXT_SPRINTS.md`).
+
+
 Cut: 27 Dec 2026. Scored against `RESEARCH_BRIEF.md` (14 sections).
 Method: field-by-field inspection of `data.js` (33 campuses), `nj.js` (10 NJ projects),
 `njresearch.js` (§§5/6/9 + new §§1/4/7/8/11), `njfacilities.js` (110 NJ facilities).

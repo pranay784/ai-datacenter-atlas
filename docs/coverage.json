@@ -1,0 +1,5217 @@
+{
+ "repo": ".",
+ "head": "5a4fc2e341b5f1abd1afb7472b4e749d65fb407c",
+ "git_status_clean": false,
+ "datasets": {
+  "campuses33": {
+   "n": 33,
+   "fields": {
+    "acres": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 50,
+      "max": 3650,
+      "sum": 17240,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "200": 8,
+      "100": 4,
+      "500": 3,
+      "300": 3,
+      "1200": 2,
+      "700": 2,
+      "150": 2,
+      "3650": 1,
+      "315": 1,
+      "350": 1,
+      "1500": 1,
+      "875": 1,
+      "1000": 1,
+      "400": 1,
+      "600": 1,
+      "50": 1
+     }
+    },
+    "anchor": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 17,
+      "median": 36,
+      "max": 239
+     }
+    },
+    "buildings": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 2,
+      "max": 40,
+      "sum": 256,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "8": 6,
+      "6": 5,
+      "5": 5,
+      "3": 4,
+      "4": 4,
+      "10": 2,
+      "2": 2,
+      "14": 1,
+      "40": 1,
+      "12": 1,
+      "20": 1,
+      "15": 1
+     }
+    },
+    "chips": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 11,
+      "median": 18,
+      "max": 31
+     },
+     "distinct": {
+      "NVIDIA GB300": 6,
+      "NVIDIA GB200 / GB300": 5,
+      "Google TPU, NVIDIA": 2,
+      "N/A (tenant-owned)": 2,
+      "NVIDIA GB200": 2,
+      "NVIDIA H100 / GB200 (AI halls)": 1,
+      "NVIDIA / Meta MTIA": 1,
+      "NVIDIA GB200 NVL72 / GB300": 1,
+      "NVIDIA / AMD / Microsoft Maia": 1,
+      "AWS Trainium2": 1,
+      "NVIDIA / Trainium / Inferentia": 1,
+      "NVIDIA GB200 NVL72": 1,
+      "NVIDIA GB300 / GB200": 1,
+      "NVIDIA H100": 1,
+      "Google TPU v5/v6, NVIDIA": 1,
+      "Google TPU v5/v6": 1,
+      "Tenant-selected NVIDIA / custom": 1,
+      "Tenant-selected": 1,
+      "NVIDIA H200 / GB200": 1,
+      "Alibaba Hanguang / NVIDIA": 1,
+      "Huawei Ascend": 1
+     }
+    },
+    "city": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 6,
+      "median": 9,
+      "max": 18
+     }
+    },
+    "compute": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 13,
+      "median": 47,
+      "max": 123
+     }
+    },
+    "cooling": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 40,
+      "median": 60,
+      "max": 81
+     }
+    },
+    "country": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 3,
+      "median": 3,
+      "max": 12
+     },
+     "distinct": {
+      "USA": 25,
+      "Finland": 2,
+      "China": 2,
+      "Ireland": 1,
+      "UAE": 1,
+      "Saudi Arabia": 1,
+      "India": 1
+     }
+    },
+    "customers": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 6,
+      "median": 24,
+      "max": 46
+     }
+    },
+    "cx": {
+     "n": 33,
+     "present": 33,
+     "substantive": 0,
+     "explicit_undisclosed_or_na": 33,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 60,
+      "median": 60,
+      "max": 60
+     },
+     "distinct": {
+      "Commissioning agent undisclosed by name in current research.": 33
+     }
+    },
+    "foundation": {
+     "n": 33,
+     "present": 33,
+     "substantive": 31,
+     "explicit_undisclosed_or_na": 2,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 45,
+      "median": 63,
+      "max": 133
+     }
+    },
+    "gc": {
+     "n": 33,
+     "present": 33,
+     "substantive": 29,
+     "explicit_undisclosed_or_na": 4,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 35,
+      "median": 53,
+      "max": 103
+     }
+    },
+    "gpuCount": {
+     "n": 33,
+     "present": 33,
+     "substantive": 18,
+     "explicit_undisclosed_or_na": 15,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 3,
+      "median": 14,
+      "max": 38
+     },
+     "distinct": {
+      "Not disclosed": 13,
+      "Tens of thousands": 7,
+      "Hundreds of thousands": 3,
+      "N/A": 2,
+      "Multi-million (planned)": 1,
+      "\u2248500,000 Trainium2": 1,
+      "\u2248400,000 (design max)": 1,
+      "200,000 Hopper": 1,
+      "300,000+ (target 1M)": 1,
+      "Varies by tenant": 1,
+      "Varies": 1,
+      "16,000+ deployed at first energisation": 1
+     }
+    },
+    "gpuNum": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 0,
+      "max": 500000,
+      "sum": 1416000,
+      "zeros": 28,
+      "count": 33
+     },
+     "distinct": {
+      "0": 28,
+      "500000": 1,
+      "400000": 1,
+      "200000": 1,
+      "300000": 1,
+      "16000": 1
+     }
+    },
+    "id": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 6,
+      "median": 10,
+      "max": 17
+     }
+    },
+    "inv": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 27,
+      "float": 6
+     },
+     "numeric": {
+      "min": 0.3,
+      "max": 50,
+      "sum": 239.2,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "2": 6,
+      "10": 4,
+      "3": 4,
+      "8": 3,
+      "1": 2,
+      "5": 2,
+      "50": 1,
+      "7.3": 1,
+      "11": 1,
+      "15": 1,
+      "3.4": 1,
+      "25": 1,
+      "16": 1,
+      "2.5": 1,
+      "6": 1,
+      "1.5": 1,
+      "1.2": 1,
+      "0.3": 1
+     }
+    },
+    "land": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 37,
+      "median": 74,
+      "max": 154
+     }
+    },
+    "lat": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "float": 33
+     },
+     "numeric": {
+      "min": 22.47,
+      "max": 61.06,
+      "sum": 1276.924,
+      "zeros": 0,
+      "count": 33
+     }
+    },
+    "legal": {
+     "n": 33,
+     "present": 22,
+     "substantive": 22,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 11,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 144,
+      "median": 380,
+      "max": 558
+     },
+     "distinct": {
+      "Louisiana PSC approved Entergy's Project Evest 4-1 (Dec 2026): ~$16B, seven gas units (5.3 GW) + batteries + ~150 mi transmission for Hyperion, after contested ratepayer-risk hearings; three plants had been cleared Aug 2025. Ratepayer exposure if Meta exits was the central dispute.": 1,
+      "Incentive record: Ohio computer data center sales/use tax exemption via Meta entity Sidecat LLC (reported ~$600M over ~40 years, from 2017 agreement); Licking County reported $1.8M in forgone taxes from Prometheus. Property-tax abatements for Ohio megaprojects can run 15\u201330 years with investment/job conditions.": 1,
+      "Tax/subsidy record: Oregon Long-Term Rural Enterprise Zone property-tax exemptions (Prineville/Crook County agreements); Google's first Oregon data center began paying taxes after ~15 years of exemptions (2022 reporting) as terms expired. Water: campus uses ~70M gal/yr (2026 state dialogue draft). Oregon's 2026 proposals would add data-center tax/water limits; no facility lawsuit found.": 1,
+      "Policy record: Ireland's grid-connection moratorium context \u2014 campus became a test case for on-site generation/demand flexibility (per campus note). No facility lawsuit in current research.": 1,
+      "Permit/litigation record: Wisconsin DNR regulates the campus (FID 252302490; construction application 24-MIN-238 for six data centers). Midwest Environmental Advocates sued in 2026 (case no. 2:26-cv-01169, filed 1 Jul 2026 per tracker). Microsoft redirected its up-to-$5M/yr village development incentive to Mount Pleasant/county economic development (announced 2026). First Fairwater facility operational Jun 2026 (~550 employees).": 1,
+      "Legal/permitting: Fayetteville (host city) adopted a 90-day moratorium (29 Jan 2026), then Ordinance 26-O-12 (5 Mar 2026) banning new data centers townwide \u2014 existing Fairwater 1/2 grandfathered. Campus sits in QTS's Fayetteville campus; Title V air-permit application filed 9 Jan 2026 (staff recommended issuance; final issuance unconfirmed in sources). Microsoft separately moved in 2026 to void metro-Atlanta property-tax breaks in Fulton/Douglas counties (AJC).": 1,
+      "Contested approval record: hearings/public comment and organised opposition on record (tracker-sourced); incentive package includes $7M highway contribution (reported, with up to $15M more negotiated) and ~$114M utility work. No lawsuit found in sources searched.": 1,
+      "Cluster legal context (Ashburn/Loudoun): Virginia SCC ordered development of a process for data-center customers to cover transmission-upgrade costs (Aug 2026); Dominion delivery-point standards for data-center load formalised in SCC filings. Ashburn-area residents have sued Vantage over gas-turbine noise/emissions at a Sterling campus (reported 2026) \u2014 cluster litigation, not AWS-specific. No AWS-ashburn-specific suit found.": 1,
+      "Power permitting: TCEQ approved VoltaGrid's ABI-1 gas plant (2.58 GW, 620 engines in 10 blocks) Nov 2026 to serve the off-grid Frontier campus, after Gov. Abbott's Sep 2026 order pausing data-center air permits briefly halted approvals. Financing: $38B senior secured construction financing (MUFG/JPMorgan et al., reported) across two Vantage campuses leased to Oracle, incl. $23.25B for Frontier.": 1,
+      "Project Jupiter (STACK Infrastructure build for Oracle/OpenAI, Santa Teresa): FERC approved the natural-gas pipeline to serve the campus (Dec 2026) without emissions review \u2014 contested, with 12 state AGs engaging federal regulators. Air-quality permit hearing still pending; NM Supreme Court paused the air case/emergency well orders (Sep 2026) without deciding permits. Do\u00f1a Ana County approved up to $165B in industrial revenue bonds.": 1,
+      "Ohio Supreme Court (unanimous, 2026): Lordstown was within its rights to stop processing a site-plan application after enacting a data-center moratorium \u2014 preliminary submission did not vest rights against later zoning (Bristolville 25 Developer/BHGH mandamus). Reporting (Dec 2026): OpenAI reportedly exited the SoftBank site; SkyVault's 42 MW modular permit appears expired and the moratorium applies.": 1,
+      "Tax/legal record: 12-year 50% property-tax exemption for Oracle's Saline Township campus (state Tax Commission vote reported Dec 2026; project cited at $43.1B scope vs $16B financing scope). Township first voted to limit the break, then reversed after breaching a 2025 consent judgment settling Related Digital's claims. Regulators also approved DTE contracts with Green Chile Ventures (Oracle subsidiary) incl. up to 1.383 GW storage.": 1,
+      "Legal record: settlement filed 16 Oct 2026 in Ozaukee County Circuit Court requiring statewide environmental review for Vantage/Oracle/OpenAI's Lighthouse campus ($15B). Completion now analysed as likely delayed to at least mid-2028; ATC transmission application refiled (Oracle service from We Energies planned from Jun 2027).": 1,
+      "Air-quality litigation: NAACP/Young Gifted & Green v. Shelby County Health Dept / xAI (SELC) over unpermitted gas turbines at 3231 Paul R. Lowry Rd, South Memphis; 60-day Clean Air Act notice first, suit followed. Motion-to-dismiss denied in related xAI turbine litigation (Oct 2026 reporting).": 1,
+      "NAACP Clean Air Act suit (W.D. Tenn.) alleging at least 27 unpermitted gas turbines in Southaven, MS powering Colossus 2; federal judge denied xAI motion to dismiss (Oct 2026). MDEQ air permit for the gas plant separately challenged by NAACP.": 1,
+      "Incentive record: Iowa High Quality Jobs award with local property-tax exemption for the $600M Google project (200 permanent jobs starter deal, 2007); total campus investment since reported $1.5B+. In 2026 the city examined correcting administration of Google's property-tax exemptions after neighbors questioned special treatment. No lawsuit found.": 1,
+      "Incentive record: Ohio Tax Credit Authority approved 100% sales-tax exemption for 15 years (renewable to 40 years, to Oct 2058) for Google's $600M New Albany proposal, held via Montauk Innovations LLC. New Albany grants separate real-property abatements with minimum annual service payments; megaproject abatements can run to 30 years. No facility lawsuit found.": 1,
+      "Water/legal record: City of The Dalles sued reporter Mike Rogoway and The Oregonian (Wasco County, 2021) over water-use records for Google's data centers; settled Dec 2022 with disclosure. A new $28.5M water rights agreement (2021) transferred Google-funded treatment/storage system and water rights to the city.": 1,
+      "Admitted to the federal FAST-41 permitting fast lane \u2014 first data-centre project in the lane (source in record). No lawsuit in current research.": 1,
+      "Delay/litigation record: summer 2025 storms + design revisions caused a ~60-day construction pause (concrete pours halted), disclosed Nov 2025, followed by a shareholder lawsuit alleging CoreWeave misled investors on delivery timelines. Texas filing (15 Nov 2024): 'convert bitcoin mining buildings into data centers' (478,685 sq ft, city-owned land). Core Scientific Denton: $1.2B expansion contracted revenue added 2025 (campus licensed to CoreWeave, reported ~$4.6B/12yr). Denton council adopted a 90-day moratorium on new DC applications (6-0, Dec 2026).": 1,
+      "Approvals/incentives: Missouri DED announced Lambda's Kansas City AI factory (Oct 2025) converting a vacant 2009 Bank of America data center near KCI (Airworld); Lambda sole tenant, 24 MW planned, 10,000+ Blackwell Ultra GPUs. Benefits under Missouri Data Center Sales Tax Exemption Program. The developer withdrew a separate Northland/Port KC incentive request (2026 reporting); generator permits issued per tracker. No facility lawsuit found.": 1,
+      "Finland record: M\u00e4nts\u00e4l\u00e4 campus \u2014 waste-heat recovery ~20,000 MWh/yr heating ~2,500 homes (Nebius SEC filing); free-cooling design (Royal Haskoning: ~PUE 1.0, ~40% construction-cost saving claim). New 310 MW AI factory: 41-hectare site leased from the city (Lappeenranta), substation contracts already awarded (2026 reporting). No lawsuit/permit dispute found in sources searched.": 1
+     }
+    },
+    "locPrecision": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 4,
+      "median": 4,
+      "max": 12
+     },
+     "distinct": {
+      "site": 25,
+      "metro": 5,
+      "county": 2,
+      "municipality": 1
+     }
+    },
+    "lon": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "float": 33
+     },
+     "numeric": {
+      "min": -121.19,
+      "max": 114.71,
+      "sum": -1869.183,
+      "zeros": 0,
+      "count": 33
+     }
+    },
+    "mep": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 40,
+      "median": 68,
+      "max": 171
+     }
+    },
+    "months": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 8,
+      "max": 60,
+      "sum": 902,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "30": 11,
+      "24": 10,
+      "18": 2,
+      "36": 2,
+      "20": 2,
+      "60": 1,
+      "28": 1,
+      "48": 1,
+      "26": 1,
+      "8": 1,
+      "14": 1
+     }
+    },
+    "mw": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 75,
+      "max": 5000,
+      "sum": 27549,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "1000": 11,
+      "250": 3,
+      "300": 3,
+      "500": 3,
+      "240": 2,
+      "1200": 2,
+      "5000": 1,
+      "450": 1,
+      "400": 1,
+      "2000": 1,
+      "1400": 1,
+      "600": 1,
+      "200": 1,
+      "394": 1,
+      "75": 1
+     }
+    },
+    "name": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 6,
+      "median": 14,
+      "max": 29
+     }
+    },
+    "notes": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 74,
+      "median": 99,
+      "max": 168
+     }
+    },
+    "online": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 2006,
+      "max": 2027,
+      "sum": 66701,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "2027": 9,
+      "2026": 5,
+      "2025": 4,
+      "2016": 3,
+      "2012": 2,
+      "2019": 2,
+      "2024": 1,
+      "2009": 1,
+      "2021": 1,
+      "2006": 1,
+      "2011": 1,
+      "2014": 1,
+      "2015": 1,
+      "2018": 1
+     }
+    },
+    "operator": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 3,
+      "median": 7,
+      "max": 24
+     },
+     "distinct": {
+      "Meta": 4,
+      "Google": 4,
+      "Microsoft": 3,
+      "AWS": 2,
+      "Oracle": 2,
+      "xAI": 2,
+      "Crusoe / Oracle": 1,
+      "Vantage Data Centers": 1,
+      "SoftBank / Oracle": 1,
+      "Related Digital / Oracle": 1,
+      "QTS (Blackstone)": 1,
+      "Equinix": 1,
+      "Digital Realty": 1,
+      "CyrusOne": 1,
+      "CoreWeave": 1,
+      "Lambda": 1,
+      "Nebius": 1,
+      "Nscale / G42": 1,
+      "Humain (PIF)": 1,
+      "Reliance Industries": 1,
+      "Alibaba Cloud": 1,
+      "Huawei Cloud": 1
+     }
+    },
+    "origin": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 35,
+      "median": 39,
+      "max": 56
+     },
+     "distinct": {
+      "Meta project \u2014 see land record below": 4,
+      "Google project \u2014 see land record below": 4,
+      "Microsoft project \u2014 see land record below": 3,
+      "AWS project \u2014 see land record below": 2,
+      "Oracle project \u2014 see land record below": 2,
+      "xAI project \u2014 see land record below": 2,
+      "Crusoe / Oracle project \u2014 see land record below": 1,
+      "Vantage Data Centers project \u2014 see land record below": 1,
+      "SoftBank / Oracle project \u2014 see land record below": 1,
+      "Related Digital / Oracle project \u2014 see land record below": 1,
+      "QTS (Blackstone) project \u2014 see land record below": 1,
+      "Equinix project \u2014 see land record below": 1,
+      "Digital Realty project \u2014 see land record below": 1,
+      "CyrusOne project \u2014 see land record below": 1,
+      "CoreWeave project \u2014 see land record below": 1,
+      "Lambda project \u2014 see land record below": 1,
+      "Nebius project \u2014 see land record below": 1,
+      "Nscale / G42 project \u2014 see land record below": 1,
+      "Humain (PIF) project \u2014 see land record below": 1,
+      "Reliance Industries project \u2014 see land record below": 1,
+      "Alibaba Cloud project \u2014 see land record below": 1,
+      "Huawei Cloud project \u2014 see land record below": 1
+     }
+    },
+    "peak": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 600,
+      "max": 5000,
+      "sum": 72500,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "1500": 6,
+      "2500": 6,
+      "3000": 4,
+      "1000": 4,
+      "1200": 3,
+      "2000": 3,
+      "5000": 2,
+      "4000": 2,
+      "3500": 1,
+      "800": 1,
+      "600": 1
+     }
+    },
+    "phases": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 2,
+      "max": 12,
+      "sum": 144,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "3": 12,
+      "2": 6,
+      "4": 4,
+      "5": 4,
+      "6": 2,
+      "10": 2,
+      "8": 2,
+      "12": 1
+     }
+    },
+    "power": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 33,
+      "median": 64,
+      "max": 101
+     }
+    },
+    "region": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 4,
+      "median": 13,
+      "max": 13
+     },
+     "distinct": {
+      "North America": 25,
+      "Europe": 3,
+      "Asia": 3,
+      "Middle East": 2
+     }
+    },
+    "sources": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "list": 33
+     }
+    },
+    "sqft": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "float": 16,
+      "int": 17
+     },
+     "numeric": {
+      "min": 0.3,
+      "max": 9.5,
+      "sum": 70.6,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "2": 7,
+      "1": 7,
+      "1.2": 5,
+      "2.5": 4,
+      "1.5": 2,
+      "9.5": 1,
+      "8": 1,
+      "4": 1,
+      "3.7": 1,
+      "0.8": 1,
+      "3": 1,
+      "1.3": 1,
+      "0.3": 1
+     }
+    },
+    "start": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 2005,
+      "max": 2025,
+      "sum": 66643,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "2025": 12,
+      "2024": 5,
+      "2023": 2,
+      "2014": 2,
+      "2012": 2,
+      "2011": 1,
+      "2018": 1,
+      "2007": 1,
+      "2019": 1,
+      "2005": 1,
+      "2009": 1,
+      "2010": 1,
+      "2013": 1,
+      "2016": 1,
+      "2017": 1
+     }
+    },
+    "state": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 2,
+      "median": 2,
+      "max": 13
+     },
+     "distinct": {
+      "VA": 4,
+      "TX": 4,
+      "OH": 3,
+      "OR": 2,
+      "WI": 2,
+      "TN": 2,
+      "LA": 1,
+      "Meath": 1,
+      "GA": 1,
+      "WA": 1,
+      "IN": 1,
+      "NM": 1,
+      "MI": 1,
+      "IA": 1,
+      "Kymenlaakso": 1,
+      "MO": 1,
+      "South Karelia": 1,
+      "Abu Dhabi": 1,
+      "Riyadh": 1,
+      "Gujarat": 1,
+      "Hebei": 1,
+      "Guizhou": 1
+     }
+    },
+    "status": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 7,
+      "median": 11,
+      "max": 18
+     },
+     "distinct": {
+      "Operational": 17,
+      "Under construction": 11,
+      "Expanding": 3,
+      "Planned": 2
+     }
+    },
+    "total": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 33
+     },
+     "numeric": {
+      "min": 2000,
+      "max": 15000,
+      "sum": 221500,
+      "zeros": 0,
+      "count": 33
+     },
+     "distinct": {
+      "8000": 5,
+      "4000": 4,
+      "9000": 4,
+      "5000": 3,
+      "7000": 3,
+      "4500": 3,
+      "12000": 2,
+      "10000": 2,
+      "3000": 2,
+      "3500": 2,
+      "15000": 1,
+      "2000": 1,
+      "6000": 1
+     }
+    },
+    "verified": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "list": 33
+     }
+    },
+    "walls": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 33
+     },
+     "text_len": {
+      "min": 33,
+      "median": 60,
+      "max": 126
+     }
+    },
+    "workload": {
+     "n": 33,
+     "present": 33,
+     "substantive": 33,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "list": 33
+     }
+    }
+   },
+   "status": {
+    "Expanding": 3,
+    "Under construction": 11,
+    "Operational": 17,
+    "Planned": 2
+   },
+   "locPrecision": {
+    "site": 25,
+    "metro": 5,
+    "county": 2,
+    "municipality": 1
+   },
+   "country": {
+    "USA": 25,
+    "Ireland": 1,
+    "Finland": 2,
+    "UAE": 1,
+    "Saudi Arabia": 1,
+    "India": 1,
+    "China": 2
+   },
+   "operator": {
+    "Meta": 4,
+    "Google": 4,
+    "Microsoft": 3,
+    "AWS": 2,
+    "Oracle": 2,
+    "xAI": 2,
+    "Crusoe / Oracle": 1,
+    "Vantage Data Centers": 1,
+    "SoftBank / Oracle": 1,
+    "Related Digital / Oracle": 1,
+    "QTS (Blackstone)": 1,
+    "Equinix": 1,
+    "Digital Realty": 1,
+    "CyrusOne": 1,
+    "CoreWeave": 1,
+    "Lambda": 1,
+    "Nebius": 1,
+    "Nscale / G42": 1,
+    "Humain (PIF)": 1,
+    "Reliance Industries": 1,
+    "Alibaba Cloud": 1,
+    "Huawei Cloud": 1
+   },
+   "verified_layer_counts": {
+    "land": 32,
+    "gc": 10,
+    "power": 33,
+    "cooling": 5,
+    "walls": 1,
+    "compute": 5,
+    "mep": 1
+   },
+   "verified_per_campus": {
+    "4": 4,
+    "3": 7,
+    "2": 20,
+    "5": 2
+   },
+   "sources_per_campus": {
+    "min": 1,
+    "max": 4,
+    "total": 48,
+    "with_url": 48
+   },
+   "origin_templated_stub": 33,
+   "legal_populated_ids": [
+    "hyperion",
+    "prometheus",
+    "prineville",
+    "clonee",
+    "fairwater-wi",
+    "fairwater-ga",
+    "rainier",
+    "ashburn",
+    "frontier",
+    "dona-ana",
+    "lordstown",
+    "saline",
+    "port-washington",
+    "colossus-1",
+    "colossus-2",
+    "council-bluffs",
+    "new-albany",
+    "dalles",
+    "qts-richmond",
+    "coreweave-denton",
+    "lambda-kc",
+    "nebius-fi"
+   ],
+   "anchor_len_gt80_ids": [
+    "hyperion",
+    "fairwater-wi",
+    "rainier",
+    "stargate-abilene",
+    "frontier",
+    "lordstown",
+    "saline",
+    "port-washington",
+    "colossus-1",
+    "colossus-2",
+    "coreweave-denton"
+   ],
+   "gc_class": {
+    "named_specific": 3,
+    "portfolio_assignment_modeled": 16,
+    "undisclosed_or_not_consolidated": 9,
+    "self_or_inhouse": 5
+   },
+   "gc_class_by_id": {
+    "hyperion": "named_specific",
+    "prometheus": "portfolio_assignment_modeled",
+    "prineville": "portfolio_assignment_modeled",
+    "clonee": "portfolio_assignment_modeled",
+    "fairwater-wi": "portfolio_assignment_modeled",
+    "fairwater-ga": "portfolio_assignment_modeled",
+    "quincy": "portfolio_assignment_modeled",
+    "rainier": "undisclosed_or_not_consolidated",
+    "ashburn": "portfolio_assignment_modeled",
+    "stargate-abilene": "named_specific",
+    "frontier": "portfolio_assignment_modeled",
+    "dona-ana": "undisclosed_or_not_consolidated",
+    "lordstown": "undisclosed_or_not_consolidated",
+    "saline": "named_specific",
+    "port-washington": "undisclosed_or_not_consolidated",
+    "colossus-1": "self_or_inhouse",
+    "colossus-2": "self_or_inhouse",
+    "council-bluffs": "portfolio_assignment_modeled",
+    "new-albany": "portfolio_assignment_modeled",
+    "dalles": "portfolio_assignment_modeled",
+    "hamina": "portfolio_assignment_modeled",
+    "qts-richmond": "portfolio_assignment_modeled",
+    "equinix-ashburn": "portfolio_assignment_modeled",
+    "digital-ashburn": "portfolio_assignment_modeled",
+    "cyrusone-dfw": "portfolio_assignment_modeled",
+    "coreweave-denton": "self_or_inhouse",
+    "lambda-kc": "undisclosed_or_not_consolidated",
+    "nebius-fi": "undisclosed_or_not_consolidated",
+    "stargate-uae": "undisclosed_or_not_consolidated",
+    "humain": "undisclosed_or_not_consolidated",
+    "reliance-jamnagar": "undisclosed_or_not_consolidated",
+    "alibaba-zhangbei": "self_or_inhouse",
+    "huawei-guian": "self_or_inhouse"
+   },
+   "dupes": {
+    "id": {},
+    "name": {},
+    "coords": {}
+   },
+   "mw_sum": 27549,
+   "inv_sum_usd_bn": 239.2,
+   "mw_vs_peak_total": [
+    {
+     "id": "prometheus",
+     "mw": 1000,
+     "peak": 3000,
+     "total": 8000
+    },
+    {
+     "id": "prineville",
+     "mw": 450,
+     "peak": 1200,
+     "total": 5000
+    },
+    {
+     "id": "clonee",
+     "mw": 240,
+     "peak": 1500,
+     "total": 4000
+    },
+    {
+     "id": "fairwater-wi",
+     "mw": 1000,
+     "peak": 3000,
+     "total": 10000
+    },
+    {
+     "id": "fairwater-ga",
+     "mw": 1000,
+     "peak": 2500,
+     "total": 7000
+    },
+    {
+     "id": "quincy",
+     "mw": 400,
+     "peak": 1500,
+     "total": 4500
+    },
+    {
+     "id": "rainier",
+     "mw": 1200,
+     "peak": 3500,
+     "total": 9000
+    },
+    {
+     "id": "ashburn",
+     "mw": 2000,
+     "peak": 4000,
+     "total": 15000
+    },
+    {
+     "id": "stargate-abilene",
+     "mw": 1200,
+     "peak": 5000,
+     "total": 10000
+    },
+    {
+     "id": "frontier",
+     "mw": 1400,
+     "peak": 4000,
+     "total": 12000
+    },
+    {
+     "id": "dona-ana",
+     "mw": 1000,
+     "peak": 2500,
+     "total": 8000
+    },
+    {
+     "id": "lordstown",
+     "mw": 1000,
+     "peak": 2500,
+     "total": 8000
+    },
+    {
+     "id": "saline",
+     "mw": 1000,
+     "peak": 3000,
+     "total": 9000
+    },
+    {
+     "id": "port-washington",
+     "mw": 1000,
+     "peak": 2500,
+     "total": 8000
+    },
+    {
+     "id": "colossus-1",
+     "mw": 250,
+     "peak": 1500,
+     "total": 3000
+    },
+    {
+     "id": "colossus-2",
+     "mw": 1000,
+     "peak": 2500,
+     "total": 7000
+    },
+    {
+     "id": "council-bluffs",
+     "mw": 1000,
+     "peak": 2000,
+     "total": 9000
+    },
+    {
+     "id": "new-albany",
+     "mw": 600,
+     "peak": 1500,
+     "total": 5000
+    },
+    {
+     "id": "dalles",
+     "mw": 300,
+     "peak": 1200,
+     "total": 4000
+    },
+    {
+     "id": "hamina",
+     "mw": 200,
+     "peak": 1000,
+     "total": 3500
+    },
+    {
+     "id": "qts-richmond",
+     "mw": 500,
+     "peak": 2000,
+     "total": 7000
+    },
+    {
+     "id": "equinix-ashburn",
+     "mw": 250,
+     "peak": 800,
+     "total": 4000
+    },
+    {
+     "id": "digital-ashburn",
+     "mw": 300,
+     "peak": 1000,
+     "total": 4500
+    },
+    {
+     "id": "cyrusone-dfw",
+     "mw": 250,
+     "peak": 1200,
+     "total": 4000
+    },
+    {
+     "id": "coreweave-denton",
+     "mw": 394,
+     "peak": 1000,
+     "total": 3000
+    },
+    {
+     "id": "lambda-kc",
+     "mw": 240,
+     "peak": 1500,
+     "total": 4500
+    },
+    {
+     "id": "nebius-fi",
+     "mw": 75,
+     "peak": 600,
+     "total": 2000
+    },
+    {
+     "id": "stargate-uae",
+     "mw": 1000,
+     "peak": 2500,
+     "total": 8000
+    },
+    {
+     "id": "humain",
+     "mw": 500,
+     "peak": 2000,
+     "total": 6000
+    },
+    {
+     "id": "reliance-jamnagar",
+     "mw": 1000,
+     "peak": 3000,
+     "total": 9000
+    },
+    {
+     "id": "alibaba-zhangbei",
+     "mw": 500,
+     "peak": 1500,
+     "total": 5000
+    },
+    {
+     "id": "huawei-guian",
+     "mw": 300,
+     "peak": 1000,
+     "total": 3500
+    }
+   ],
+   "zero_or_null_numerics": {
+    "mw": [],
+    "inv": [],
+    "acres": [],
+    "sqft": [],
+    "buildings": [],
+    "gpuNum": [
+     "hyperion",
+     "prometheus",
+     "prineville",
+     "clonee",
+     "fairwater-wi",
+     "fairwater-ga",
+     "quincy",
+     "ashburn",
+     "frontier",
+     "dona-ana",
+     "lordstown",
+     "saline",
+     "port-washington",
+     "council-bluffs",
+     "new-albany",
+     "dalles",
+     "hamina",
+     "qts-richmond",
+     "equinix-ashburn",
+     "digital-ashburn",
+     "cyrusone-dfw",
+     "lambda-kc",
+     "nebius-fi",
+     "stargate-uae",
+     "humain",
+     "reliance-jamnagar",
+     "alibaba-zhangbei",
+     "huawei-guian"
+    ],
+    "phases": [],
+    "peak": [],
+    "total": [],
+    "months": []
+   },
+   "date_ranges": {
+    "start": [
+     2005,
+     2025
+    ],
+    "online": [
+     2006,
+     2027
+    ]
+   },
+   "online_before_start": [],
+   "free_text_mentions": {
+    "lender_debt_loan": {
+     "count": 2,
+     "of": 33,
+     "ids": [
+      "stargate-abilene",
+      "frontier"
+     ]
+    },
+    "equity_jv_investor": {
+     "count": 4,
+     "of": 33,
+     "ids": [
+      "hyperion",
+      "stargate-abilene",
+      "coreweave-denton",
+      "humain"
+     ]
+    },
+    "incentive_tax": {
+     "count": 19,
+     "of": 33,
+     "ids": [
+      "hyperion",
+      "prometheus",
+      "prineville",
+      "fairwater-wi",
+      "fairwater-ga",
+      "rainier",
+      "stargate-abilene",
+      "frontier",
+      "dona-ana",
+      "lordstown",
+      "saline",
+      "port-washington",
+      "colossus-1",
+      "colossus-2",
+      "council-bluffs",
+      "new-albany",
+      "cyrusone-dfw",
+      "lambda-kc",
+      "reliance-jamnagar"
+     ]
+    },
+    "design_architect_engineer": {
+     "count": 0,
+     "of": 33,
+     "ids": []
+    },
+    "workforce_jobs": {
+     "count": 3,
+     "of": 33,
+     "ids": [
+      "fairwater-wi",
+      "rainier",
+      "council-bluffs"
+     ]
+    },
+    "community_opposition_hearing": {
+     "count": 6,
+     "of": 33,
+     "ids": [
+      "hyperion",
+      "clonee",
+      "rainier",
+      "ashburn",
+      "dona-ana",
+      "saline"
+     ]
+    },
+    "maintenance_ops_contract": {
+     "count": 0,
+     "of": 33,
+     "ids": []
+    },
+    "ownership_transfer": {
+     "count": 4,
+     "of": 33,
+     "ids": [
+      "hyperion",
+      "prineville",
+      "coreweave-denton",
+      "nebius-fi"
+     ]
+    },
+    "decommissioning": {
+     "count": 0,
+     "of": 33,
+     "ids": []
+    },
+    "water": {
+     "count": 8,
+     "of": 33,
+     "ids": [
+      "hyperion",
+      "prineville",
+      "clonee",
+      "fairwater-wi",
+      "dona-ana",
+      "port-washington",
+      "dalles",
+      "huawei-guian"
+     ]
+    },
+    "interconnection_queue_tariff": {
+     "count": 12,
+     "of": 33,
+     "ids": [
+      "frontier",
+      "dona-ana",
+      "lordstown",
+      "saline",
+      "colossus-2",
+      "council-bluffs",
+      "equinix-ashburn",
+      "digital-ashburn",
+      "coreweave-denton",
+      "lambda-kc",
+      "stargate-uae",
+      "humain"
+     ]
+    },
+    "oem_equipment": {
+     "count": 8,
+     "of": 33,
+     "ids": [
+      "hyperion",
+      "fairwater-wi",
+      "ashburn",
+      "colossus-1",
+      "colossus-2",
+      "equinix-ashburn",
+      "coreweave-denton",
+      "lambda-kc"
+     ]
+    },
+    "permit": {
+     "count": 10,
+     "of": 33,
+     "ids": [
+      "fairwater-wi",
+      "fairwater-ga",
+      "frontier",
+      "dona-ana",
+      "lordstown",
+      "colossus-1",
+      "colossus-2",
+      "qts-richmond",
+      "lambda-kc",
+      "nebius-fi"
+     ]
+    },
+    "litigation": {
+     "count": 16,
+     "of": 33,
+     "ids": [
+      "prineville",
+      "clonee",
+      "fairwater-wi",
+      "rainier",
+      "ashburn",
+      "dona-ana",
+      "lordstown",
+      "port-washington",
+      "colossus-1",
+      "colossus-2",
+      "council-bluffs",
+      "new-albany",
+      "qts-richmond",
+      "coreweave-denton",
+      "lambda-kc",
+      "nebius-fi"
+     ]
+    },
+    "expansion_phase": {
+     "count": 9,
+     "of": 33,
+     "ids": [
+      "hyperion",
+      "prineville",
+      "quincy",
+      "stargate-abilene",
+      "dona-ana",
+      "council-bluffs",
+      "dalles",
+      "coreweave-denton",
+      "stargate-uae"
+     ]
+    }
+   },
+   "dc_aux": {
+    "phases": 10,
+    "ramp": 13,
+    "costSplit": 9,
+    "roles": 12,
+    "supplyChain": 13
+   }
+  },
+  "nj10": {
+   "n": 10,
+   "names": [
+    "CoreWeave NEST 11",
+    "DataOne Vineland (Nebius)",
+    "QTS Piscataway",
+    "Iron Mountain NJE-1",
+    "Equinix Secaucus campus",
+    "Digital Realty New Jersey portfolio",
+    "Centersquare EWR3-A",
+    "CyrusOne NYM1",
+    "T-Mobile Parsippany",
+    "CoreWeave Edison"
+   ],
+   "dossier_fields": {
+    "city": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 23,
+      "median": 25,
+      "max": 30
+     },
+     "distinct": {
+      "Edison, Middlesex County": 2,
+      "Kenilworth, Union County": 1,
+      "Vineland, Cumberland County": 1,
+      "Piscataway, Middlesex County": 1,
+      "Secaucus, Hudson County": 1,
+      "Clifton, Parsippany and others": 1,
+      "Newark/Elizabeth corridor": 1,
+      "Somerset, Somerset County": 1,
+      "Parsippany, Morris County": 1
+     }
+    },
+    "confidence": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 8,
+      "median": 8,
+      "max": 8
+     },
+     "distinct": {
+      "reported": 7,
+      "verified": 3
+     }
+    },
+    "cooling": {
+     "n": 10,
+     "present": 10,
+     "substantive": 9,
+     "explicit_undisclosed_or_na": 1,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 13,
+      "median": 33,
+      "max": 72
+     },
+     "distinct": {
+      "Retrofit mechanical plant; chiller and boiler infrastructure reused": 1,
+      "Closed-loop cooling, about seven Olympic pools of water per year avoided": 1,
+      "Air-cooled and chilled-water plant; 2 MW on-site solar": 1,
+      "Purpose-built chilled-water plant": 1,
+      "Chilled water and direct expansion, building by building": 1,
+      "Mixed legacy and upgraded plants": 1,
+      "Legacy colocation plant": 1,
+      "Chilled water": 1,
+      "Enterprise-grade plant": 1,
+      "Not disclosed": 1
+     }
+    },
+    "cost": {
+     "n": 10,
+     "present": 10,
+     "substantive": 2,
+     "explicit_undisclosed_or_na": 8,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 10,
+      "median": 11,
+      "max": 40
+     },
+     "distinct": {
+      "Undisclosed": 8,
+      "$1.76-1.8B": 1,
+      "$1.5B+ community investment (QTS figure)": 1
+     }
+    },
+    "detail": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 94,
+      "median": 197,
+      "max": 258
+     },
+     "distinct": {
+      "392,600 sq ft: 108,100 sq ft new plus 284,500 sq ft retrofit of NEST 11. Construction began mid-September 2025; operational early 2027. First award under Next New Jersey Program - AI: $250M over five years, 143 jobs.": 1,
+      "Nebius is the tenant and installs the GPU fleet. About 200 permanent and 1,000 construction jobs. A $17B Microsoft AI capacity agreement with Nebius underpins the site. Vineland planning-board approval in 2026 followed a January town hall and local backlash.": 1,
+      "The largest operating AI-capable campus in the state by square footage: about 360,000 sq ft. QTS has added 15 MW of critical power and 50,000 sq ft of raised floor, with two further data centers planned on the adjacent land.": 1,
+      "830,000 sq ft, TIA-942 certified, about 30 miles from New York. One of the few large purpose-built, non-retrofit facilities in the state.": 1,
+      "NY2, NY3, NY4 and NY6 form the core. NY3 is Equinix's largest site in the New York metro; NY4 is about 339,000 sq ft with 18 MW. This is interconnection and financial-trading load first, AI second.": 1,
+      "The widest footprint in the state by site count, but low average density. The portfolio is a retrofit candidate set rather than a single AI campus.": 1,
+      "Part of an eight-site, 55 MW New Jersey portfolio. EWR3-A is the densest asset in that estate.": 1,
+      "800 Cottontail Lane, Somerset (CyrusOne site page): 430,000 sq ft, 23 MW total IT. Second NJ site NYM2 Totowa: 6 MW critical IT per CyrusOne.": 1,
+      "EPA registry lists 4 Sylvan Way as a wireless switching/regional office facility, not a commercial colo. The 40 MW figure circulating in trackers is unconfirmed (one tracker withdrew its listing Nov 2026); HQ building marketed for sale ~$16M.": 1,
+      "Reported as a 100 MW AI build in the Edison cluster, separate from Kenilworth. This is the site most in need of primary confirmation.": 1
+     }
+    },
+    "developer": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 7,
+      "median": 14,
+      "max": 46
+     },
+     "distinct": {
+      "CoreWeave, self-developing": 1,
+      "DataOne Vineland LLC, build-to-suit for Nebius": 1,
+      "QTS Realty Trust": 1,
+      "Iron Mountain Data Centers": 1,
+      "Equinix": 1,
+      "Digital Realty": 1,
+      "Centersquare": 1,
+      "CyrusOne": 1,
+      "T-Mobile": 1,
+      "CoreWeave": 1
+     }
+    },
+    "gc": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 22,
+      "median": 22,
+      "max": 61
+     },
+     "distinct": {
+      "Not publicly disclosed": 8,
+      "Northeast Precast, Vineland (construction lead)": 1,
+      "Gray (QTS repeat builder; not confirmed for every NJ package)": 1
+     }
+    },
+    "land": {
+     "n": 10,
+     "present": 10,
+     "substantive": 8,
+     "explicit_undisclosed_or_na": 2,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 13,
+      "median": 56,
+      "max": 158
+     },
+     "distinct": {
+      "Not disclosed": 2,
+      "Former Merck HQ; Onyx Equities/Machine Investment Group bought 102-108 acres in 2023 for $187.5M; CoreWeave bought NEST 11 plus 27 acres in Aug 2025 for $322M": 1,
+      "DataOne owns the land and develops the campus; land assembly and price not disclosed": 1,
+      "38-acre campus acquired from DuPont Fabros in 2016 for about $125M; adjacent 57-acre site for two more buildings": 1,
+      "43-acre purpose-built campus at 3003 Woodbridge Avenue; prior ownership not disclosed": 1,
+      "Assembled campus; individual deeds and prices not public": 1,
+      "Portfolio and industrial acquisitions over two decades": 1,
+      "Former Cyxtera/Evoque portfolio": 1,
+      "Corporate campus": 1
+     }
+    },
+    "lat": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "float": 10
+     },
+     "numeric": {
+      "min": 39.486,
+      "max": 40.86,
+      "sum": 405.526,
+      "zeros": 0,
+      "count": 10
+     },
+     "distinct": {
+      "40.6865": 1,
+      "39.486": 1,
+      "40.549": 1,
+      "40.528": 1,
+      "40.789": 1,
+      "40.85": 1,
+      "40.72": 1,
+      "40.538": 1,
+      "40.86": 1,
+      "40.52": 1
+     }
+    },
+    "locPrecision": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 4,
+      "median": 5,
+      "max": 12
+     },
+     "distinct": {
+      "site": 5,
+      "municipality": 4,
+      "metro": 1
+     }
+    },
+    "lon": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "float": 10
+     },
+     "numeric": {
+      "min": -75.026,
+      "max": -74.056,
+      "sum": -743.949,
+      "zeros": 0,
+      "count": 10
+     },
+     "distinct": {
+      "-74.2925": 1,
+      "-75.026": 1,
+      "-74.464": 1,
+      "-74.395": 1,
+      "-74.056": 1,
+      "-74.16": 1,
+      "-74.19": 1,
+      "-74.5457": 1,
+      "-74.42": 1,
+      "-74.4": 1
+     }
+    },
+    "mw": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 5,
+      "median": 21,
+      "max": 53
+     },
+     "distinct": {
+      "40 MW planned load (NEST 11) \u00b7 250 MW campus reported": 1,
+      "350 MW campus / 300 MW Nebius": 1,
+      "~145 MW across 4 sites": 1,
+      "25.6-30 MW": 1,
+      "126 MW across 10 NJ sites": 1,
+      "45 MW across 13 sites": 1,
+      "55 MW portfolio": 1,
+      "40 MW": 1,
+      "40 MW portfolio": 1,
+      "100 MW": 1
+     }
+    },
+    "name": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 13,
+      "median": 19,
+      "max": 35
+     },
+     "distinct": {
+      "CoreWeave NEST 11": 1,
+      "DataOne Vineland (Nebius)": 1,
+      "QTS Piscataway": 1,
+      "Iron Mountain NJE-1": 1,
+      "Equinix Secaucus campus": 1,
+      "Digital Realty New Jersey portfolio": 1,
+      "Centersquare EWR3-A": 1,
+      "CyrusOne NYM1": 1,
+      "T-Mobile Parsippany": 1,
+      "CoreWeave Edison": 1
+     }
+    },
+    "power": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 5,
+      "median": 49,
+      "max": 69
+     },
+     "distinct": {
+      "PSE&G": 3,
+      "Existing 50 MW substation, cogeneration, PSE&G; 31 on-site generators": 1,
+      "On-site off-grid Bloom Energy fuel cells; grid backup": 1,
+      "PSE&G; 52 MW existing critical capacity plus 15 MW expansion": 1,
+      "Utility service; 100% renewable energy contracted": 1,
+      "PSE&G; multiple utility feeds and on-site generation": 1,
+      "PSE&G and JCP&L depending on site": 1,
+      "JCP&L": 1
+     }
+    },
+    "status": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 9,
+      "median": 18,
+      "max": 29
+     },
+     "distinct": {
+      "Operating": 5,
+      "Under construction": 2,
+      "Operating with expansion": 2,
+      "First power block operational": 1
+     }
+    }
+   },
+   "layer_key_alignment": {
+    "NJ_RESEARCH.projects": {
+     "keys": 10,
+     "missing_vs_dossier": [],
+     "extra_vs_dossier": []
+    },
+    "NJ_MAINTENANCE": {
+     "keys": 10,
+     "missing_vs_dossier": [],
+     "extra_vs_dossier": []
+    },
+    "NJ_ORIGIN": {
+     "keys": 10,
+     "missing_vs_dossier": [],
+     "extra_vs_dossier": []
+    },
+    "NJ_TRADES": {
+     "keys": 10,
+     "missing_vs_dossier": [],
+     "extra_vs_dossier": []
+    },
+    "NJ_VERIFY": {
+     "keys": 10,
+     "missing_vs_dossier": [],
+     "extra_vs_dossier": []
+    }
+   },
+   "dossier_status": {
+    "CoreWeave NEST 11": "Under construction",
+    "DataOne Vineland (Nebius)": "First power block operational",
+    "QTS Piscataway": "Operating with expansion",
+    "Iron Mountain NJE-1": "Operating",
+    "Equinix Secaucus campus": "Operating with expansion",
+    "Digital Realty New Jersey portfolio": "Operating",
+    "Centersquare EWR3-A": "Operating",
+    "CyrusOne NYM1": "Operating",
+    "T-Mobile Parsippany": "Operating",
+    "CoreWeave Edison": "Under construction"
+   },
+   "dossier_mw": {
+    "CoreWeave NEST 11": "40 MW planned load (NEST 11) \u00b7 250 MW campus reported",
+    "DataOne Vineland (Nebius)": "350 MW campus / 300 MW Nebius",
+    "QTS Piscataway": "~145 MW across 4 sites",
+    "Iron Mountain NJE-1": "25.6-30 MW",
+    "Equinix Secaucus campus": "126 MW across 10 NJ sites",
+    "Digital Realty New Jersey portfolio": "45 MW across 13 sites",
+    "Centersquare EWR3-A": "55 MW portfolio",
+    "CyrusOne NYM1": "40 MW",
+    "T-Mobile Parsippany": "40 MW portfolio",
+    "CoreWeave Edison": "100 MW"
+   },
+   "dossier_cost": {
+    "CoreWeave NEST 11": "$1.76-1.8B",
+    "DataOne Vineland (Nebius)": "Undisclosed",
+    "QTS Piscataway": "$1.5B+ community investment (QTS figure)",
+    "Iron Mountain NJE-1": "Undisclosed",
+    "Equinix Secaucus campus": "Undisclosed",
+    "Digital Realty New Jersey portfolio": "Undisclosed",
+    "Centersquare EWR3-A": "Undisclosed",
+    "CyrusOne NYM1": "Undisclosed",
+    "T-Mobile Parsippany": "Undisclosed",
+    "CoreWeave Edison": "Undisclosed"
+   },
+   "dossier_gc": {
+    "CoreWeave NEST 11": "Not publicly disclosed",
+    "DataOne Vineland (Nebius)": "Northeast Precast, Vineland (construction lead)",
+    "QTS Piscataway": "Gray (QTS repeat builder; not confirmed for every NJ package)",
+    "Iron Mountain NJE-1": "Not publicly disclosed",
+    "Equinix Secaucus campus": "Not publicly disclosed",
+    "Digital Realty New Jersey portfolio": "Not publicly disclosed",
+    "Centersquare EWR3-A": "Not publicly disclosed",
+    "CyrusOne NYM1": "Not publicly disclosed",
+    "T-Mobile Parsippany": "Not publicly disclosed",
+    "CoreWeave Edison": "Not publicly disclosed"
+   },
+   "dossier_confidence": {
+    "verified": 3,
+    "reported": 7
+   },
+   "dossier_locPrecision": {
+    "site": 5,
+    "municipality": 4,
+    "metro": 1
+   },
+   "research_fields": {
+    "builder": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 182,
+      "median": 237,
+      "max": 414
+     },
+     "distinct": {
+      "CoreWeave, self-developing (affiliate CW NEST Tenant LLC / CW Grosbeaks Nest Urban Renewal LLC). No GC named in any public source found. Power work: CoreWeave-funded substation build with PSE&G.": 1,
+      "DataOne Vineland LLC \u2014 'AI factory designer, builder, owner and operator'. Construction led by Northeast Precast (Vineland-based, per Nebius). Nebius is tenant/operator of the GPU halls for Microsoft workloads.": 1,
+      "QTS Data Centers (developer/operator). Acquired the 360,000 sq ft campus from DuPont Fabros in 2016. No GC named in public sources found; expansion topped out Aug 2022 with QTS's construction partners (unnamed).": 1,
+      "Iron Mountain Data Centers (owner/operator, 3003 Woodbridge Ave, Edison). Named contractors on the public record: Etzel Engineering & Build (infrastructure upgrades \u2014 4th Systecon chiller plant, 4\u00d72.5 MW generators, switchgear replacement); Holder Construction Group as GC with Redpoint Contracting (underground utilities, 2019 phase); TBL Mission Critical (modular data center delivery, $25M, completed Apr 2024).": 1,
+      "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen). Individual building GCs and contract values are not disclosed in public sources found.": 1,
+      "Digital Realty (owner/operator). Named builder on the public record: DPR Construction \u2014 10 projects at the Piscataway facility since 2009 (62,000 sq ft of delivered data-center/PBB/fit-out work, 9.75 MW critical across four suites), which DPR credits as its entry to the NJ market.": 1,
+      "Centersquare (Brookfield-backed owner/operator; formerly Cyxtera campuses). EWR2 Weehawken (300 JFK Blvd E / 1919 Park Ave) and EWR3 Piscataway (3 Corporate Place). Building contractors and contract values not disclosed in public sources found.": 1,
+      "CyrusOne (owner/operator). NYM1 Somerset (800 Cottontail Lane) and NYM2 Totowa. The dossier previously listed NYM1's location as undisclosed; CyrusOne's own site pages now publish both addresses \u2014 the register coordinates have been corrected accordingly (Somerset/Totowa, see site map).": 1,
+      "Correction to the dossier: the Parsippany site (4 Sylvan Way) is T-Mobile's regional switching/office facility per the EPA facility registry \u2014 not a commercial colocation data center. T-Mobile is owner/operator; no outside builder named.": 1,
+      "Reported as a CoreWeave ~100 MW build in Edison (Middlesex County). No address, GC, permits or company announcement found in public sources searched \u2014 treat as reported/unconfirmed until a primary source appears.": 1
+     }
+    },
+    "contracts": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "list": 10
+     }
+    },
+    "legal": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "list": 10
+     }
+    },
+    "sources": {
+     "n": 10,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "list": 10
+     }
+    },
+    "workforce": {
+     "n": 10,
+     "present": 10,
+     "substantive": 7,
+     "explicit_undisclosed_or_na": 3,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 53,
+      "median": 167,
+      "max": 254
+     },
+     "distinct": {
+      "Company: 1,500+ union construction jobs and 143 permanent jobs at >=$79,000 (median $86,614). Borough ordinance finding: 600 construction jobs and 20-25 permanent jobs. Both figures are published; they do not reconcile \u2014 shown side by side, not averaged.": 1,
+      "~1,000 construction jobs and ~200 permanent on-site jobs (Nebius/DataOne; ~90% of employees local). Rowan University paid co-op pipeline agreed Sep 2026 (first students from spring 2027).": 1,
+      "Expansion reporting cites 21,000+ site hours worked (2022). No published construction headcount or permanent-jobs figure found.": 1,
+      "No published construction headcount. Operations hiring is public: Critical Facility Technician roles at $64,800\u2013$81,000 (lead roles $78,400\u2013$98,000), 24\u00d77 shift teams.": 1,
+      "No published construction headcount for NJ builds. Secaucus/Carteret operations teams are actively hired (Critical Facilities IV/V, customer operations) \u2014 roles public, headcount undisclosed.": 1,
+      "No published NJ construction headcount found. Operations hiring public (Clifton/Piscataway roles).": 1,
+      "Not disclosed for NJ sites in sources searched. 24/7 remote-hands operations staffing is standard for the portfolio; no headcount published.": 1,
+      "Not disclosed in sources searched for either NJ site.": 1,
+      "Not disclosed as a data-center workforce. The campus is a regional office/switching operation; a third-party tracker's '40 MW East Coast Hub' listing was withdrawn in Nov 2026 for lack of a public source.": 1,
+      "Undisclosed \u2014 no construction or permanent jobs figure found in any source searched.": 1
+     }
+    }
+   },
+   "contracts": {
+    "rows": 18,
+    "per_project": {
+     "CoreWeave NEST 11": 5,
+     "DataOne Vineland (Nebius)": 2,
+     "QTS Piscataway": 2,
+     "Iron Mountain NJE-1": 3,
+     "Equinix Secaucus campus": 1,
+     "Digital Realty New Jersey portfolio": 1,
+     "Centersquare EWR3-A": 1,
+     "CyrusOne NYM1": 1,
+     "T-Mobile Parsippany": 1,
+     "CoreWeave Edison": 1
+    },
+    "conf": {
+     "verified": 4,
+     "reported": 14
+    },
+    "amount_undisclosed": 8,
+    "amount_with_dollar": 10,
+    "keys": [
+     "amount",
+     "conf",
+     "what",
+     "who"
+    ]
+   },
+   "legal_rows": {
+    "rows": 14,
+    "per_project": {
+     "CoreWeave NEST 11": 2,
+     "DataOne Vineland (Nebius)": 4,
+     "QTS Piscataway": 1,
+     "Iron Mountain NJE-1": 1,
+     "Equinix Secaucus campus": 1,
+     "Digital Realty New Jersey portfolio": 1,
+     "Centersquare EWR3-A": 1,
+     "CyrusOne NYM1": 1,
+     "T-Mobile Parsippany": 1,
+     "CoreWeave Edison": 1
+    },
+    "conf": {
+     "reported": 12,
+     "verified": 2
+    },
+    "keys": [
+     "conf",
+     "what"
+    ],
+    "none_found_led": 7
+   },
+   "research_sources": {
+    "per_project": {
+     "CoreWeave NEST 11": 3,
+     "DataOne Vineland (Nebius)": 4,
+     "QTS Piscataway": 2,
+     "Iron Mountain NJE-1": 3,
+     "Equinix Secaucus campus": 1,
+     "Digital Realty New Jersey portfolio": 1,
+     "Centersquare EWR3-A": 1,
+     "CyrusOne NYM1": 2,
+     "T-Mobile Parsippany": 2,
+     "CoreWeave Edison": 2
+    },
+    "total": 21,
+    "shape": "array [label,url]"
+   },
+   "NJ_ORIGIN": {
+    "fields": {
+     "commissioning": {
+      "n": 10,
+      "present": 10,
+      "substantive": 3,
+      "explicit_undisclosed_or_na": 7,
+      "empty_or_missing": 0,
+      "null": 0,
+      "types": {
+       "str": 10
+      },
+      "text_len": {
+       "min": 15,
+       "median": 129,
+       "max": 230
+      },
+      "distinct": {
+       "Undisclosed \u2014 no commissioning agent named publicly. Construction end Dec 2026 / operations from Jan 2027 per company/borough materials.": 1,
+       "Undisclosed by name. Practical commissioning reality is documented adversely: 16 generators online Oct 2025 without air permits, 62 by Jun 2026 \u2014 energisation ran ahead of permitting (NJDEP $1.07M penalty, Dec 2026 consent order).": 1,
+       "Undisclosed by name for original build and expansion in sources searched.": 1,
+       "Undisclosed by named agent. Facility is TIA-942 certified, concurrently maintainable, N+1 cooling with liquid cooling available (operator page).": 1,
+       "Undisclosed by named agent per site in sources searched.": 1,
+       "Undisclosed by named agent in sources searched; Highland/DPR scopes include commissioning oversight/close-out at portfolio level (firm pages).": 1,
+       "Undisclosed by named agent.": 1,
+       "Undisclosed by named agent. CyrusOne site page states design/construction/commissioning to enterprise standards (no agent named).": 1,
+       "Not applicable.": 1,
+       "Undisclosed \u2014 no build record found.": 1
+      }
+     },
+     "design": {
+      "n": 10,
+      "present": 10,
+      "substantive": 8,
+      "explicit_undisclosed_or_na": 2,
+      "empty_or_missing": 0,
+      "null": 0,
+      "types": {
+       "str": 10
+      },
+      "text_len": {
+       "min": 50,
+       "median": 224,
+       "max": 310
+      },
+      "distinct": {
+       "Design firm/GC not named in public sources found. Borough record names an independent technical review (Ostergaard report in the borough packet) and engineer Dan Miola as a project witness; rooftop air handlers + on-grade chiller plant + generator yard per that review.": 1,
+       "Named on the public record: Northeast Precast (construction lead/GC role; city inspections May 2025\u2013Apr 2026 list NEP as site agent), E-Finity Distributed Generation LLC (distributed generation/fuel cells), Bala Consulting Engineers, Building Theory (DataOne award credit). Full design team/values undisclosed.": 1,
+       "Original design by DuPont Fabros (in-house development model typical for DFT); expansion design team/GC not named publicly. QTS standard 'Freedom' design referenced for its newer campuses, not confirmed for Piscataway works.": 1,
+       "Original conversion by IO Data Centers. Later capital works: Etzel Engineering & Build ($28M upgrades), Holder Construction GC / Redpoint utilities (2019), TBL Mission Critical modular delivery ($25M, 2024). Architects/engineers of record for the original conversion not named in sources searched.": 1,
+       "Building-level architects/GCs for NY-series phases not named in sources searched. Equinix runs a global design & construction (GDC) organisation in-house (company careers/org pages).": 1,
+       "Named: Highland Associates \u2014 architectural & engineering services for master planning of the Piscataway campus plus PBB and tenant-suite design (incl. 1,200 kW suite work 2017\u20132020). DPR Construction delivered 10 projects there (62,000 sq ft, 9.75 MW critical).": 1,
+       "Original Cyxtera-era design teams not named in sources searched for EWR3. Operator spec sheets publish power/cooling/security standards (see legal note on conflicting MW figures).": 1,
+       "Sentinel-era architect/GC not named in sources searched. Facility specs published by CyrusOne: Tier III+, N+2, LEED Gold Core & Shell, 42-inch raised floor, 26-ft ceilings.": 1,
+       "Not applicable \u2014 no data-center design record exists publicly for this site.": 1,
+       "Undisclosed \u2014 no design team named anywhere found.": 1
+      }
+     },
+     "origin": {
+      "n": 10,
+      "present": 10,
+      "substantive": 10,
+      "explicit_undisclosed_or_na": 0,
+      "empty_or_missing": 0,
+      "null": 0,
+      "types": {
+       "str": 10
+      },
+      "text_len": {
+       "min": 264,
+       "median": 339,
+       "max": 466
+      },
+      "distinct": {
+       "Onyx Equities + Machine Investment Group JV bought the former Merck campus (2000 Galloping Hill Rd) for $187.5M (2023; one source says 2022 close) and rebranded it NEST (Northeast Science & Technology Center), recruiting data-center tenants. CoreWeave leased Building 11 long-term in Oct 2024 (280,000 sq ft, $1.2B plan), then bought the building + 27 acres in Aug 2025 for $322M. Idea chain: Merck exit \u2192 Onyx/MIG campus repositioning \u2192 CoreWeave anchor conversion.": 1,
+       "John Ruga (CEO, Northeast Precast) originated the site: land first planned as the Silica Sands golf course / ballfields on former sand-mining & golf-course land; NEP and affiliate LJR Real Estate LLC owned Lot 1.01, secured the developer and conveyed to DataOne Vineland LLC (deed 23 Jul 2025). DataOne + Northeast Precast partnership announced 2025 (undisclosed NEP investment).": 1,
+       "DuPont Fabros Technology developed the campus (built 2012, 'NJ1'; only the first half of the 360,000 sq ft building built out). QTS bought it in Jun 2016 for $125M (cash + revolver) amid a NJ space surplus, then expanded (+90,000 sq ft/15 MW, topped out Aug 2022).": 1,
+       "IO Data Centers converted the former New York Times printing plant (830,000 sq ft, 43 acres, 3003 Woodbridge Ave) \u2014 IO's NJ campus opened c.2011 with ~100 MW utility capacity. Iron Mountain bought IO's US operations (4 sites incl. Edison) in Dec 2017 for ~$1.32B, closed Jan 2018, because it wanted the data-center real estate + contracts.": 1,
+       "Secaucus cluster grew from Switch and Data's North Bergen/Secaucus carrier hotels on Hartz Mountain land. Equinix acquired Switch and Data on 4 May 2010 for $683.4M; NY5 (800 Secaucus Rd, 275,322 sq ft tilt-up) was leased Apr 2010, opened phase 1 in 2012 and expanded in phases through 2019 (incl. an $80M NJ expansion opening).": 1,
+       "Digital Realty acquired 365 South Randolphville Road, Piscataway on 14 Feb 2008 for ~$20.2M as a 265,000 sq ft redevelopment project, then built phases from 2009 (DPR's first NJ project). The 2015 Telx acquisition ($1.89B) later folded NJ interconnection assets (Clifton etc.) into the same operating portfolio.": 1,
+       "The NJ campuses (EWR2 Weehawken, EWR3 Piscataway, EWR5 Secaucus) were Cyxtera assets. Brookfield bought substantially all Cyxtera data-center assets out of its Jun 2023 bankruptcy for $775M (Nov 2023), bought underlying real estate at 7 sites, merged Cyxtera + Evoque under the Centersquare brand (Apr 2024), and later paid ~$1B cash for 10 properties (portfolio to 80 facilities).": 1,
+       "Sentinel Data Centers developed NJ-1 in Somerset (800 Cottontail Lane, 430,000 sq ft) as a multi-tenant enterprise facility. CyrusOne bought NJ-1 + NC-1 (Durham) from Sentinel for $490M combined \u2014 agreement Feb 2017, closed 28 Feb 2017 (SEC filing) \u2014 financing from forward equity + credit facility. CyrusOne itself was later taken private by KKR/GIP (2021) at portfolio level.": 1,
+       "4 Sylvan Way is a T-Mobile regional switching/office campus (EPA registry FRS 110015123267) \u2014 a corporate facility, not a merchant data center. Its inclusion in data-center trackers at '40 MW' is unconfirmed, and one tracker withdrew the listing in Nov 2026 for lack of a public source.": 1,
+       "Undisclosed \u2014 no originator, announcement or primary source found. The ~100 MW 'under construction' record exists only in third-party registers (USDataMap/ElectricChoice). Until a CoreWeave, borough or NJEDA source appears, this row stays flagged reported/unconfirmed in every field.": 1
+      }
+     },
+     "tenants": {
+      "n": 10,
+      "present": 10,
+      "substantive": 9,
+      "explicit_undisclosed_or_na": 1,
+      "empty_or_missing": 0,
+      "null": 0,
+      "types": {
+       "str": 10
+      },
+      "text_len": {
+       "min": 46,
+       "median": 121,
+       "max": 290
+      },
+      "distinct": {
+       "CoreWeave self-operated GPU cloud (no external tenant). NJEDA award requires 143 jobs at >=120% of Union County median.": 1,
+       "Anchor contract: Microsoft\u2013Nebius $17.4B over 5 years (to 2031, expandable to $19.4B), announced Sep 2025 \u2014 Microsoft buys dedicated GPU capacity, first delivered from Vineland. Nebius is tenant/operator of the GPU halls; DataOne owns/develops the campus at 3963 S Lincoln Ave (~106 acres).": 1,
+       "Multi-tenant wholesale/colo (QTS Piscataway 1, 101 Possumtown Rd; 65 MW+ critical power, LEED Gold, ENERGY STAR). Tenant names not disclosed.": 1,
+       "Multi-tenant colo + modular suites (named suites in public listings include LexisNexis). 30 MW capacity, 100% renewable matched, 18,000+ rooftop solar panels.": 1,
+       "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX. Tenant-level contracts undisclosed.": 1,
+       "Wholesale/colo suites + interconnection (EWR-series). Tenant names largely undisclosed.": 1,
+       "Multi-tenant fiber-linked colo (12 service providers on EWR3 spec sheet; SOC/PCI/ISO certifications). Tenant names undisclosed.": 1,
+       "Regulated-industry tenants (financial, healthcare, tech per CyrusOne). Names undisclosed.": 1,
+       "T-Mobile internal wireless switching/office use only (per EPA registry description).": 1,
+       "Undisclosed \u2014 no tenant/anchor contract found.": 1
+      }
+     },
+     "transfers": {
+      "n": 10,
+      "present": 10,
+      "substantive": 9,
+      "explicit_undisclosed_or_na": 1,
+      "empty_or_missing": 0,
+      "null": 0,
+      "types": {
+       "str": 10
+      },
+      "text_len": {
+       "min": 68,
+       "median": 153,
+       "max": 198
+      },
+      "distinct": {
+       "Merck \u2192 Onyx/MIG JV $187.5M (2023) \u2192 CoreWeave lease (2024) \u2192 CoreWeave purchase $322M (Aug 2025). $555M construction financing reported at purchase (CPE).": 1,
+       "NEP/LJR Real Estate \u2192 DataOne Vineland LLC (Jul 2025, price unstated). No later sale found.": 1,
+       "DuPont Fabros \u2192 QTS $125M (Jun 2016). QTS itself taken private by Blackstone (2021) at portfolio level \u2014 above this asset's record.": 1,
+       "NYT printing plant \u2192 IO Data Centers (conversion) \u2192 Iron Mountain (Jan 2018, part of $1.32B IO US deal). 4 MW expansion under construction through 2026.": 1,
+       "Switch and Data \u2192 Equinix $683.4M (2010). Hartz Mountain remains the Secaucus landowner/developer counterparty in leases (275 Hartz Way expansion discussions with the town are in the public record).": 1,
+       "2008 acquisition $20.2M (Piscataway) \u2192 phased development; Telx portfolio acquired 2015 ($1.89B) \u2192 today's 9-site NJ portfolio.": 1,
+       "Cyxtera \u2192 Brookfield (bankruptcy sale, $775M assets, 2023) \u2192 rebranded Centersquare (2024); Brookfield simultaneously became the real-estate owner at key sites.": 1,
+       "Sentinel \u2192 CyrusOne $490M for NJ-1+NC-1 (2017) \u2192 CyrusOne portfolio to KKR/GIP (2021). NYM2 Totowa (6 MW critical IT per CyrusOne) is the second NJ site.": 1,
+       "105,135 sq ft HQ building marketed for sale at ~$16M expectation under a long-term net lease to T-Mobile with ~7 years remaining (broker/press reporting). No data-center transaction.": 1,
+       "None found \u2014 no land transaction located in public sources searched.": 1
+      }
+     }
+    }
+   },
+   "NJ_MAINTENANCE": {
+    "fields": {
+     "lines": {
+      "n": 10,
+      "present": 10,
+      "substantive": 10,
+      "explicit_undisclosed_or_na": 0,
+      "empty_or_missing": 0,
+      "null": 0,
+      "types": {
+       "list": 10
+      }
+     },
+     "model": {
+      "n": 10,
+      "present": 10,
+      "substantive": 10,
+      "explicit_undisclosed_or_na": 0,
+      "empty_or_missing": 0,
+      "null": 0,
+      "types": {
+       "str": 10
+      },
+      "text_len": {
+       "min": 168,
+       "median": 336,
+       "max": 472
+      },
+      "distinct": {
+       "In-house CoreWeave Global Data Center Operations. Kenilworth postings: Facilities Command Center Engineers (24/7, MOPs/EOPs, telemetry, vendor dispatch) and Data Center Technicians for hardware maintenance. No external facilities-management contractor named; contract values undisclosed. Ops hiring precedes the Jan 2027 operation date.": 1,
+       "In-house DataOne operations in Vineland (Operations Director posting: 'own the day-to-day running of our AI Factories, 24/7'). Facility operations engineers 'coordinate mechanical contractors, vendors, and equipment manufacturers during maintenance, repairs, inspections, testing and commissioning' \u2014 vendors exist but are unnamed publicly. Nebius runs its own GPU/IT operations inside the tenant halls. ~200 permanent jobs (Nebius).": 1,
+       "In-house QTS operations ('Powered by People'; ITIL-certified operations personnel, 24/7 on-site security). No facilities-management contractor or service-contract value is named in any public source found for this campus.": 1,
+       "In-house IMDC operations: 24/7 Critical Facilities Technicians (Edison postings, $64,800\u2013$81,000; lead technicians $78,400\u2013$98,000) plus 24/7 Smart Hands for customer hardware work. Etzel's $28M scope (see contracts) was capital upgrade work, not ongoing maintenance. At corporate level Iron Mountain directs facilities-maintenance suppliers through a CBRE-managed North American programme (company procurement page) \u2014 a site-level NJE-1 service contract is not published.": 1,
+       "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds. Equinix's own Lead/Engineer job descriptions state the model explicitly: the role 'facilitates selection of vendors for outsourced maintenance activities', directs vendors and approves their work \u2014 i.e. in-house crew + per-task outsourced vendors. No NJ vendor names or contract values published.": 1,
+       "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton). DPR Construction's role was project delivery (10 Piscataway projects), not ongoing maintenance. No NJ facilities-management contract named or priced in public sources found.": 1,
+       "In-house Centersquare facilities technicians (shift roles advertised for NJ sites) under Data Center Site Managers whose remit explicitly includes 'vendor management of various vendors and suppliers, oversight of maintenance, repair, installation and operation of the facility'. Vendor names and contract values undisclosed in sources searched.": 1,
+       "In-house CyrusOne 24/7/365 Operations & Maintenance organisation \u2014 Critical Environments Operator levels 1\u20134 at Somerset/Totowa, and a Chief Engineer at 800 Cottontail Lane responsible for all electrical/mechanical maintenance and daily operations. No external FM contractor or contract value published for the NJ sites.": 1,
+       "Not applicable as a data-center maintenance record: 4 Sylvan Way is a regional switching/office facility (EPA registry). Building services fall under normal corporate real-estate management; no data-center service contracts exist in the public record for this site, and the building was marketed for sale (~$16M).": 1,
+       "No maintenance record can exist yet in public sources: the site itself is reported/unconfirmed (no address, announcement or permit found). Operations model undisclosed.": 1
+      }
+     }
+    }
+   },
+   "trades": {
+    "rows": 22,
+    "per_project": {
+     "CoreWeave NEST 11": 3,
+     "DataOne Vineland (Nebius)": 4,
+     "QTS Piscataway": 2,
+     "Iron Mountain NJE-1": 4,
+     "Equinix Secaucus campus": 2,
+     "Digital Realty New Jersey portfolio": 3,
+     "Centersquare EWR3-A": 1,
+     "CyrusOne NYM1": 1,
+     "T-Mobile Parsippany": 1,
+     "CoreWeave Edison": 1
+    },
+    "conf": {
+     "reported": 18,
+     "verified": 4
+    },
+    "amount_undisclosed": 15,
+    "amount_with_dollar": 6,
+    "firm_undisclosed_led": 6,
+    "keys": [
+     "amount",
+     "conf",
+     "firm",
+     "trade"
+    ]
+   },
+   "verify": {
+    "present": 10
+   },
+   "actors": {
+    "n": 35,
+    "arity": {
+     "5": 35
+    },
+    "conf": {
+     "verified": 22,
+     "reported": 13
+    },
+    "amount_undisclosed": 9,
+    "amount_with_dollar": 21,
+    "dupe_names": {},
+    "shape": "positional array [name,role,facilities,amount,conf]"
+   },
+   "statewideLegal": {
+    "rows": 4,
+    "keys": [
+     "conf",
+     "what"
+    ]
+   },
+   "nj_aux": {
+    "meta": "dict",
+    "headline": 6,
+    "counts": 6,
+    "counties": 16,
+    "lifecycle": 10,
+    "projects": 10,
+    "land": 6,
+    "policy": 6,
+    "opposition": 3,
+    "sources": 14
+   },
+   "nj_meta_cut": "November 2026",
+   "research_asOf": "27 Dec 2026",
+   "counts_table": [
+    {
+     "source": "ElectricChoice",
+     "count": "128",
+     "basis": "All tracked facilities, including enterprise server rooms and carrier hotels",
+     "date": "Oct 2026",
+     "tier": "verified"
+    },
+    {
+     "source": "usdatamap",
+     "count": "35",
+     "basis": "Commercial colocation and hyperscale sites, about 972 MW nameplate",
+     "date": "2026",
+     "tier": "reported"
+    },
+    {
+     "source": "Cleanview",
+     "count": "28 on 24 campuses",
+     "basis": "21 operating, 1 under construction, 6 planned; building-level projects",
+     "date": "3 Nov 2026",
+     "tier": "reported"
+    },
+    {
+     "source": "dcmap",
+     "count": "110",
+     "basis": "Facilities plus projects, about 1.2 GW; 635 MW planned or under construction",
+     "date": "2026",
+     "tier": "reported"
+    },
+    {
+     "source": "Business Insider (cited)",
+     "count": "~58",
+     "basis": "Built or approved for construction by end-2024",
+     "date": "2024",
+     "tier": "reported"
+    },
+    {
+     "source": "Kadoa",
+     "count": "55",
+     "basis": "Sites, wider definition than commercial colocation",
+     "date": "2026",
+     "tier": "reported"
+    }
+   ],
+   "headline": [
+    {
+     "label": "Facilities tracked",
+     "value": "128",
+     "unit": "",
+     "note": "ElectricChoice, 16 counties, Oct 2026"
+    },
+    {
+     "label": "Commercial sites",
+     "value": "35",
+     "unit": "",
+     "note": "usdatamap, ~972 MW nameplate"
+    },
+    {
+     "label": "Disclosed nameplate",
+     "value": "1.31",
+     "unit": "GW",
+     "note": "sum of county MW where published"
+    },
+    {
+     "label": "Derived IT load",
+     "value": "390",
+     "unit": "MW",
+     "note": "2.2 TWh/yr, atlas estimate"
+    },
+    {
+     "label": "In development",
+     "value": "8",
+     "unit": "",
+     "note": "under construction or planned"
+    },
+    {
+     "label": "Municipal bans",
+     "value": "110",
+     "unit": "",
+     "note": "Pinelands Alliance, Oct 2026"
+    }
+   ],
+   "counties": {
+    "rows": 16,
+    "facilities_sum": 128,
+    "mw_sum_known": 1311,
+    "mw_null_counties": [
+     "Essex",
+     "Monmouth",
+     "Ocean",
+     "Hunterdon",
+     "Atlantic",
+     "Mercer",
+     "Gloucester",
+     "Sussex"
+    ]
+   }
+  },
+  "nj110": {
+   "n": 110,
+   "declared_total": 110,
+   "asOf": "2026-12-27",
+   "source": "US Data Center Map (dcmap.us) New Jersey register, retrieved 27 Dec 2026; curated matches from the NJ dossier (nj.js)",
+   "fields": {
+    "additive": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "bool": 110
+     },
+     "distinct": {
+      "true": 91,
+      "false": 19
+     }
+    },
+    "builder": {
+     "n": 110,
+     "present": 25,
+     "substantive": 25,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 85,
+     "null": 85,
+     "types": {
+      "str": 25
+     },
+     "text_len": {
+      "min": 26,
+      "median": 74,
+      "max": 96
+     },
+     "distinct": {
+      "Digital Realty (owner/operator).": 9,
+      "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen).": 8,
+      "DataOne Vineland LLC \u2014 'AI factory designer, builder, owner and operator'.": 3,
+      "CoreWeave, self-developing (affiliate CW NEST Tenant LLC / CW Grosbeaks Nest Urban Renewal LLC).": 2,
+      "CyrusOne (owner/operator).": 1,
+      "Iron Mountain Data Centers (owner/operator, 3003 Woodbridge Ave, Edison).": 1,
+      "QTS Data Centers (developer/operator).": 1
+     }
+    },
+    "city": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 6,
+      "median": 11,
+      "max": 23
+     }
+    },
+    "company": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 2,
+      "median": 8,
+      "max": 32
+     }
+    },
+    "confidence": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 8,
+      "median": 8,
+      "max": 8
+     },
+     "distinct": {
+      "reported": 110
+     }
+    },
+    "county": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 5,
+      "median": 7,
+      "max": 10
+     },
+     "distinct": {
+      "Middlesex": 24,
+      "Hudson": 19,
+      "Somerset": 12,
+      "Bergen": 9,
+      "Essex": 9,
+      "Monmouth": 6,
+      "Passaic": 6,
+      "Morris": 5,
+      "Gloucester": 4,
+      "Union": 3,
+      "Sussex": 3,
+      "Cumberland": 3,
+      "Atlantic": 2,
+      "Mercer": 2,
+      "Camden": 1,
+      "Burlington": 1,
+      "Hunterdon": 1
+     }
+    },
+    "cx": {
+     "n": 110,
+     "present": 110,
+     "substantive": 0,
+     "explicit_undisclosed_or_na": 110,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 40,
+      "median": 40,
+      "max": 40
+     },
+     "distinct": {
+      "Undisclosed by name in current research.": 110
+     }
+    },
+    "deepProject": {
+     "n": 110,
+     "present": 25,
+     "substantive": 25,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 85,
+     "null": 85,
+     "types": {
+      "str": 25
+     },
+     "text_len": {
+      "min": 13,
+      "median": 23,
+      "max": 35
+     },
+     "distinct": {
+      "Digital Realty New Jersey portfolio": 9,
+      "Equinix Secaucus campus": 8,
+      "DataOne Vineland (Nebius)": 3,
+      "CoreWeave NEST 11": 2,
+      "CyrusOne NYM1": 1,
+      "Iron Mountain NJE-1": 1,
+      "QTS Piscataway": 1
+     }
+    },
+    "id": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 110
+     },
+     "numeric": {
+      "min": 2609,
+      "max": 2718,
+      "sum": 292985,
+      "zeros": 0,
+      "count": 110
+     }
+    },
+    "lat": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "float": 110
+     },
+     "numeric": {
+      "min": 39.3624,
+      "max": 41.1167,
+      "sum": 4461.18,
+      "zeros": 0,
+      "count": 110
+     }
+    },
+    "legalNote": {
+     "n": 110,
+     "present": 25,
+     "substantive": 11,
+     "explicit_undisclosed_or_na": 14,
+     "empty_or_missing": 85,
+     "null": 85,
+     "types": {
+      "str": 25
+     },
+     "text_len": {
+      "min": 17,
+      "median": 59,
+      "max": 228
+     },
+     "distinct": {
+      "No NJ-specific lawsuit found in sources searched.": 9,
+      "No NJ-specific lawsuit or enforcement action found in sources searched.": 8,
+      "NJDEP enforcement (Sep 2026): $1.07M penalty for operating 58\u201362 natural-gas generators without air permits; consent order requires 16 generators shut by 1 Jan and all removed by 16 Apr, with continuing fines for non-compliance.": 3,
+      "No lawsuit found against the project as of this cut.": 2,
+      "No lawsuit or enforcement action found in sources searched.": 1,
+      "No lawsuit or enforcement action found in public sources searched.": 1,
+      "No lawsuit found.": 1
+     }
+    },
+    "locPrecision": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 4,
+      "median": 4,
+      "max": 4
+     },
+     "distinct": {
+      "site": 110
+     }
+    },
+    "lon": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "float": 110
+     },
+     "numeric": {
+      "min": -75.365,
+      "max": -73.9895,
+      "sum": -8180.829,
+      "zeros": 0,
+      "count": 110
+     }
+    },
+    "maintNote": {
+     "n": 110,
+     "present": 25,
+     "substantive": 25,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 85,
+     "null": 85,
+     "types": {
+      "str": 25
+     },
+     "text_len": {
+      "min": 49,
+      "median": 126,
+      "max": 248
+     },
+     "distinct": {
+      "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).": 9,
+      "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.": 8,
+      "In-house DataOne operations in Vineland (Operations Director posting: 'own the day-to-day running of our AI Factories, 24/7').": 3,
+      "In-house CoreWeave Global Data Center Operations.": 2,
+      "In-house CyrusOne 24/7/365 Operations & Maintenance organisation \u2014 Critical Environments Operator levels 1\u20134 at Somerset/Totowa, and a Chief Engineer at 800 Cottontail Lane responsible for all electrical/mechanical maintenance and daily operations.": 1,
+      "In-house IMDC operations: 24/7 Critical Facilities Technicians (Edison postings, $64,800\u2013$81,000; lead technicians $78,400\u2013$98,000) plus 24/7 Smart Hands for customer hardware work.": 1,
+      "In-house QTS operations ('Powered by People'; ITIL-certified operations personnel, 24/7 on-site security).": 1
+     }
+    },
+    "matchKm": {
+     "n": 110,
+     "present": 1,
+     "substantive": 1,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 109,
+     "null": 109,
+     "types": {
+      "float": 1
+     },
+     "numeric": {
+      "min": 0.35,
+      "max": 0.35,
+      "sum": 0.35,
+      "zeros": 0,
+      "count": 1
+     },
+     "distinct": {
+      "0.35": 1
+     }
+    },
+    "mw": {
+     "n": 110,
+     "present": 59,
+     "substantive": 59,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 51,
+     "null": 51,
+     "types": {
+      "int": 36,
+      "float": 23
+     },
+     "numeric": {
+      "min": 1,
+      "max": 300,
+      "sum": 1637.293,
+      "zeros": 0,
+      "count": 59
+     }
+    },
+    "name": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 11,
+      "median": 28,
+      "max": 51
+     }
+    },
+    "opsNote": {
+     "n": 110,
+     "present": 10,
+     "substantive": 10,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 100,
+     "null": 100,
+     "types": {
+      "str": 10
+     },
+     "text_len": {
+      "min": 231,
+      "median": 265,
+      "max": 278
+     },
+     "distinct": {
+      "Cologix NJ: NNJ3 Parsippany (200 Webro Rd, 120,000 sq ft, 4.5 MW per Dec 2025 spec sheet) + NNJ2 Cedar Knolls (9 Wing Drive) \u2014 24/7 onsite technicians/NOC, Remote Hands for reboots/cabling/hardware maintenance (operator pages, 2025).": 3,
+      "CoreSite Secaucus (NY1/NY2/NY3, 2 Emerson Lane): operator-staffed 24x7x365 field operations + remote hands (CoreSite pages); ~40 direct employees reported at the Secaucus site (NJBIZ). Night-shift Facilities & DC Operations Manager roles posted for NY2 during 2026.": 3,
+      "365 Data Centers NJ: Carlstadt (410 Commerce Blvd, ex-Sungard AVS acquired Nov 2022; 8 halls, 200,000+ sq ft; generators 4x2MW + 6x2.5MW at 40 hrs full load) + Bridgewater \u2014 in-house Operations & Facilities team (Director of Facilities, site managers; company management pages).": 2,
+      "DataBank NJ: EWR1 Newark (165 Halsey St Suite 500) + EWR2 Piscataway (25 Corporate Place South) \u2014 operator pages state facilities staffed 7/24/365 with responsive support engineers; on-site carriers connect to 165 Halsey/60 Hudson.": 2
+     }
+    },
+    "rawStatus": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 6,
+      "median": 11,
+      "max": 12
+     },
+     "distinct": {
+      "operational": 85,
+      "inactive": 10,
+      "planned": 8,
+      "construction": 4,
+      "paused": 3
+     }
+    },
+    "researchStatus": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 28,
+      "median": 45,
+      "max": 45
+     },
+     "distinct": {
+      "register-only \u2014 no primary-source deep record": 75,
+      "deep-researched (NJ dossier)": 25,
+      "operator-noted (operator pages, Dec 2026)": 10
+     }
+    },
+    "source": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 8,
+      "median": 8,
+      "max": 8
+     },
+     "distinct": {
+      "dcmap.us": 110
+     }
+    },
+    "srcResearch": {
+     "n": 110,
+     "present": 25,
+     "substantive": 25,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 85,
+     "null": 85,
+     "types": {
+      "str": 25
+     },
+     "text_len": {
+      "min": 35,
+      "median": 35,
+      "max": 35
+     },
+     "distinct": {
+      "NJ dossier deep research (Dec 2026)": 25
+     }
+    },
+    "srcTier": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 27,
+      "median": 27,
+      "max": 27
+     },
+     "distinct": {
+      "primary-register (dcmap.us)": 110
+     }
+    },
+    "status": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 6,
+      "median": 11,
+      "max": 18
+     },
+     "distinct": {
+      "Operational": 85,
+      "Inactive": 10,
+      "Planned": 8,
+      "Under construction": 4,
+      "Paused": 3
+     }
+    },
+    "tenantNote": {
+     "n": 110,
+     "present": 25,
+     "substantive": 25,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 85,
+     "null": 85,
+     "types": {
+      "str": 25
+     },
+     "text_len": {
+      "min": 53,
+      "median": 85,
+      "max": 177
+     },
+     "distinct": {
+      "Wholesale/colo suites + interconnection (EWR-series).": 9,
+      "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.": 8,
+      "Anchor contract: Microsoft\u2013Nebius $17.4B over 5 years (to 2031, expandable to $19.4B), announced Sep 2025 \u2014 Microsoft buys dedicated GPU capacity, first delivered from Vineland.": 3,
+      "CoreWeave self-operated GPU cloud (no external tenant).": 2,
+      "Regulated-industry tenants (financial, healthcare, tech per CyrusOne).": 1,
+      "Multi-tenant colo + modular suites (named suites in public listings include LexisNexis).": 1,
+      "Multi-tenant wholesale/colo (QTS Piscataway 1, 101 Possumtown Rd; 65 MW+ critical power, LEED Gold, ENERGY STAR).": 1
+     }
+    },
+    "tier": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 4,
+      "median": 9,
+      "max": 13
+     },
+     "distinct": {
+      "colo": 38,
+      "colocation": 32,
+      "wholesale": 18,
+      "enterprise": 8,
+      "other": 5,
+      "hyperscale": 4,
+      "neocloud": 3,
+      "telecom": 1,
+      "institutional": 1
+     }
+    },
+    "type": {
+     "n": 110,
+     "present": 110,
+     "substantive": 110,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 110
+     },
+     "text_len": {
+      "min": 5,
+      "median": 10,
+      "max": 13
+     },
+     "distinct": {
+      "colocation": 86,
+      "enterprise": 8,
+      "other": 7,
+      "neocloud": 5,
+      "hyperscale": 2,
+      "telecom": 1,
+      "institutional": 1
+     }
+    }
+   },
+   "status": {
+    "Operational": 85,
+    "Inactive": 10,
+    "Planned": 8,
+    "Under construction": 4,
+    "Paused": 3
+   },
+   "rawStatus": {
+    "operational": 85,
+    "inactive": 10,
+    "planned": 8,
+    "construction": 4,
+    "paused": 3
+   },
+   "type": {
+    "colocation": 86,
+    "hyperscale": 2,
+    "telecom": 1,
+    "enterprise": 8,
+    "other": 7,
+    "neocloud": 5,
+    "institutional": 1
+   },
+   "tier": {
+    "colo": 38,
+    "colocation": 32,
+    "telecom": 1,
+    "enterprise": 8,
+    "wholesale": 18,
+    "other": 5,
+    "neocloud": 3,
+    "hyperscale": 4,
+    "institutional": 1
+   },
+   "srcTier": {
+    "primary-register (dcmap.us)": 110
+   },
+   "confidence": {
+    "reported": 110
+   },
+   "locPrecision": {
+    "site": 110
+   },
+   "source_field": {
+    "dcmap.us": 110
+   },
+   "county_counts": {
+    "Middlesex": 24,
+    "Hudson": 19,
+    "Somerset": 12,
+    "Bergen": 9,
+    "Essex": 9,
+    "Monmouth": 6,
+    "Passaic": 6,
+    "Morris": 5,
+    "Gloucester": 4,
+    "Union": 3,
+    "Sussex": 3,
+    "Cumberland": 3,
+    "Atlantic": 2,
+    "Mercer": 2,
+    "Camden": 1,
+    "Burlington": 1,
+    "Hunterdon": 1
+   },
+   "n_counties": 17,
+   "n_companies": 65,
+   "mw_known": 59,
+   "mw_null": 51,
+   "mw_null_by_status": {
+    "Inactive": 8,
+    "Operational": 37,
+    "Planned": 3,
+    "Under construction": 2,
+    "Paused": 1
+   },
+   "mw_sum_all_known": 1637.29,
+   "mw_sum_additive_known": 1605.89,
+   "mw_sum_nonadditive_known": 31.4,
+   "mw_sum_additive_by_status": {
+    "Inactive": 17.2,
+    "Operational": 1043.69,
+    "Paused": 170,
+    "Planned": 305,
+    "Under construction": 70
+   },
+   "additive_true": 91,
+   "additive_false": 19,
+   "nonadditive_rows": [
+    {
+     "id": 2665,
+     "name": "Barclays Capital Inc. \u2014 Cranford",
+     "company": "Barclays Capital Inc.",
+     "city": "Cranford",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2659,
+     "name": "Convergence Centers \u2014 Hanover Township",
+     "company": "Convergence Centers",
+     "city": "Hanover Township",
+     "mw": null,
+     "status": "Inactive",
+     "deepProject": null
+    },
+    {
+     "id": 2699,
+     "name": "CoreSite \u2014 Secaucus (12.5 MW)",
+     "company": "CoreSite",
+     "city": "Secaucus",
+     "mw": 12.5,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2700,
+     "name": "CoreSite \u2014 Secaucus (15 MW)",
+     "company": "CoreSite",
+     "city": "Secaucus",
+     "mw": 15,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2666,
+     "name": "CoreWeave \u2014 Kenilworth",
+     "company": "CoreWeave",
+     "city": "Kenilworth",
+     "mw": null,
+     "status": "Under construction",
+     "deepProject": "CoreWeave NEST 11"
+    },
+    {
+     "id": 2675,
+     "name": "DataBank \u2014 Newark",
+     "company": "DataBank",
+     "city": "Newark",
+     "mw": 1.7,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2614,
+     "name": "DataOne \u2014 Vineland",
+     "company": "DataOne",
+     "city": "Vineland",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": "DataOne Vineland (Nebius)"
+    },
+    {
+     "id": 2653,
+     "name": "Digital Realty \u2014 Piscataway Township",
+     "company": "Digital Realty",
+     "city": "Piscataway Township",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": "Digital Realty New Jersey portfolio"
+    },
+    {
+     "id": 2706,
+     "name": "Digital Realty \u2014 Carlstadt",
+     "company": "Digital Realty",
+     "city": "Carlstadt",
+     "mw": 2.2,
+     "status": "Operational",
+     "deepProject": "Digital Realty New Jersey portfolio"
+    },
+    {
+     "id": 2677,
+     "name": "Equinix \u2014 Newark",
+     "company": "Equinix",
+     "city": "Newark",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": "Equinix Secaucus campus"
+    },
+    {
+     "id": 2623,
+     "name": "Goldman Sachs \u2014 Bridgewater Township",
+     "company": "Goldman Sachs",
+     "city": "Bridgewater Township",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2668,
+     "name": "Goldman Sachs \u2014 Carteret",
+     "company": "Goldman Sachs",
+     "city": "Carteret",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2616,
+     "name": "Hexa Builders \u2014 Monroe Township",
+     "company": "Hexa Builders",
+     "city": "Monroe Township",
+     "mw": null,
+     "status": "Inactive",
+     "deepProject": null
+    },
+    {
+     "id": 2670,
+     "name": "NASDAQ \u2014 Carteret",
+     "company": "NASDAQ",
+     "city": "Carteret",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2613,
+     "name": "Nebius \u2014 Vineland",
+     "company": "Nebius",
+     "city": "Vineland",
+     "mw": null,
+     "status": "Under construction",
+     "deepProject": "DataOne Vineland (Nebius)"
+    },
+    {
+     "id": 2644,
+     "name": "Net2EZ \u2014 Piscataway Township",
+     "company": "Net2EZ",
+     "city": "Piscataway Township",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2657,
+     "name": "Verizon \u2014 New Brunswick",
+     "company": "Verizon",
+     "city": "New Brunswick",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2622,
+     "name": "Verizon \u2014 Branchburg Township",
+     "company": "Verizon",
+     "city": "Branchburg Township",
+     "mw": null,
+     "status": "Operational",
+     "deepProject": null
+    },
+    {
+     "id": 2649,
+     "name": "Unknown operator \u2014 New Brunswick",
+     "company": "Unknown operator",
+     "city": "New Brunswick",
+     "mw": null,
+     "status": "Inactive",
+     "deepProject": null
+    }
+   ],
+   "deep_rows": 25,
+   "deepProject_values": {
+    "CoreWeave NEST 11": 2,
+    "CyrusOne NYM1": 1,
+    "DataOne Vineland (Nebius)": 3,
+    "Digital Realty New Jersey portfolio": 9,
+    "Equinix Secaucus campus": 8,
+    "Iron Mountain NJE-1": 1,
+    "QTS Piscataway": 1
+   },
+   "dupes": {
+    "id": {},
+    "name": {
+     "Continent 8 Technologies \u2014 Atlantic City": 2,
+     "Digital Realty \u2014 Piscataway Township": 2,
+     "Digital Realty \u2014 Totowa (2.4 MW)": 2
+    },
+    "coords": {
+     "40.3659,-74.5846": 2,
+     "40.7843,-74.0652": 3,
+     "40.6779,-74.2737": 2,
+     "40.7367,-74.1739": 2,
+     "39.4241,-75.0124": 3,
+     "40.5538,-74.4571": 2,
+     "40.5845,-74.2433": 2,
+     "40.7368,-74.1734": 2,
+     "40.5575,-74.4845": 2,
+     "40.5408,-74.5381": 2
+    },
+    "company_city": {
+     "Cologix|Parsippany-Troy Hills": 2,
+     "Continent 8 Technologies|Atlantic City": 2,
+     "CoreSite|Secaucus": 3,
+     "CoreWeave|Kenilworth": 2,
+     "Digital Realty|Piscataway Township": 4,
+     "Digital Realty|Clifton": 2,
+     "Digital Realty|Totowa": 2,
+     "Equinix|Secaucus": 5,
+     "NJFX|Wall Township": 2,
+     "Nebius|Vineland": 2,
+     "QTS|East Windsor Township": 2,
+     "Rackspace|Franklin Township": 2
+    }
+   },
+   "lat_range": [
+    39.3624,
+    41.1167
+   ],
+   "lon_range": [
+    -75.365,
+    -73.9895
+   ],
+   "tier_type_crosstab": {
+    "colo": {
+     "colocation": 36,
+     "hyperscale": 1,
+     "other": 1
+    },
+    "colocation": {
+     "colocation": 32
+    },
+    "enterprise": {
+     "enterprise": 8
+    },
+    "hyperscale": {
+     "hyperscale": 1,
+     "colocation": 2,
+     "neocloud": 1
+    },
+    "institutional": {
+     "institutional": 1
+    },
+    "neocloud": {
+     "neocloud": 3
+    },
+    "other": {
+     "other": 5
+    },
+    "telecom": {
+     "telecom": 1
+    },
+    "wholesale": {
+     "colocation": 16,
+     "neocloud": 1,
+     "other": 1
+    }
+   },
+   "near_dup_pairs_lt0p5km": {
+    "count": 75,
+    "same_company": 24,
+    "pairs": [
+     {
+      "a": 2708,
+      "b": 2707,
+      "km": 0.189,
+      "same_company": false,
+      "a_name": "11:11 Systems \u2014 Carlstadt",
+      "b_name": "Russo Development \u2014 Carlstadt",
+      "a_mw": 18,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2705,
+      "b": 2706,
+      "km": 0.061,
+      "same_company": false,
+      "a_name": "365 Data Centers \u2014 Carlstadt",
+      "b_name": "Digital Realty \u2014 Carlstadt",
+      "a_mw": 18,
+      "b_mw": 2.2,
+      "a_add": true,
+      "b_add": false
+     },
+     {
+      "a": 2630,
+      "b": 2629,
+      "km": 0.0,
+      "same_company": false,
+      "a_name": "Agile \u2014 South Brunswick",
+      "b_name": "Steel Orca \u2014 South Brunswick",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2648,
+      "b": 2651,
+      "km": 0.256,
+      "same_company": false,
+      "a_name": "Barclays \u2014 Piscataway Township",
+      "b_name": "DataBank \u2014 Piscataway Township",
+      "a_mw": null,
+      "b_mw": 3,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2648,
+      "b": 2652,
+      "km": 0.402,
+      "same_company": false,
+      "a_name": "Barclays \u2014 Piscataway Township",
+      "b_name": "Digital Realty \u2014 Piscataway Township",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2648,
+      "b": 2655,
+      "km": 0.428,
+      "same_company": false,
+      "a_name": "Barclays \u2014 Piscataway Township",
+      "b_name": "Hammer Technology Holdings \u2014 Piscataway Township",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2638,
+      "b": 2639,
+      "km": 0.089,
+      "same_company": false,
+      "a_name": "Core Services Corp \u2014 Franklin Township",
+      "b_name": "OneNeck \u2014 Franklin Township",
+      "a_mw": 10,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2638,
+      "b": 2640,
+      "km": 0.089,
+      "same_company": false,
+      "a_name": "Core Services Corp \u2014 Franklin Township",
+      "b_name": "Rackspace \u2014 Franklin Township (2.7 MW)",
+      "a_mw": 10,
+      "b_mw": 2.7,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2638,
+      "b": 2641,
+      "km": 0.355,
+      "same_company": false,
+      "a_name": "Core Services Corp \u2014 Franklin Township",
+      "b_name": "Rackspace \u2014 Franklin Township (2 MW)",
+      "a_mw": 10,
+      "b_mw": 2,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2698,
+      "b": 2699,
+      "km": 0.0,
+      "same_company": true,
+      "a_name": "CoreSite \u2014 Secaucus (27.5 MW)",
+      "b_name": "CoreSite \u2014 Secaucus (12.5 MW)",
+      "a_mw": 27.5,
+      "b_mw": 12.5,
+      "a_add": true,
+      "b_add": false
+     },
+     {
+      "a": 2698,
+      "b": 2700,
+      "km": 0.0,
+      "same_company": true,
+      "a_name": "CoreSite \u2014 Secaucus (27.5 MW)",
+      "b_name": "CoreSite \u2014 Secaucus (15 MW)",
+      "a_mw": 27.5,
+      "b_mw": 15,
+      "a_add": true,
+      "b_add": false
+     },
+     {
+      "a": 2698,
+      "b": 2695,
+      "km": 0.398,
+      "same_company": false,
+      "a_name": "CoreSite \u2014 Secaucus (27.5 MW)",
+      "b_name": "Csquare \u2014 Secaucus",
+      "a_mw": 27.5,
+      "b_mw": 26.3,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2698,
+      "b": 2697,
+      "km": 0.441,
+      "same_company": false,
+      "a_name": "CoreSite \u2014 Secaucus (27.5 MW)",
+      "b_name": "Evocative \u2014 Secaucus",
+      "a_mw": 27.5,
+      "b_mw": 10,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2699,
+      "b": 2700,
+      "km": 0.0,
+      "same_company": true,
+      "a_name": "CoreSite \u2014 Secaucus (12.5 MW)",
+      "b_name": "CoreSite \u2014 Secaucus (15 MW)",
+      "a_mw": 12.5,
+      "b_mw": 15,
+      "a_add": false,
+      "b_add": false
+     },
+     {
+      "a": 2699,
+      "b": 2695,
+      "km": 0.398,
+      "same_company": false,
+      "a_name": "CoreSite \u2014 Secaucus (12.5 MW)",
+      "b_name": "Csquare \u2014 Secaucus",
+      "a_mw": 12.5,
+      "b_mw": 26.3,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2699,
+      "b": 2697,
+      "km": 0.441,
+      "same_company": false,
+      "a_name": "CoreSite \u2014 Secaucus (12.5 MW)",
+      "b_name": "Evocative \u2014 Secaucus",
+      "a_mw": 12.5,
+      "b_mw": 10,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2700,
+      "b": 2695,
+      "km": 0.398,
+      "same_company": false,
+      "a_name": "CoreSite \u2014 Secaucus (15 MW)",
+      "b_name": "Csquare \u2014 Secaucus",
+      "a_mw": 15,
+      "b_mw": 26.3,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2700,
+      "b": 2697,
+      "km": 0.441,
+      "same_company": false,
+      "a_name": "CoreSite \u2014 Secaucus (15 MW)",
+      "b_name": "Evocative \u2014 Secaucus",
+      "a_mw": 15,
+      "b_mw": 10,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2666,
+      "b": 2667,
+      "km": 0.0,
+      "same_company": true,
+      "a_name": "CoreWeave \u2014 Kenilworth",
+      "b_name": "CoreWeave \u2014 Kenilworth (40 MW)",
+      "a_mw": null,
+      "b_mw": 40,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2715,
+      "b": 2712,
+      "km": 0.399,
+      "same_company": false,
+      "a_name": "Csquare \u2014 Jersey City",
+      "b_name": "Lumen \u2014 Jersey City",
+      "a_mw": 13.2,
+      "b_mw": 3,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2695,
+      "b": 2697,
+      "km": 0.181,
+      "same_company": false,
+      "a_name": "Csquare \u2014 Secaucus",
+      "b_name": "Evocative \u2014 Secaucus",
+      "a_mw": 26.3,
+      "b_mw": 10,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2695,
+      "b": 2690,
+      "km": 0.497,
+      "same_company": false,
+      "a_name": "Csquare \u2014 Secaucus",
+      "b_name": "H5 Data Centers \u2014 Secaucus",
+      "a_mw": 26.3,
+      "b_mw": 2.5,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2695,
+      "b": 2691,
+      "km": 0.438,
+      "same_company": false,
+      "a_name": "Csquare \u2014 Secaucus",
+      "b_name": "InterServer \u2014 Secaucus",
+      "a_mw": 26.3,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2651,
+      "b": 2652,
+      "km": 0.156,
+      "same_company": false,
+      "a_name": "DataBank \u2014 Piscataway Township",
+      "b_name": "Digital Realty \u2014 Piscataway Township",
+      "a_mw": 3,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2651,
+      "b": 2650,
+      "km": 0.42,
+      "same_company": false,
+      "a_name": "DataBank \u2014 Piscataway Township",
+      "b_name": "Digital Realty \u2014 Piscataway Township (14.4 MW)",
+      "a_mw": 3,
+      "b_mw": 14.4,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2651,
+      "b": 2655,
+      "km": 0.173,
+      "same_company": false,
+      "a_name": "DataBank \u2014 Piscataway Township",
+      "b_name": "Hammer Technology Holdings \u2014 Piscataway Township",
+      "a_mw": 3,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2675,
+      "b": 2677,
+      "km": 0.044,
+      "same_company": false,
+      "a_name": "DataBank \u2014 Newark",
+      "b_name": "Equinix \u2014 Newark",
+      "a_mw": 1.7,
+      "b_mw": null,
+      "a_add": false,
+      "b_add": false
+     },
+     {
+      "a": 2675,
+      "b": 2679,
+      "km": 0.048,
+      "same_company": false,
+      "a_name": "DataBank \u2014 Newark",
+      "b_name": "Lumen \u2014 Newark",
+      "a_mw": 1.7,
+      "b_mw": null,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2675,
+      "b": 2676,
+      "km": 0.0,
+      "same_company": false,
+      "a_name": "DataBank \u2014 Newark",
+      "b_name": "Tishman \u2014 Newark",
+      "a_mw": 1.7,
+      "b_mw": 80,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2675,
+      "b": 2678,
+      "km": 0.044,
+      "same_company": false,
+      "a_name": "DataBank \u2014 Newark",
+      "b_name": "Verizon \u2014 Newark",
+      "a_mw": 1.7,
+      "b_mw": null,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2614,
+      "b": 2613,
+      "km": 0.0,
+      "same_company": false,
+      "a_name": "DataOne \u2014 Vineland",
+      "b_name": "Nebius \u2014 Vineland",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": false,
+      "b_add": false
+     },
+     {
+      "a": 2614,
+      "b": 2615,
+      "km": 0.0,
+      "same_company": false,
+      "a_name": "DataOne \u2014 Vineland",
+      "b_name": "Nebius \u2014 Vineland (300 MW)",
+      "a_mw": null,
+      "b_mw": 300,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2652,
+      "b": 2650,
+      "km": 0.272,
+      "same_company": true,
+      "a_name": "Digital Realty \u2014 Piscataway Township",
+      "b_name": "Digital Realty \u2014 Piscataway Township (14.4 MW)",
+      "a_mw": null,
+      "b_mw": 14.4,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2652,
+      "b": 2653,
+      "km": 0.366,
+      "same_company": true,
+      "a_name": "Digital Realty \u2014 Piscataway Township",
+      "b_name": "Digital Realty \u2014 Piscataway Township",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": false
+     },
+     {
+      "a": 2652,
+      "b": 2654,
+      "km": 0.366,
+      "same_company": true,
+      "a_name": "Digital Realty \u2014 Piscataway Township",
+      "b_name": "Digital Realty \u2014 Piscataway Township (5.4 MW)",
+      "a_mw": null,
+      "b_mw": 5.4,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2652,
+      "b": 2655,
+      "km": 0.104,
+      "same_company": false,
+      "a_name": "Digital Realty \u2014 Piscataway Township",
+      "b_name": "Hammer Technology Holdings \u2014 Piscataway Township",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2650,
+      "b": 2653,
+      "km": 0.204,
+      "same_company": true,
+      "a_name": "Digital Realty \u2014 Piscataway Township (14.4 MW)",
+      "b_name": "Digital Realty \u2014 Piscataway Township",
+      "a_mw": 14.4,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": false
+     },
+     {
+      "a": 2650,
+      "b": 2654,
+      "km": 0.204,
+      "same_company": true,
+      "a_name": "Digital Realty \u2014 Piscataway Township (14.4 MW)",
+      "b_name": "Digital Realty \u2014 Piscataway Township (5.4 MW)",
+      "a_mw": 14.4,
+      "b_mw": 5.4,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2650,
+      "b": 2655,
+      "km": 0.34,
+      "same_company": false,
+      "a_name": "Digital Realty \u2014 Piscataway Township (14.4 MW)",
+      "b_name": "Hammer Technology Holdings \u2014 Piscataway Township",
+      "a_mw": 14.4,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2653,
+      "b": 2654,
+      "km": 0.0,
+      "same_company": true,
+      "a_name": "Digital Realty \u2014 Piscataway Township",
+      "b_name": "Digital Realty \u2014 Piscataway Township (5.4 MW)",
+      "a_mw": null,
+      "b_mw": 5.4,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2653,
+      "b": 2655,
+      "km": 0.379,
+      "same_company": false,
+      "a_name": "Digital Realty \u2014 Piscataway Township",
+      "b_name": "Hammer Technology Holdings \u2014 Piscataway Township",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2654,
+      "b": 2655,
+      "km": 0.379,
+      "same_company": false,
+      "a_name": "Digital Realty \u2014 Piscataway Township (5.4 MW)",
+      "b_name": "Hammer Technology Holdings \u2014 Piscataway Township",
+      "a_mw": 5.4,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2686,
+      "b": 2687,
+      "km": 0.201,
+      "same_company": true,
+      "a_name": "Digital Realty \u2014 Clifton (3.9 MW)",
+      "b_name": "Digital Realty \u2014 Clifton (7 MW)",
+      "a_mw": 3.9,
+      "b_mw": 7,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2672,
+      "b": 2673,
+      "km": 0.047,
+      "same_company": true,
+      "a_name": "Digital Realty \u2014 Totowa (2.4 MW)",
+      "b_name": "Digital Realty \u2014 Totowa (2.4 MW)",
+      "a_mw": 2.4,
+      "b_mw": 2.4,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2669,
+      "b": 2668,
+      "km": 0.313,
+      "same_company": false,
+      "a_name": "Equinix \u2014 Carteret",
+      "b_name": "Goldman Sachs \u2014 Carteret",
+      "a_mw": 36,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": false
+     },
+     {
+      "a": 2669,
+      "b": 2670,
+      "km": 0.0,
+      "same_company": false,
+      "a_name": "Equinix \u2014 Carteret",
+      "b_name": "NASDAQ \u2014 Carteret",
+      "a_mw": 36,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": false
+     },
+     {
+      "a": 2677,
+      "b": 2679,
+      "km": 0.011,
+      "same_company": false,
+      "a_name": "Equinix \u2014 Newark",
+      "b_name": "Lumen \u2014 Newark",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2677,
+      "b": 2676,
+      "km": 0.044,
+      "same_company": false,
+      "a_name": "Equinix \u2014 Newark",
+      "b_name": "Tishman \u2014 Newark",
+      "a_mw": null,
+      "b_mw": 80,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2677,
+      "b": 2678,
+      "km": 0.0,
+      "same_company": false,
+      "a_name": "Equinix \u2014 Newark",
+      "b_name": "Verizon \u2014 Newark",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2696,
+      "b": 2694,
+      "km": 0.18,
+      "same_company": true,
+      "a_name": "Equinix \u2014 Secaucus (13 MW)",
+      "b_name": "Equinix \u2014 Secaucus (45 MW)",
+      "a_mw": 13,
+      "b_mw": 45,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2696,
+      "b": 2692,
+      "km": 0.426,
+      "same_company": true,
+      "a_name": "Equinix \u2014 Secaucus (13 MW)",
+      "b_name": "Equinix \u2014 Secaucus (17.5 MW)",
+      "a_mw": 13,
+      "b_mw": 17.5,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2696,
+      "b": 2693,
+      "km": 0.497,
+      "same_company": true,
+      "a_name": "Equinix \u2014 Secaucus (13 MW)",
+      "b_name": "Equinix \u2014 Secaucus (25 MW)",
+      "a_mw": 13,
+      "b_mw": 25,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2694,
+      "b": 2692,
+      "km": 0.273,
+      "same_company": true,
+      "a_name": "Equinix \u2014 Secaucus (45 MW)",
+      "b_name": "Equinix \u2014 Secaucus (17.5 MW)",
+      "a_mw": 45,
+      "b_mw": 17.5,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2694,
+      "b": 2693,
+      "km": 0.323,
+      "same_company": true,
+      "a_name": "Equinix \u2014 Secaucus (45 MW)",
+      "b_name": "Equinix \u2014 Secaucus (25 MW)",
+      "a_mw": 45,
+      "b_mw": 25,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2689,
+      "b": 2692,
+      "km": 0.271,
+      "same_company": true,
+      "a_name": "Equinix \u2014 Secaucus (14 MW)",
+      "b_name": "Equinix \u2014 Secaucus (17.5 MW)",
+      "a_mw": 14,
+      "b_mw": 17.5,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2689,
+      "b": 2693,
+      "km": 0.336,
+      "same_company": true,
+      "a_name": "Equinix \u2014 Secaucus (14 MW)",
+      "b_name": "Equinix \u2014 Secaucus (25 MW)",
+      "a_mw": 14,
+      "b_mw": 25,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2692,
+      "b": 2693,
+      "km": 0.127,
+      "same_company": true,
+      "a_name": "Equinix \u2014 Secaucus (17.5 MW)",
+      "b_name": "Equinix \u2014 Secaucus (25 MW)",
+      "a_mw": 17.5,
+      "b_mw": 25,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2668,
+      "b": 2670,
+      "km": 0.313,
+      "same_company": false,
+      "a_name": "Goldman Sachs \u2014 Carteret",
+      "b_name": "NASDAQ \u2014 Carteret",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": false,
+      "b_add": false
+     },
+     {
+      "a": 2690,
+      "b": 2691,
+      "km": 0.093,
+      "same_company": false,
+      "a_name": "H5 Data Centers \u2014 Secaucus",
+      "b_name": "InterServer \u2014 Secaucus",
+      "a_mw": 2.5,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2662,
+      "b": 2663,
+      "km": 0.011,
+      "same_company": false,
+      "a_name": "Iron Mountain \u2014 Edison",
+      "b_name": "Steadfast Networks \u2014 Edison",
+      "a_mw": 25.6,
+      "b_mw": 10,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2712,
+      "b": 2709,
+      "km": 0.442,
+      "same_company": false,
+      "a_name": "Lumen \u2014 Jersey City",
+      "b_name": "QTS \u2014 Jersey City",
+      "a_mw": 3,
+      "b_mw": 7,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2679,
+      "b": 2676,
+      "km": 0.048,
+      "same_company": false,
+      "a_name": "Lumen \u2014 Newark",
+      "b_name": "Tishman \u2014 Newark",
+      "a_mw": null,
+      "b_mw": 80,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2679,
+      "b": 2678,
+      "km": 0.011,
+      "same_company": false,
+      "a_name": "Lumen \u2014 Newark",
+      "b_name": "Verizon \u2014 Newark",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2701,
+      "b": 2702,
+      "km": 0.036,
+      "same_company": true,
+      "a_name": "NJFX \u2014 Wall Township (9 MW)",
+      "b_name": "NJFX \u2014 Wall Township (10 MW)",
+      "a_mw": 9,
+      "b_mw": 10,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2701,
+      "b": 2703,
+      "km": 0.041,
+      "same_company": false,
+      "a_name": "NJFX \u2014 Wall Township (9 MW)",
+      "b_name": "Verizon \u2014 Wall Township",
+      "a_mw": 9,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2702,
+      "b": 2703,
+      "km": 0.011,
+      "same_company": false,
+      "a_name": "NJFX \u2014 Wall Township (10 MW)",
+      "b_name": "Verizon \u2014 Wall Township",
+      "a_mw": 10,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2613,
+      "b": 2615,
+      "km": 0.0,
+      "same_company": true,
+      "a_name": "Nebius \u2014 Vineland",
+      "b_name": "Nebius \u2014 Vineland (300 MW)",
+      "a_mw": null,
+      "b_mw": 300,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2644,
+      "b": 2645,
+      "km": 0.0,
+      "same_company": false,
+      "a_name": "Net2EZ \u2014 Piscataway Township",
+      "b_name": "QTS \u2014 Piscataway Township",
+      "a_mw": null,
+      "b_mw": 65,
+      "a_add": false,
+      "b_add": true
+     },
+     {
+      "a": 2639,
+      "b": 2640,
+      "km": 0.0,
+      "same_company": false,
+      "a_name": "OneNeck \u2014 Franklin Township",
+      "b_name": "Rackspace \u2014 Franklin Township (2.7 MW)",
+      "a_mw": null,
+      "b_mw": 2.7,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2639,
+      "b": 2641,
+      "km": 0.413,
+      "same_company": false,
+      "a_name": "OneNeck \u2014 Franklin Township",
+      "b_name": "Rackspace \u2014 Franklin Township (2 MW)",
+      "a_mw": null,
+      "b_mw": 2,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2619,
+      "b": 2620,
+      "km": 0.262,
+      "same_company": false,
+      "a_name": "Planet Networks \u2014 Newton",
+      "b_name": "Tellurian \u2014 Newton",
+      "a_mw": null,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2635,
+      "b": 2636,
+      "km": 0.099,
+      "same_company": true,
+      "a_name": "QTS \u2014 East Windsor Township",
+      "b_name": "QTS \u2014 East Windsor Township (70 MW)",
+      "a_mw": null,
+      "b_mw": 70,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2640,
+      "b": 2641,
+      "km": 0.413,
+      "same_company": true,
+      "a_name": "Rackspace \u2014 Franklin Township (2.7 MW)",
+      "b_name": "Rackspace \u2014 Franklin Township (2 MW)",
+      "a_mw": 2.7,
+      "b_mw": 2,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2713,
+      "b": 2714,
+      "km": 0.024,
+      "same_company": false,
+      "a_name": "The LeFrak Organization \u2014 Jersey City",
+      "b_name": "Verizon \u2014 Jersey City",
+      "a_mw": 1,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     },
+     {
+      "a": 2676,
+      "b": 2678,
+      "km": 0.044,
+      "same_company": false,
+      "a_name": "Tishman \u2014 Newark",
+      "b_name": "Verizon \u2014 Newark",
+      "a_mw": 80,
+      "b_mw": null,
+      "a_add": true,
+      "b_add": true
+     }
+    ]
+   }
+  },
+  "states51": {
+   "n": 51,
+   "fields": {
+    "code": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 51
+     },
+     "text_len": {
+      "min": 2,
+      "median": 2,
+      "max": 2
+     }
+    },
+    "col": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 51
+     },
+     "numeric": {
+      "min": 0,
+      "max": 10,
+      "sum": 249,
+      "zeros": 5,
+      "count": 51
+     },
+     "distinct": {
+      "3": 6,
+      "6": 5,
+      "0": 5,
+      "4": 5,
+      "8": 5,
+      "5": 5,
+      "1": 4,
+      "2": 4,
+      "10": 4,
+      "9": 4,
+      "7": 4
+     }
+    },
+    "constraint": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 51
+     },
+     "text_len": {
+      "min": 46,
+      "median": 76,
+      "max": 111
+     }
+    },
+    "facilities": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 51
+     },
+     "numeric": {
+      "min": 7,
+      "max": 490,
+      "sum": 3515,
+      "zeros": 0,
+      "count": 51
+     }
+    },
+    "flagships": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "list": 51
+     }
+    },
+    "gcs": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "list": 51
+     }
+    },
+    "geology": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 51
+     },
+     "text_len": {
+      "min": 55,
+      "median": 96,
+      "max": 137
+     }
+    },
+    "grid": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 51
+     },
+     "text_len": {
+      "min": 3,
+      "median": 24,
+      "max": 58
+     }
+    },
+    "incentives": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 51
+     },
+     "text_len": {
+      "min": 24,
+      "median": 53,
+      "max": 87
+     }
+    },
+    "method": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 51
+     },
+     "text_len": {
+      "min": 52,
+      "median": 92,
+      "max": 127
+     }
+    },
+    "name": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 51
+     },
+     "text_len": {
+      "min": 4,
+      "median": 8,
+      "max": 20
+     }
+    },
+    "operators": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "list": 51
+     }
+    },
+    "projects": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 51
+     },
+     "numeric": {
+      "min": 0,
+      "max": 846,
+      "sum": 4534,
+      "zeros": 6,
+      "count": 51
+     }
+    },
+    "region": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 51
+     },
+     "text_len": {
+      "min": 4,
+      "median": 7,
+      "max": 9
+     },
+     "distinct": {
+      "West": 13,
+      "Southeast": 12,
+      "Northeast": 12,
+      "Midwest": 12,
+      "South": 2
+     }
+    },
+    "row": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 51
+     },
+     "numeric": {
+      "min": 0,
+      "max": 6,
+      "sum": 144,
+      "zeros": 2,
+      "count": 51
+     },
+     "distinct": {
+      "3": 11,
+      "2": 11,
+      "1": 10,
+      "4": 9,
+      "5": 5,
+      "6": 3,
+      "0": 2
+     }
+    },
+    "tier": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "int": 51
+     },
+     "numeric": {
+      "min": 1,
+      "max": 4,
+      "sum": 120,
+      "zeros": 0,
+      "count": 51
+     },
+     "distinct": {
+      "2": 16,
+      "1": 15,
+      "4": 13,
+      "3": 7
+     }
+    },
+    "twh": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "float": 44,
+      "int": 7
+     },
+     "numeric": {
+      "min": 0.1,
+      "max": 24,
+      "sum": 152.6,
+      "zeros": 0,
+      "count": 51
+     }
+    },
+    "water": {
+     "n": 51,
+     "present": 51,
+     "substantive": 51,
+     "explicit_undisclosed_or_na": 0,
+     "empty_or_missing": 0,
+     "null": 0,
+     "types": {
+      "str": 51
+     },
+     "text_len": {
+      "min": 3,
+      "median": 4,
+      "max": 8
+     },
+     "distinct": {
+      "Low": 23,
+      "Moderate": 21,
+      "High": 7
+     }
+    }
+   },
+   "formula": {
+    "label": "Estimated IT load",
+    "expression": "MW \u2248 TWh \u00d7 175.4",
+    "detail": "1 TWh \u00f7 8,760 h = 114 MW average draw; \u00f7 0.65 average utilisation = 175.4 MW of nameplate IT load per TWh/year."
+   },
+   "sources": 8,
+   "facilities_sum": 3515,
+   "twh_sum": 152.6,
+   "projects_sum": 4534,
+   "tier": {
+    "3": 7,
+    "4": 13,
+    "1": 15,
+    "2": 16
+   },
+   "dupes_code": {},
+   "nj_row": {
+    "code": "NJ",
+    "name": "New Jersey",
+    "region": "Northeast",
+    "col": 9,
+    "row": 2,
+    "facilities": 128,
+    "twh": 2.2,
+    "projects": 28,
+    "tier": 2,
+    "operators": [
+     "Equinix",
+     "Digital Realty",
+     "CoreWeave",
+     "QTS",
+     "Nebius",
+     "Iron Mountain",
+     "CyrusOne",
+     "Centersquare"
+    ],
+    "flagships": [
+     "CoreWeave Kenilworth 250 MW",
+     "DataOne/Nebius Vineland 350 MW",
+     "QTS Piscataway ~145 MW",
+     "Iron Mountain Edison"
+    ],
+    "gcs": [
+     "Whiting-Turner",
+     "Turner",
+     "Structure Tone",
+     "HITT Contracting",
+     "Gray"
+    ],
+    "grid": "PJM / PSE&G / JCP&L / Atlantic City Electric",
+    "incentives": "Next New Jersey Program - AI ($500M, first award CoreWeave $250M) plus BRRAG/Grow NJ",
+    "water": "Moderate",
+    "constraint": "PJM interconnection, 110+ municipal bans, Fair Share Act cost guarantees and Meadowlands land cost.",
+    "geology": "Coastal plain and Meadowlands fill. Driven piles, high water table, flood hardening; brownfield abatement on pharma and industrial sites.",
+    "method": "Adaptive reuse of pharma and telecom shells plus infill; driven piles, sound walls, closed-loop cooling and on-site generation."
+   },
+   "derived_mw_sum": 26766,
+   "zero_facilities_or_twh": []
+  }
+ },
+ "lifecycle_coverage": {
+  "campuses33": {
+   "originator_sponsor": {
+    "substantive": 0,
+    "of": 33,
+    "basis": "origin present 33/33 but 33/33 templated stub '<operator> project \u2014 see land record'; no sponsor/announcement-date field"
+   },
+   "land_chain": {
+    "substantive": 33,
+    "of": 33,
+    "basis": "land free-text; no parcel/price/date structure"
+   },
+   "money_lenders": {
+    "substantive": 33,
+    "of": 33,
+    "basis": "inv headline $bn only; lender/debt structured 0 (free-text loan mentions counted separately)"
+   },
+   "design_team": {
+    "substantive": 0,
+    "of": 33,
+    "basis": "no design/architect/engineer field"
+   },
+   "permits_legal": {
+    "substantive": 22,
+    "of": 33,
+    "basis": "legal free-text populated; rest empty (not explicit undisclosed)"
+   },
+   "gc_trades_oems": {
+    "substantive": 8,
+    "of": 33,
+    "basis": "gc named-specific/self; portfolio-modeled 16, undisclosed 9; mep/compute free-text all rows"
+   },
+   "commissioning": {
+    "substantive": 0,
+    "of": 33,
+    "basis": "cx present 33/33, all explicit undisclosed"
+   },
+   "tenants_anchor": {
+    "substantive": 33,
+    "of": 33,
+    "basis": "anchor present all; long-form (>80 chars) 11/33, rest customer labels mirroring customers"
+   },
+   "ops_maintenance": {
+    "substantive": 0,
+    "of": 33,
+    "basis": "no ops/maintenance field"
+   },
+   "power_water_interconnection": {
+    "substantive": 33,
+    "of": 33,
+    "basis": "power+cooling free-text; queue/tariff/water-volume structured 0"
+   },
+   "ownership_transfers": {
+    "substantive": 0,
+    "of": 33,
+    "basis": "no transfers field"
+   },
+   "expansion_decommissioning": {
+    "substantive": 33,
+    "of": 33,
+    "basis": "phases>1 or status Expanding; decommissioning structured 0"
+   },
+   "workforce": {
+    "substantive": 33,
+    "of": 33,
+    "basis": "peak/total numeric crew present 33/33 but round-100 modeled values, no source/confidence; permanent jobs structured 0"
+   },
+   "community": {
+    "substantive": 0,
+    "of": 33,
+    "basis": "no community/CBA field (mentions inside legal text only)"
+   }
+  },
+  "nj10": {
+   "originator_sponsor": {
+    "substantive": 10,
+    "of": 10,
+    "basis": "NJ_ORIGIN.origin (incl. T-Mobile not-a-DC and CoreWeave Edison undisclosed classifications per script)"
+   },
+   "land_chain": {
+    "substantive": 8,
+    "of": 10,
+    "basis": "nj.js land free-text + transfers/contracts land rows"
+   },
+   "money_lenders": {
+    "substantive": 10,
+    "of": 10,
+    "basis": "contracts rows 18, $ priced 10, undisclosed-amount 8; dossier cost present 10/10"
+   },
+   "design_team": {
+    "substantive": 8,
+    "of": 10,
+    "basis": "NJ_ORIGIN.design substantive text; named-firm subset assessed in report"
+   },
+   "permits_legal": {
+    "substantive": 10,
+    "of": 10,
+    "basis": "legal rows 14 incl. none-found records; + statewideLegal 4"
+   },
+   "gc_trades_oems": {
+    "substantive": 10,
+    "of": 10,
+    "basis": "trade rows 22, $ priced 6, undisclosed 15; dossier gc present 10/10"
+   },
+   "commissioning": {
+    "substantive": 0,
+    "of": 10,
+    "basis": "NJ_ORIGIN.commissioning present 10/10, named agent 0 (all undisclosed/NA text)"
+   },
+   "tenants_anchor": {
+    "substantive": 9,
+    "of": 10,
+    "basis": "NJ_ORIGIN.tenants"
+   },
+   "ops_maintenance": {
+    "substantive": 10,
+    "of": 10,
+    "basis": "NJ_MAINTENANCE.model; vendor names/values largely undisclosed inside text"
+   },
+   "power_water_interconnection": {
+    "substantive": 10,
+    "of": 10,
+    "basis": "nj.js power free-text; queue/tariff structured 0"
+   },
+   "ownership_transfers": {
+    "substantive": 9,
+    "of": 10,
+    "basis": "NJ_ORIGIN.transfers"
+   },
+   "expansion_decommissioning": {
+    "substantive": 0,
+    "of": 10,
+    "basis": "no structured expansion/decon field; status/verify text only"
+   },
+   "workforce": {
+    "substantive": 7,
+    "of": 10,
+    "basis": "NJ_RESEARCH.workforce free-text"
+   },
+   "community": {
+    "substantive": 0,
+    "of": 10,
+    "basis": "no per-project community field; NJ.opposition 3 rows + CBA inside contracts/legal text"
+   }
+  },
+  "nj110": {
+   "originator_sponsor": {
+    "substantive": 0,
+    "of": 110,
+    "basis": "no such field"
+   },
+   "land_chain": {
+    "substantive": 0,
+    "of": 110,
+    "basis": "no such field"
+   },
+   "money_lenders": {
+    "substantive": 0,
+    "of": 110,
+    "basis": "no such field"
+   },
+   "design_team": {
+    "substantive": 0,
+    "of": 110,
+    "basis": "no such field"
+   },
+   "permits_legal": {
+    "substantive": 25,
+    "of": 110,
+    "basis": "deep-backfill legalNote present (25 operator-matched rows max)"
+   },
+   "gc_trades_oems": {
+    "substantive": 25,
+    "of": 110,
+    "basis": "deep-backfill builder present (25 operator-matched rows max)"
+   },
+   "commissioning": {
+    "substantive": 0,
+    "of": 110,
+    "basis": "no such field"
+   },
+   "tenants_anchor": {
+    "substantive": 25,
+    "of": 110,
+    "basis": "deep-backfill tenantNote present (25 operator-matched rows max)"
+   },
+   "ops_maintenance": {
+    "substantive": 25,
+    "of": 110,
+    "basis": "deep-backfill maintNote present (25 operator-matched rows max)"
+   },
+   "power_water_interconnection": {
+    "substantive": 59,
+    "of": 110,
+    "basis": "mw known only; utility/water/queue fields absent"
+   },
+   "ownership_transfers": {
+    "substantive": 0,
+    "of": 110,
+    "basis": "no such field"
+   },
+   "expansion_decommissioning": {
+    "substantive": 25,
+    "of": 110,
+    "basis": "status lifecycle signal only; no expansion/decon record"
+   },
+   "workforce": {
+    "substantive": 0,
+    "of": 110,
+    "basis": "no such field"
+   },
+   "community": {
+    "substantive": 0,
+    "of": 110,
+    "basis": "no such field"
+   }
+  },
+  "states51": {
+   "lifecycle_sections": {
+    "substantive": 0,
+    "of": 51,
+    "basis": "state aggregates only: facilities/twh/projects/operators/flagships/gcs/grid/incentives/water/constraint/geology/method; no per-facility lifecycle"
+   }
+  }
+ },
+ "schema": {
+  "status_vocab": {
+   "campuses": [
+    "Expanding",
+    "Operational",
+    "Planned",
+    "Under construction"
+   ],
+   "nj10_dossier": [
+    "First power block operational",
+    "Operating",
+    "Operating with expansion",
+    "Under construction"
+   ],
+   "nj110": [
+    "Inactive",
+    "Operational",
+    "Paused",
+    "Planned",
+    "Under construction"
+   ]
+  },
+  "confidence_vocab": {
+   "campuses": "verified[] layer list only (no per-record confidence)",
+   "nj10_dossier": [
+    "reported",
+    "verified"
+   ],
+   "nj_research_rows": [
+    "reported",
+    "verified"
+   ],
+   "nj110": [
+    "reported"
+   ],
+   "states": "none per row (tier is market tier 1-4)",
+   "nj_counts_tier_is_confidence": [
+    "reported",
+    "verified"
+   ]
+  },
+  "locPrecision_vocab": {
+   "campuses": [
+    "county",
+    "metro",
+    "municipality",
+    "site"
+   ],
+   "nj10": [
+    "metro",
+    "municipality",
+    "site"
+   ],
+   "nj110": [
+    "site"
+   ]
+  },
+  "id_schemes": {
+   "campuses": "slug id",
+   "nj10": "display-name string key (no id)",
+   "nj110": "numeric dcmap id",
+   "states": "2-letter code",
+   "actors": "none (positional array)"
+  },
+  "source_shapes": {
+   "campuses": "{label,url}[]",
+   "nj10_research": "[label,url][]",
+   "nj_dossier_states": "{name,url}[]",
+   "nj110": "source string + srcTier string (+srcResearch on deep rows)"
+  },
+  "date_fields": {
+   "campuses": "start/online years only; no asOf per record",
+   "nj_meta_cut": "November 2026",
+   "nj_research_asOf": "27 Dec 2026",
+   "nj110_asOf": "2026-12-27",
+   "states": "cuts in header comment only"
+  }
+ },
+ "enrichments": {
+  "campus_numeric_roundness": {
+   "mw": {
+    "div1000": 13,
+    "div500": 16,
+    "div100": 25
+   },
+   "peak": {
+    "div1000": 15,
+    "div500": 28,
+    "div100": 33
+   },
+   "total": {
+    "div1000": 28,
+    "div500": 33,
+    "div100": 33
+   },
+   "acres": {
+    "div1000": 1,
+    "div500": 5,
+    "div100": 26
+   }
+  },
+  "campus_peak_total_meaning": "peak=peak construction crew, total=total workers over build (app.js labels); present 33/33, all round-100, no per-field confidence/source",
+  "campus_verified_never_listed": [
+   "anchor",
+   "customers",
+   "cx",
+   "foundation",
+   "legal",
+   "notes",
+   "origin"
+  ],
+  "nj110_deep_distinct_notes": {
+   "builder": 7,
+   "tenantNote": 7,
+   "legalNote": 7,
+   "maintNote": 7
+  },
+  "nj110_name_embedded_mw": 21,
+  "nj10_origin_undisclosed_or_na_led": [
+   "CoreWeave Edison"
+  ],
+  "nj10_design_not_named_led": [
+   "CoreWeave NEST 11",
+   "QTS Piscataway",
+   "Equinix Secaucus campus",
+   "Centersquare EWR3-A",
+   "CyrusOne NYM1",
+   "T-Mobile Parsippany",
+   "CoreWeave Edison"
+  ],
+  "nj10_workforce_undisclosed_led": [
+   "Centersquare EWR3-A",
+   "CyrusOne NYM1",
+   "T-Mobile Parsippany",
+   "CoreWeave Edison"
+  ],
+  "states_derived_mw_sum": 26766,
+  "campus_us": {
+   "n": 25,
+   "mw": 23734
+  }
+ }
+}
