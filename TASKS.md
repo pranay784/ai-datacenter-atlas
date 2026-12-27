@@ -33,3 +33,26 @@ Goal: move from the 10 curated NJ projects to a **complete list of data centers 
 - Every row says how precise its location is.
 - Counts shown in the UI are computed from the data, and reconcile with the cited source total
   (or the discrepancy is stated).
+
+---
+
+# Part 2 — Complete the research (from GAP_AUDIT.md, in order)
+
+## Tasks
+
+1. ✅ **NJ-10 trade packages & equipment OEMs (§6 deepening)** — NJ_TRADES for all 10 (NEP JV/turnkey, Bloom/E-Finity/Bala at Vineland; DPR/Highland at Digital Realty; Etzel/Holder/Redpoint/TBL at Iron Mountain). Values undisclosed where searched-not-found. — mine contractor/OEM
+   self-publications (DPR, Etzel, Holder, TBL, Northeast Precast, E-Finity, Highland, Vertiv/
+   Schneider-type vendors where named): one row per known package — trade, firm, $, date.
+2. ✅ **33-campus originator + legal structured fields (§§1/5)** — origin/legal fields added to all 33 records; legal populated only where evidenced (QTS Richmond FAST-41); rendered in campus drawer as Origin (§1)/Legal (§5). Empty legal = undisclosed in current research, stated in UI. — extend the campus schema
+   (`origin`, `legal` arrays), backfill only from what's already evidenced in each record,
+   and render in the campus drawer. Anything not evidenced stays "undisclosed".
+3. ✅ **NJ-110 tagging (§§2/13-lite)** — tier (hyperscale/wholesale/colo/…: 4 hyperscale, 18 wholesale, 38+32 colo…) + srcTier on all 110; shown in detail panel + CSV export. — add `tier` (hyperscale/colo/enterprise by MW+type) and
+   `srcTier` (primary register vs secondary) to every facility; expose in table/CSV.
+4. ✅ **Actor registry (§13)** — 35 actors consolidated (role, facilities, disclosed $) as a table in the NJ view. — consolidate every organisation named across NJ research
+   (roles, facilities, disclosed $ totals) into a registry table in the NJ view.
+5. ✅ **Post-opening verification (§3/§6 promised-vs-delivered)** — NJ_VERIFY per project rendered in the origin block (Kenilworth pending/conflicting; Vineland partially delivered + consent-order test; T-Mobile excluded as not a DC). — for operating sites,
+   compare promised jobs/MW/incentive conditions against delivered evidence (hiring,
+   filings); record conflicts side-by-side.
+6. ✅ **Verify & publish** — browser-verified: 10 trade blocks, 35 actor rows, drawer Origin/Legal, NJ-110 tier detail, 110 pins, no overflow; pushed to GitHub. — browser-check every new block, counts computed from data,
+   sync the clean publish folder, commit and push after each completed task.
+

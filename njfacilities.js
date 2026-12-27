@@ -19,7 +19,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2633,
@@ -37,7 +39,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2705,
@@ -55,7 +59,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2630,
@@ -73,7 +79,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2611,
@@ -91,7 +99,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2688,
@@ -109,7 +119,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "telecom",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2634,
@@ -127,7 +139,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "enterprise",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2685,
@@ -145,7 +159,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2648,
@@ -163,7 +179,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "enterprise",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2665,
@@ -181,7 +199,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "enterprise",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2621,
@@ -199,7 +219,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2674,
@@ -217,7 +239,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2646,
@@ -235,7 +259,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2612,
@@ -253,7 +279,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2710,
@@ -271,7 +299,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2627,
@@ -289,7 +319,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2632,
@@ -307,7 +339,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2656,
@@ -325,7 +359,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2647,
@@ -343,7 +379,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2660,
@@ -361,7 +399,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": 0.35,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2618,
@@ -379,7 +419,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2617,
@@ -397,7 +439,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2661,
@@ -415,7 +459,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2658,
@@ -433,7 +479,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2659,
@@ -451,7 +499,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "other",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2638,
@@ -469,7 +519,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2698,
@@ -487,7 +539,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2699,
@@ -505,7 +559,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2700,
@@ -523,7 +579,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2666,
@@ -541,7 +599,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "neocloud",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2667,
@@ -559,7 +619,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2626,
@@ -577,7 +639,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "enterprise",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2684,
@@ -595,7 +659,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2715,
@@ -613,7 +679,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2717,
@@ -631,7 +699,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2695,
@@ -649,7 +719,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2637,
@@ -667,7 +739,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2671,
@@ -685,7 +759,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2651,
@@ -703,7 +779,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2675,
@@ -721,7 +799,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2614,
@@ -739,7 +819,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "neocloud",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2643,
@@ -757,7 +839,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2652,
@@ -775,7 +859,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2650,
@@ -793,7 +879,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2653,
@@ -811,7 +899,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2654,
@@ -829,7 +919,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2706,
@@ -847,7 +939,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2686,
@@ -865,7 +959,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2687,
@@ -883,7 +979,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2672,
@@ -901,7 +999,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2673,
@@ -919,7 +1019,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2669,
@@ -937,7 +1039,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2677,
@@ -955,7 +1059,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2696,
@@ -973,7 +1079,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2694,
@@ -991,7 +1099,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2689,
@@ -1009,7 +1119,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2692,
@@ -1027,7 +1139,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2693,
@@ -1045,7 +1159,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2716,
@@ -1063,7 +1179,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2697,
@@ -1081,7 +1199,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2711,
@@ -1099,7 +1219,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2623,
@@ -1117,7 +1239,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "enterprise",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2668,
@@ -1135,7 +1259,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "enterprise",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2690,
@@ -1153,7 +1279,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2655,
@@ -1171,7 +1299,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2616,
@@ -1189,7 +1319,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "hyperscale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2680,
@@ -1207,7 +1339,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2691,
@@ -1225,7 +1359,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2662,
@@ -1243,7 +1379,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2631,
@@ -1261,7 +1399,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2712,
@@ -1279,7 +1419,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2679,
@@ -1297,7 +1439,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2718,
@@ -1315,7 +1459,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2681,
@@ -1333,7 +1479,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2610,
@@ -1351,7 +1499,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "hyperscale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2670,
@@ -1369,7 +1519,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2701,
@@ -1387,7 +1539,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2702,
@@ -1405,7 +1559,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2683,
@@ -1423,7 +1579,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2613,
@@ -1441,7 +1599,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "neocloud",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2615,
@@ -1459,7 +1619,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "hyperscale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2644,
@@ -1477,7 +1639,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2639,
@@ -1495,7 +1659,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2642,
@@ -1513,7 +1679,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "enterprise",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2619,
@@ -1531,7 +1699,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2624,
@@ -1549,7 +1719,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "institutional",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2682,
@@ -1567,7 +1739,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2635,
@@ -1585,7 +1759,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2636,
@@ -1603,7 +1779,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2645,
@@ -1621,7 +1799,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2709,
@@ -1639,7 +1819,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2640,
@@ -1657,7 +1839,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2641,
@@ -1675,7 +1859,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2707,
@@ -1693,7 +1879,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "other",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2625,
@@ -1711,7 +1899,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2609,
@@ -1729,7 +1919,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "hyperscale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2663,
@@ -1747,7 +1939,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2629,
@@ -1765,7 +1959,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2620,
@@ -1783,7 +1979,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2713,
@@ -1801,7 +1999,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2676,
@@ -1819,7 +2019,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "wholesale",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2628,
@@ -1837,7 +2039,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2703,
@@ -1855,7 +2059,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2664,
@@ -1873,7 +2079,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "enterprise",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2657,
@@ -1891,7 +2099,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "other",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2622,
@@ -1909,7 +2119,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "other",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2714,
@@ -1927,7 +2139,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2678,
@@ -1945,7 +2159,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colocation",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2704,
@@ -1963,7 +2179,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": true
+   "additive": true,
+   "tier": "colo",
+   "srcTier": "primary-register (dcmap.us)"
   },
   {
    "id": 2649,
@@ -1981,7 +2199,9 @@ window.NJ_FACILITIES = {
    "confidence": "reported",
    "source": "dcmap.us",
    "matchKm": null,
-   "additive": false
+   "additive": false,
+   "tier": "other",
+   "srcTier": "primary-register (dcmap.us)"
   }
  ]
 };

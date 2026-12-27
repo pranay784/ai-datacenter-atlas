@@ -313,3 +313,100 @@ window.NJ_ORIGIN = {
     transfers: "None found — no land transaction located in public sources searched."
   }
 };
+
+/* §6 trade packages (Task 1) + §13 actor registry (Task 4) + promised-vs-delivered (Task 5). */
+window.NJ_TRADES = {
+  "CoreWeave NEST 11": [
+    { trade: "Electrical infrastructure (new substation + distribution)", firm: "CoreWeave-funded PSE&G infrastructure programme", amount: "~$150M", conf: "reported" },
+    { trade: "General contractor", firm: "Not named in any public source found", amount: "Undisclosed", conf: "reported" },
+    { trade: "Cooling plant (29 chillers, elevated yard) + 31 generators (equipment)", firm: "Equipment vendors not named publicly", amount: "Undisclosed", conf: "reported" }
+  ],
+  "DataOne Vineland (Nebius)": [
+    { trade: "Turnkey building delivery (JV partner + construction lead)", firm: "Northeast Precast (invested an undisclosed sum in DataOne; partnership Mar 2025). DataOne is itself a JV of DataOne's European parent + Northeast Precast; John Ruga (NEP CEO) is a principal.", amount: "Undisclosed sum", conf: "reported" },
+    { trade: "Distributed generation / interim power", firm: "E-Finity Distributed Generation LLC (named project partner)", amount: "Undisclosed", conf: "reported" },
+    { trade: "Permanent power (fuel cells)", firm: "Bloom Energy — supply deal with Nebius (May 2026); Phase 2 (587,980 sq ft + LNG tank) approved Aug 2026 per planning record; would be Bloom's largest single-site deployment", amount: "Undisclosed", conf: "reported" },
+    { trade: "Engineering", firm: "Bala Consulting Engineers; Building Theory (named project partners)", amount: "Undisclosed", conf: "reported" }
+  ],
+  "QTS Piscataway": [
+    { trade: "Original build (2012)", firm: "DuPont Fabros Technology (developer-builder)", amount: "Part of $125M 2016 sale", conf: "reported" },
+    { trade: "Expansion (+90,000 sq ft / 15 MW, topped out Aug 2022)", firm: "QTS construction partners — unnamed; >21,000 site hours reported", amount: "Undisclosed", conf: "reported" }
+  ],
+  "Iron Mountain NJE-1": [
+    { trade: "Infrastructure upgrades (4th chiller plant, 4x2.5 MW generators, switchgear replacement)", firm: "Etzel Engineering & Build", amount: "$28M budget / 28 months", conf: "reported" },
+    { trade: "Modular data center delivery & install", firm: "TBL Mission Critical", amount: "$25M (completed Apr 2024)", conf: "reported" },
+    { trade: "Underground utilities (2019 phase, 175,651 SF)", firm: "Redpoint Contracting under GC Holder Construction Group", amount: "$1,353,238", conf: "reported" },
+    { trade: "Rooftop solar (7.2 MW array, 18,000+ panels)", firm: "Iron Mountain programme (largest at any NA data center per operator)", amount: "Undisclosed", conf: "reported" }
+  ],
+  "Equinix Secaucus campus": [
+    { trade: "Design & construction", firm: "Equinix Global Design & Construction (in-house); building-level GCs/trades not named publicly for NY-series phases", amount: "Undisclosed", conf: "reported" },
+    { trade: "Landlord/developer counterparty (Secaucus)", firm: "Hartz Mountain Industries (275 Hartz Way expansion in town record)", amount: "Undisclosed", conf: "reported" }
+  ],
+  "Digital Realty New Jersey portfolio": [
+    { trade: "Piscataway delivery (10 projects since 2009: 4 suites, 2 fit-outs, PBB/office)", firm: "DPR Construction", amount: "Undisclosed (62,000 sq ft delivered; 9.75 MW critical)", conf: "verified" },
+    { trade: "Architecture & engineering (master planning, PBB + suite design)", firm: "Highland Associates", amount: "Undisclosed", conf: "verified" },
+    { trade: "Suite build-outs (example: 25,000 sq ft suites/CRAC/UPS rooms, Clifton)", firm: "Americon/HITT (general contractor on cited package)", amount: "Undisclosed", conf: "reported" }
+  ],
+  "Centersquare EWR3-A": [
+    { trade: "Build/upgrade contractors", firm: "Not named in public sources found for EWR2/EWR3/EWR5 (Cyxtera-era scopes undisclosed)", amount: "Undisclosed", conf: "reported" }
+  ],
+  "CyrusOne NYM1": [
+    { trade: "Original development", firm: "Sentinel Data Centers (NJ-1); architect/GC not named in sources searched", amount: "Part of $490M NJ-1+NC-1 sale (2017)", conf: "verified" }
+  ],
+  "T-Mobile Parsippany": [
+    { trade: "Not a data-center build — no trade packages exist in the public record for this site", firm: "—", amount: "—", conf: "verified" }
+  ],
+  "CoreWeave Edison": [
+    { trade: "No trade record exists in public sources — site unconfirmed", firm: "—", amount: "Undisclosed", conf: "reported" }
+  ]
+};
+
+window.NJ_VERIFY = {
+  "CoreWeave NEST 11": "Promised vs delivered: NOT YET TESTABLE — operations begin Jan 2027. Promise conflict unresolved: company 1,500+ construction / 143 permanent jobs vs borough ordinance 600 / 20–25. Re-verify against NJEDA compliance reports after opening.",
+  "DataOne Vineland (Nebius)": "Partially delivered: operating since late 2025 (first power block) with ~200 permanent jobs promised; in-house ops hiring (Operations Director, facility engineers, BMS Director) confirms ramp, headcount delivered not published. Compliance test pending: NJDEP consent-order generator-removal deadline.",
+  "QTS Piscataway": "Delivered: campus operating; 2022–23 expansion (+15 MW) completed per QTS. Jobs promised: none published, so nothing to verify against.",
+  "Iron Mountain NJE-1": "Delivered: operating campus; 4 MW expansion under construction through 2026 (company supplemental). Solar array operational per operator. Jobs: no promise on record to verify.",
+  "Equinix Secaucus campus": "Delivered: NY-series operating and expanding (NY12 tracked under construction 2026). No NJ jobs promise on record to verify.",
+  "Digital Realty New Jersey portfolio": "Delivered: operating portfolio; DPR's 10-project Piscataway record is delivered-work evidence. No jobs promise on record.",
+  "Centersquare EWR3-A": "Delivered: operating campuses. No jobs/MW promise on record; capacity conflict (54.8 vs 18 MW) unresolved at operator level.",
+  "CyrusOne NYM1": "Delivered: operating at published 23 MW (NYM1) / 6 MW (NYM2) per CyrusOne. No jobs promise on record.",
+  "T-Mobile Parsippany": "Verification result: NOT A DATA CENTER — the 40 MW promise in trackers has no primary source and one tracker withdrew it (Nov 2026). Excluded from delivered-MW totals.",
+  "CoreWeave Edison": "Unverifiable: no primary source confirms the build, so no promise exists to verify. Keep flagged unconfirmed."
+};
+
+window.NJ_ACTORS = [
+  ["CoreWeave", "Owner/operator/developer", "NEST 11 (+ Edison reported)", "$1.8B project; $322M purchase; $250M credit; $555M financing", "verified"],
+  ["Onyx Equities", "Land assembler / campus repositioner", "Kenilworth NEST campus", "$187.5M purchase (2023, with MIG)", "verified"],
+  ["Machine Investment Group", "JV partner (land)", "Kenilworth NEST campus", "co-buyer $187.5M", "verified"],
+  ["NJEDA", "Incentive awarding body", "NEST 11", "$250M Next NJ–AI credit (Nov 2025)", "verified"],
+  ["DataOne (USA/Vineland LLC)", "Developer/builder/owner; JV with Northeast Precast", "Vineland", "Nebius build-to-suit (value undisclosed)", "verified"],
+  ["Northeast Precast", "JV partner, construction lead, originator firm", "Vineland", "Undisclosed investment (Mar 2025)", "reported"],
+  ["John Ruga", "Originator (person) — NEP CEO", "Vineland", "—", "reported"],
+  ["Nebius Group", "Tenant/operator; Microsoft contractor", "Vineland", "$17.4B Microsoft deal (5 yr)", "verified"],
+  ["Microsoft", "Anchor customer (via Nebius)", "Vineland", "$17.4B / 5 yrs, to $19.4B", "verified"],
+  ["Bloom Energy", "Fuel-cell power supplier", "Vineland Phase 2", "Undisclosed (deal May 2026)", "reported"],
+  ["E-Finity Distributed Generation", "Interim distributed generation", "Vineland", "Undisclosed", "reported"],
+  ["Bala Consulting Engineers", "Engineering", "Vineland", "Undisclosed", "reported"],
+  ["NJDEP", "Environmental regulator/enforcer", "Vineland (+ statewide)", "$1.07M penalty → ~$1.94M consent order", "verified"],
+  ["QTS Data Centers", "Owner/operator", "Piscataway (+ East Windsor)", "$125M campus purchase (2016)", "verified"],
+  ["DuPont Fabros Technology", "Original developer-seller", "Piscataway (built 2012)", "$125M sale to QTS", "verified"],
+  ["Iron Mountain", "Owner/operator", "NJE-1 Edison", "IO US acquisition $1.32B (2018)", "verified"],
+  ["IO Data Centers", "Original converter/operator", "Edison (ex-NYT printing plant)", "—", "verified"],
+  ["Etzel Engineering & Build", "Infrastructure upgrade contractor", "NJE-1", "$28M budget", "reported"],
+  ["Holder Construction", "GC (2019 phase)", "NJE-1", "GC of record (Redpoint pkg $1.35M)", "reported"],
+  ["Redpoint Contracting", "Underground utilities sub", "NJE-1", "$1,353,238 (2019)", "reported"],
+  ["TBL Mission Critical", "Modular DC delivery", "NJE-1", "$25M (2024)", "reported"],
+  ["CBRE", "Corporate FM programme (Iron Mountain-wide)", "Iron Mountain NA facilities*", "Undisclosed (*site-level NJE-1 contract not published)", "reported"],
+  ["Equinix", "Owner/operator", "Secaucus/North Bergen/Carteret NY-series", "Switch & Data deal $683.4M (2010)", "verified"],
+  ["Switch and Data", "Original carrier-hotel operator", "North Bergen/Secaucus", "Acquired $683.4M (2010)", "verified"],
+  ["Hartz Mountain Industries", "Secaucus landowner/developer", "275 Hartz Way / Secaucus campus", "Undisclosed", "reported"],
+  ["Digital Realty", "Owner/operator", "Piscataway, Clifton, Carlstadt, Totowa", "$20.2M Piscataway buy (2008); Telx $1.89B (2015)", "verified"],
+  ["DPR Construction", "Builder (10 projects)", "Piscataway", "Undisclosed (62,000 sq ft delivered)", "verified"],
+  ["Highland Associates", "Architect/engineer", "Piscataway campus master planning", "Undisclosed", "verified"],
+  ["Centersquare", "Owner/operator", "EWR2/EWR3/EWR5", "Cyxtera assets $775M (2023)", "verified"],
+  ["Brookfield", "Sponsor/owner behind Centersquare", "NJ campuses + portfolio", "$775M + ~$1B property deals", "verified"],
+  ["Cyxtera", "Predecessor operator (bankrupt 2023)", "EWR2/EWR3/EWR5", "Sold via bankruptcy", "verified"],
+  ["CyrusOne", "Owner/operator", "NYM1 Somerset, NYM2 Totowa", "$490M Sentinel deal (2017, with NC-1)", "verified"],
+  ["Sentinel Data Centers", "Original developer-seller", "Somerset NJ-1", "$490M combined sale (2017)", "verified"],
+  ["KKR / GIP", "Sponsor buyers (portfolio level)", "CyrusOne (2021)", "Portfolio transaction", "reported"],
+  ["Blackstone", "Sponsor owner (portfolio level)", "QTS (2021)", "Portfolio transaction", "reported"]
+];

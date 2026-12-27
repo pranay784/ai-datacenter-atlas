@@ -459,6 +459,12 @@
       </div>
 
       <div class="drawer-section">
+        <h3>Origin &amp; legal record</h3>
+        <div class="note" style="margin-bottom:8px"><b style="color:var(--cyan)">Origin (§1):</b> ${esc(c.origin || "Undisclosed in current research.")}</div>
+        <div class="note"><b style="color:var(--cyan)">Legal (§5):</b> ${esc(c.legal || "No legal record in current research — undisclosed, not none.")}</div>
+      </div>
+
+      <div class="drawer-section">
         <h3>Construction lead</h3>
         <div class="note" style="border-left-color:#22d3ee">${esc(c.gc)}</div>
       </div>
@@ -1138,6 +1144,8 @@
           ${row("Municipality", f.city)}
           ${row("County", f.county ? f.county + " County" : "")}
           ${row("Type", f.type)}
+          ${row("Tier", f.tier)}
+          ${row("Source tier", f.srcTier)}
           <div class="nv"><span>Coordinates</span><b class="mono"><a class="maplink" href="${mapsHref(f, 14)}" target="_blank" rel="noopener">${coordsOf(f)}</a></b></div>
           <div class="nv"><span>Precision</span><b>${(PRECISION[precisionOf(f)] || PRECISION.municipality).label}</b></div>
           <div class="sd-foot">Source: ${esc(f.source)} register · confidence <span class="conf conf-reported">${esc(f.confidence)}</span> · <a class="maplink" href="https://dcmap.us/?id=${10000000 + Number(f.id)}" target="_blank" rel="noopener">dcmap.us record</a></div>
@@ -1408,12 +1416,15 @@
               ${block("Workforce — how many", `<p>${esc(r.workforce)}</p>`)}
               ${block("Who got contracts · how much", contracts)}
               ${block("Legal record", legal)}
+              ${(() => { const t = window.NJ_TRADES && window.NJ_TRADES[p.name];
+                return t && t.length ? `<div class="njr-block njr-wide">${block("Trade packages &amp; equipment (§6)", t.map((x) =>
+                  `<div class="njr-line">${confDot(x.conf)}<span><b>${esc(x.trade)}:</b> ${esc(x.firm)} <span class="njr-amt">${esc(x.amount)}</span></span></div>`).join(""))}</div>` : ""; })()}
               ${(() => { const m = window.NJ_MAINTENANCE && window.NJ_MAINTENANCE[p.name];
                 return m ? `<div class="njr-block njr-wide">${block("Who maintains it after build (§9)", `<p>${esc(m.model)}</p>` + m.lines.map((l) =>
                   `<div class="njr-line">${confDot(l.conf)}<span>${esc(l.what)}</span></div>`).join(""))}</div>` : ""; })()}
               ${(() => { const o = window.NJ_ORIGIN && window.NJ_ORIGIN[p.name];
                 return o ? `<div class="njr-block njr-wide"><div class="njr-label">Origin, design, commissioning, tenants &amp; transfers (§§1/4/7/8/11)</div>` +
-                  [["Whose idea it was", o.origin], ["Design team", o.design], ["Commissioning", o.commissioning], ["Tenants / anchor contract", o.tenants], ["Ownership transfers", o.transfers]].map(([k, v]) =>
+                  [["Whose idea it was", o.origin], ["Design team", o.design], ["Commissioning", o.commissioning], ["Tenants / anchor contract", o.tenants], ["Ownership transfers", o.transfers], ["Promised vs delivered", (window.NJ_VERIFY && window.NJ_VERIFY[p.name]) || ""]].filter(([, v]) => v).map(([k, v]) =>
                     `<div class="njr-line"><span style="flex:none;width:150px;color:var(--cyan);font-size:10px;letter-spacing:.05em;text-transform:uppercase;padding-top:2px">${k}</span><span>${esc(v)}</span></div>`).join("") + `</div>` : ""; })()}
             </div>
             <div class="njr-src">Sources: ${srcs}</div>
@@ -1422,6 +1433,19 @@
         `<div class="njr-statewide"><div class="njr-label">Statewide legal climate (not project-specific)</div>` +
         R.statewideLegal.map((l) =>
           `<div class="njr-line">${confDot(l.conf)}<span>${esc(l.what)}</span></div>`).join("") + `</div>`;
+    }
+
+    if (window.NJ_ACTORS && $("#njActors")) {
+      $("#njActors").innerHTML = window.NJ_ACTORS.map((a) => `
+        <tr>
+          <td><div class="cell-name"><b>${esc(a[0])}</b></div></td>
+          <td>${esc(a[1])}</td>
+          <td>${esc(a[2])}</td>
+          <td><div class="nj-cell">${esc(a[3])}</div></td>
+          <td><span class="nj-conf"><span class="dot ${a[4] === "verified" ? "v" : "r"}"></span>${esc(a[4])}</span></td>
+        </tr>`).join("");
+      const tag = $("#njActorTag");
+      if (tag) tag.textContent = window.NJ_ACTORS.length + " actors";
     }
 
     $("#njLand").innerHTML = N.land.map((l) => `
@@ -1578,7 +1602,7 @@
   function exportCsv() {
     if (state.view === "sites") {
       if (state.siteLayer === "njall") {
-        const cols = ["id", "name", "company", "city", "county", "mw", "status", "type", "lat", "lon", "locPrecision", "confidence", "source"];
+        const cols = ["id", "name", "company", "city", "county", "mw", "status", "type", "tier", "srcTier", "lat", "lon", "locPrecision", "confidence", "source"];
         downloadCsv("ai-datacenter-new-jersey-all-facilities.csv", cols, NJ_ALL, `Exported ${NJ_ALL.length} New Jersey facilities as CSV`);
       } else if (state.siteLayer === "nj") {
         const cols = ["name", "city", "mw", "status", "developer", "gc", "power", "cooling", "land", "detail", "confidence", "lat", "lon", "locPrecision"];
