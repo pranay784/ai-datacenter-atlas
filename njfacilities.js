@@ -21,7 +21,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2633,
@@ -41,7 +43,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2705,
@@ -61,7 +65,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2630,
@@ -81,7 +87,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2611,
@@ -101,7 +109,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2688,
@@ -121,7 +131,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "telecom",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2634,
@@ -141,7 +153,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "enterprise",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2685,
@@ -161,7 +175,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2648,
@@ -181,7 +197,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "enterprise",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2665,
@@ -201,7 +219,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "enterprise",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2621,
@@ -221,7 +241,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2674,
@@ -241,7 +263,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2646,
@@ -261,7 +285,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2612,
@@ -281,7 +307,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2710,
@@ -301,7 +329,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2627,
@@ -321,7 +351,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2632,
@@ -341,7 +373,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2656,
@@ -361,7 +395,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2647,
@@ -381,7 +417,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2660,
@@ -401,7 +439,9 @@ window.NJ_FACILITIES = {
    "matchKm": 0.35,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2618,
@@ -421,7 +461,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2617,
@@ -441,7 +483,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2661,
@@ -461,7 +505,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2658,
@@ -481,7 +527,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2659,
@@ -501,7 +549,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "other",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2638,
@@ -521,7 +571,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2698,
@@ -541,7 +593,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2699,
@@ -561,7 +615,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2700,
@@ -581,7 +637,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2666,
@@ -607,7 +665,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "CoreWeave self-operated GPU cloud (no external tenant).",
    "legalNote": "No lawsuit found against the project as of this cut.",
    "maintNote": "In-house CoreWeave Global Data Center Operations.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2667,
@@ -633,7 +693,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "CoreWeave self-operated GPU cloud (no external tenant).",
    "legalNote": "No lawsuit found against the project as of this cut.",
    "maintNote": "In-house CoreWeave Global Data Center Operations.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2626,
@@ -653,7 +715,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "enterprise",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2684,
@@ -673,7 +737,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2715,
@@ -693,7 +759,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2717,
@@ -713,7 +781,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2695,
@@ -733,7 +803,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2637,
@@ -759,7 +831,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Regulated-industry tenants (financial, healthcare, tech per CyrusOne).",
    "legalNote": "No lawsuit or enforcement action found in sources searched.",
    "maintNote": "In-house CyrusOne 24/7/365 Operations & Maintenance organisation — Critical Environments Operator levels 1–4 at Somerset/Totowa, and a Chief Engineer at 800 Cottontail Lane responsible for all electrical/mechanical maintenance and daily operations.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2671,
@@ -779,7 +853,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2651,
@@ -799,7 +875,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2675,
@@ -819,7 +897,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2614,
@@ -845,7 +925,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Anchor contract: Microsoft–Nebius $17.4B over 5 years (to 2031, expandable to $19.4B), announced Sep 2025 — Microsoft buys dedicated GPU capacity, first delivered from Vineland.",
    "legalNote": "NJDEP enforcement (Sep 2026): $1.07M penalty for operating 58–62 natural-gas generators without air permits; consent order requires 16 generators shut by 1 Jan and all removed by 16 Apr, with continuing fines for non-compliance.",
    "maintNote": "In-house DataOne operations in Vineland (Operations Director posting: 'own the day-to-day running of our AI Factories, 24/7').",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2643,
@@ -865,7 +947,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2652,
@@ -891,7 +975,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
    "legalNote": "No NJ-specific lawsuit found in sources searched.",
    "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2650,
@@ -917,7 +1003,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
    "legalNote": "No NJ-specific lawsuit found in sources searched.",
    "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2653,
@@ -943,7 +1031,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
    "legalNote": "No NJ-specific lawsuit found in sources searched.",
    "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2654,
@@ -969,7 +1059,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
    "legalNote": "No NJ-specific lawsuit found in sources searched.",
    "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2706,
@@ -995,7 +1087,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
    "legalNote": "No NJ-specific lawsuit found in sources searched.",
    "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2686,
@@ -1021,7 +1115,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
    "legalNote": "No NJ-specific lawsuit found in sources searched.",
    "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2687,
@@ -1047,7 +1143,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
    "legalNote": "No NJ-specific lawsuit found in sources searched.",
    "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2672,
@@ -1073,7 +1171,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
    "legalNote": "No NJ-specific lawsuit found in sources searched.",
    "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2673,
@@ -1099,7 +1199,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
    "legalNote": "No NJ-specific lawsuit found in sources searched.",
    "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2669,
@@ -1125,7 +1227,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
    "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
    "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2677,
@@ -1151,7 +1255,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
    "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
    "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2696,
@@ -1177,7 +1283,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
    "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
    "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2694,
@@ -1203,7 +1311,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
    "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
    "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2689,
@@ -1229,7 +1339,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
    "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
    "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2692,
@@ -1255,7 +1367,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
    "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
    "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2693,
@@ -1281,7 +1395,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
    "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
    "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2716,
@@ -1307,7 +1423,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
    "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
    "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2697,
@@ -1327,7 +1445,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2711,
@@ -1347,7 +1467,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2623,
@@ -1367,7 +1489,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "enterprise",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2668,
@@ -1387,7 +1511,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "enterprise",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2690,
@@ -1407,7 +1533,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2655,
@@ -1427,7 +1555,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2616,
@@ -1447,7 +1577,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "hyperscale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2680,
@@ -1467,7 +1599,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2691,
@@ -1487,7 +1621,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2662,
@@ -1513,7 +1649,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Multi-tenant colo + modular suites (named suites in public listings include LexisNexis).",
    "legalNote": "No lawsuit or enforcement action found in public sources searched.",
    "maintNote": "In-house IMDC operations: 24/7 Critical Facilities Technicians (Edison postings, $64,800–$81,000; lead technicians $78,400–$98,000) plus 24/7 Smart Hands for customer hardware work.",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2631,
@@ -1533,7 +1671,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2712,
@@ -1553,7 +1693,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2679,
@@ -1573,7 +1715,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2718,
@@ -1593,7 +1737,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2681,
@@ -1613,7 +1759,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2610,
@@ -1633,7 +1781,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "hyperscale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2670,
@@ -1653,7 +1803,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2701,
@@ -1673,7 +1825,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2702,
@@ -1693,7 +1847,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2683,
@@ -1713,7 +1869,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2613,
@@ -1739,7 +1897,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Anchor contract: Microsoft–Nebius $17.4B over 5 years (to 2031, expandable to $19.4B), announced Sep 2025 — Microsoft buys dedicated GPU capacity, first delivered from Vineland.",
    "legalNote": "NJDEP enforcement (Sep 2026): $1.07M penalty for operating 58–62 natural-gas generators without air permits; consent order requires 16 generators shut by 1 Jan and all removed by 16 Apr, with continuing fines for non-compliance.",
    "maintNote": "In-house DataOne operations in Vineland (Operations Director posting: 'own the day-to-day running of our AI Factories, 24/7').",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2615,
@@ -1765,7 +1925,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Anchor contract: Microsoft–Nebius $17.4B over 5 years (to 2031, expandable to $19.4B), announced Sep 2025 — Microsoft buys dedicated GPU capacity, first delivered from Vineland.",
    "legalNote": "NJDEP enforcement (Sep 2026): $1.07M penalty for operating 58–62 natural-gas generators without air permits; consent order requires 16 generators shut by 1 Jan and all removed by 16 Apr, with continuing fines for non-compliance.",
    "maintNote": "In-house DataOne operations in Vineland (Operations Director posting: 'own the day-to-day running of our AI Factories, 24/7').",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2644,
@@ -1785,7 +1947,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2639,
@@ -1805,7 +1969,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2642,
@@ -1825,7 +1991,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "enterprise",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2619,
@@ -1845,7 +2013,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2624,
@@ -1865,7 +2035,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "institutional",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2682,
@@ -1885,7 +2057,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2635,
@@ -1905,7 +2079,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2636,
@@ -1925,7 +2101,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2645,
@@ -1951,7 +2129,9 @@ window.NJ_FACILITIES = {
    "tenantNote": "Multi-tenant wholesale/colo (QTS Piscataway 1, 101 Possumtown Rd; 65 MW+ critical power, LEED Gold, ENERGY STAR).",
    "legalNote": "No lawsuit found.",
    "maintNote": "In-house QTS operations ('Powered by People'; ITIL-certified operations personnel, 24/7 on-site security).",
-   "srcResearch": "NJ dossier deep research (Dec 2026)"
+   "srcResearch": "NJ dossier deep research (Dec 2026)",
+   "researchStatus": "deep-researched (NJ dossier)",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2709,
@@ -1971,7 +2151,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2640,
@@ -1991,7 +2173,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2641,
@@ -2011,7 +2195,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2707,
@@ -2031,7 +2217,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "other",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2625,
@@ -2051,7 +2239,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2609,
@@ -2071,7 +2261,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "hyperscale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2663,
@@ -2091,7 +2283,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2629,
@@ -2111,7 +2305,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2620,
@@ -2131,7 +2327,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2713,
@@ -2151,7 +2349,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2676,
@@ -2171,7 +2371,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2628,
@@ -2191,7 +2393,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2703,
@@ -2211,7 +2415,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2664,
@@ -2231,7 +2437,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "enterprise",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2657,
@@ -2251,7 +2459,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "other",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2622,
@@ -2271,7 +2481,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "other",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2714,
@@ -2291,7 +2503,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2678,
@@ -2311,7 +2525,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2704,
@@ -2331,7 +2547,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   },
   {
    "id": 2649,
@@ -2351,7 +2569,9 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "other",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "researchStatus": "register-only — no primary-source deep record",
+   "cx": "Undisclosed by name in current research."
   }
  ]
 };

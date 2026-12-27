@@ -55,7 +55,8 @@ Method: field-by-field inspection of `data.js` (33 campuses), `nj.js` (10 NJ pro
 
 - 33 campuses: anchor (33/33, customers-evidenced + researched contracts for Rainier/Stargate/Hyperion/Colossus), cx field 33/33 (all undisclosed by name — recorded, not invented), legal populated 7/33 (Hyperion PSC/Evest, Colossus-1/2 Clean Air Act suits, Rainier contested approvals, Clonee moratorium context, Dalles water debate, QTS FAST-41).
 - NJ-110: 25/110 rows operator-matched to deep NJ projects carry builder/tenant/legal/maintenance notes (company-token + proximity; proximity-only matching was tested and rejected as misattribution).
-- Remaining: legal/trades for the other 26 campuses, commissioning agents (0 named anywhere), NJ-110 deep fields for 85 unmatched rows.
+- Update 2 (same day): legal populated 14/33 (added Frontier TCEQ/VoltaGrid, Lordstown Ohio Supreme Court moratorium ruling, Saline consent-judgment tax fight, Port Washington settlement, Fairwater WI DNR+2026 suit, Prometheus Ohio tax exemption, The Dalles water-records suit/settlement, Dona Ana/Project Jupiter FERC pipeline + air-permit hold). NJ-110: all 110 now carry researchStatus (25 deep-researched / 85 register-only) + cx field (undisclosed by name).
+- Remaining: legal/trades for the other 19 campuses, commissioning agents (0 named anywhere), NJ-110 deep fields for 85 register-only rows.
 
 ## Research order from here
 

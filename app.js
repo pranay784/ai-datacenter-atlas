@@ -1153,6 +1153,8 @@
           ${f.tenantNote ? row("Tenant", f.tenantNote) : ""}
           ${f.legalNote ? row("Legal", f.legalNote) : ""}
           ${f.maintNote ? row("Maintenance", f.maintNote) : ""}
+          ${row("Research status", f.researchStatus || "register-only")}
+          ${row("Commissioning", f.cx || "Undisclosed by name in current research.")}
           <div class="nv"><span>Coordinates</span><b class="mono"><a class="maplink" href="${mapsHref(f, 14)}" target="_blank" rel="noopener">${coordsOf(f)}</a></b></div>
           <div class="nv"><span>Precision</span><b>${(PRECISION[precisionOf(f)] || PRECISION.municipality).label}</b></div>
           <div class="sd-foot">Source: ${esc(f.source)} register · confidence <span class="conf conf-reported">${esc(f.confidence)}</span> · <a class="maplink" href="https://dcmap.us/?id=${10000000 + Number(f.id)}" target="_blank" rel="noopener">dcmap.us record</a></div>
@@ -1609,7 +1611,7 @@
   function exportCsv() {
     if (state.view === "sites") {
       if (state.siteLayer === "njall") {
-        const cols = ["id", "name", "company", "city", "county", "mw", "status", "type", "tier", "srcTier", "deepProject", "builder", "tenantNote", "legalNote", "maintNote", "lat", "lon", "locPrecision", "confidence", "source"];
+        const cols = ["id", "name", "company", "city", "county", "mw", "status", "type", "tier", "srcTier", "researchStatus", "deepProject", "builder", "tenantNote", "legalNote", "maintNote", "cx", "lat", "lon", "locPrecision", "confidence", "source"];
         downloadCsv("ai-datacenter-new-jersey-all-facilities.csv", cols, NJ_ALL, `Exported ${NJ_ALL.length} New Jersey facilities as CSV`);
       } else if (state.siteLayer === "nj") {
         const cols = ["name", "city", "mw", "status", "developer", "gc", "power", "cooling", "land", "detail", "confidence", "lat", "lon", "locPrecision"];
