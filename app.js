@@ -1165,6 +1165,8 @@
         ${row("Power", p.power)}
         ${row("Cooling", p.cooling)}
         ${row("Land", p.land)}
+        ${(() => { const r = window.NJ_RESEARCH && window.NJ_RESEARCH.projects[p.name];
+          return r ? row("Workforce", r.workforce.split(".")[0] + ".") + row("Legal", r.legal[0] ? r.legal[0].what.split(".")[0] + "." : "") : ""; })()}
         ${lifeHtml(p.status)}
         <p class="sd-body">${esc(p.detail)}</p>
         <div class="sd-foot">Confidence: <span class="conf conf-${esc(p.confidence)}">${esc(p.confidence)}</span></div>
@@ -1383,6 +1385,37 @@
         <td><div class="nj-cell"><b>${esc(p.gc)}</b><span>${esc(p.power)}; ${esc(p.cooling)}</span></div></td>
         <td><div class="nj-cell"><span>${esc(p.detail)}</span><span class="nj-cost">${esc(p.cost)}</span></div></td>
       </tr>`).join("");
+
+    const R = window.NJ_RESEARCH;
+    if (R && $("#njResearch")) {
+      const confDot = (c) => `<span class="dot ${c === "verified" ? "v" : "r"}"></span>`;
+      const block = (label, inner) => `<div class="njr-block"><div class="njr-label">${label}</div>${inner}</div>`;
+      $("#njResearch").innerHTML =
+        `<p class="njr-note">${esc(R.note)}</p>` +
+        N.projects.map((p) => {
+          const r = R.projects[p.name];
+          if (!r) return "";
+          const contracts = r.contracts.map((c) =>
+            `<div class="njr-line">${confDot(c.conf)}<span><b>${esc(c.who)}</b> — ${esc(c.what)} <span class="njr-amt">${esc(c.amount)}</span></span></div>`).join("");
+          const legal = r.legal.map((l) =>
+            `<div class="njr-line">${confDot(l.conf)}<span>${esc(l.what)}</span></div>`).join("");
+          const srcs = (r.sources || []).map((s) =>
+            `<a class="maplink" href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(" · ");
+          return `<div class="njr-project">
+            <div class="njr-head"><div><b>${esc(p.name)}</b><small>${esc(p.city)} · ${esc(p.mw)}</small></div><span class="nj-conf">${confDot(r.contracts[0] ? r.contracts[0].conf : "reported")}${esc(r.contracts[0] ? r.contracts[0].conf : "reported")}</span></div>
+            <div class="njr-grid">
+              ${block("Who built it", `<p>${esc(r.builder)}</p>`)}
+              ${block("Workforce — how many", `<p>${esc(r.workforce)}</p>`)}
+              ${block("Who got contracts · how much", contracts)}
+              ${block("Legal record", legal)}
+            </div>
+            <div class="njr-src">Sources: ${srcs}</div>
+          </div>`;
+        }).join("") +
+        `<div class="njr-statewide"><div class="njr-label">Statewide legal climate (not project-specific)</div>` +
+        R.statewideLegal.map((l) =>
+          `<div class="njr-line">${confDot(l.conf)}<span>${esc(l.what)}</span></div>`).join("") + `</div>`;
+    }
 
     $("#njLand").innerHTML = N.land.map((l) => `
       <tr>

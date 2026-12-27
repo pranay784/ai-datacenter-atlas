@@ -182,7 +182,7 @@ window.NJ = {
       name: "CoreWeave NEST 11",
       city: "Kenilworth, Union County",
       lat: 40.6865, lon: -74.2925, locPrecision: "site",
-      mw: "250 MW",
+      mw: "40 MW planned load (NEST 11) · 250 MW campus reported",
       status: "Under construction",
       cost: "$1.76-1.8B",
       land: "Former Merck HQ; Onyx Equities/Machine Investment Group bought 102-108 acres in 2023 for $187.5M; CoreWeave bought NEST 11 plus 27 acres in Aug 2025 for $322M",
@@ -285,8 +285,8 @@ window.NJ = {
     },
     {
       name: "CyrusOne NYM1",
-      city: "New Jersey",
-      lat: null, lon: null, locPrecision: "undisclosed",
+      city: "Somerset, Somerset County",
+      lat: 40.538, lon: -74.5457, locPrecision: "site",
       mw: "40 MW",
       status: "Operating",
       cost: "Undisclosed",
@@ -295,7 +295,7 @@ window.NJ = {
       gc: "Not publicly disclosed",
       power: "PSE&G",
       cooling: "Chilled water",
-      detail: "One of two CyrusOne sites totalling about 70 MW in the state.",
+      detail: "800 Cottontail Lane, Somerset (CyrusOne site page): 430,000 sq ft, 23 MW total IT. Second NJ site NYM2 Totowa: 6 MW critical IT per CyrusOne.",
       confidence: "reported"
     },
     {
@@ -310,7 +310,7 @@ window.NJ = {
       gc: "Not publicly disclosed",
       power: "JCP&L",
       cooling: "Enterprise-grade plant",
-      detail: "Captive telecom load rather than a multi-tenant AI campus, but material at state scale.",
+      detail: "EPA registry lists 4 Sylvan Way as a wireless switching/regional office facility, not a commercial colo. The 40 MW figure circulating in trackers is unconfirmed (one tracker withdrew its listing Nov 2026); HQ building marketed for sale ~$16M.",
       confidence: "reported"
     },
     {

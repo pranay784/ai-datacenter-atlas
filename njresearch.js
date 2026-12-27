@@ -1,0 +1,171 @@
+/* =========================================================================
+   NJ DEEP RESEARCH — builder, workforce, contracts & legal record
+   for the ten named New Jersey projects in nj.js. Cut: 27 Dec 2026.
+   Every entry carries the confidence the public record supports.
+   "undisclosed" means searched and not found in public sources — not zero.
+   ========================================================================= */
+window.NJ_RESEARCH = {
+  asOf: "27 Dec 2026",
+  note: "Public-record research only. GC and subcontract amounts are rarely disclosed; where a figure could not be verified it is labelled reported or left undisclosed rather than estimated.",
+  projects: {
+    "CoreWeave NEST 11": {
+      builder: "CoreWeave, self-developing (affiliate CW NEST Tenant LLC / CW Grosbeaks Nest Urban Renewal LLC). No GC named in any public source found. Power work: CoreWeave-funded substation build with PSE&G.",
+      workforce: "Company: 1,500+ union construction jobs and 143 permanent jobs at >=$79,000 (median $86,614). Borough ordinance finding: 600 construction jobs and 20-25 permanent jobs. Both figures are published; they do not reconcile — shown side by side, not averaged.",
+      contracts: [
+        { who: "NJEDA → CoreWeave", what: "Next New Jersey Program–AI tax credit, first award under the $500M programme (board vote 11-0, 12 Nov 2025)", amount: "$250M over 5 yrs (cap $50M/yr)", conf: "verified" },
+        { who: "CoreWeave", what: "Construction financing for the $1.8B project", amount: "$555M", conf: "reported" },
+        { who: "CoreWeave → PSE&G infrastructure", what: "New substation and electrical infrastructure, funded by CoreWeave", amount: "~$150M", conf: "reported" },
+        { who: "CoreWeave → Borough of Kenilworth", what: "Community benefits agreement (approved by council, Dec 2026): $20M/10yrs education & community + ~$6.7M facilities/emergency services", amount: "$26.7M committed", conf: "reported" },
+        { who: "Land chain", what: "Onyx Equities/MIG bought 102–108 ac (2023, $187.5M); CoreWeave affiliate bought NEST 11 + 27 ac (Aug 2025)", amount: "$322M (2025 purchase, per dossier)", conf: "reported" }
+      ],
+      legal: [
+        { what: "No lawsuit found against the project as of this cut. Legal record is regulatory: redeveloper designation and redevelopment agreement adopted Dec 2026; borough-commissioned independent technical review pending, redevelopment agreement reported unexecuted pending that review.", conf: "reported" },
+        { what: "Capacity basis is disputed in public sources: CoreWeave states a 40 MW planned load for NEST 11; press figures of 250 MW describe the wider campus and are unconfirmed by CoreWeave. Borough ordinance states project cost ~$889.9M (building rehabilitation scope) vs company $1.8B (full investment scope).", conf: "reported" }
+      ],
+      sources: [
+        ["CoreWeave — Kenilworth project page", "https://www.coreweave.com/ai-data-center-development/kenilworth-new-jersey"],
+        ["BINJE — $26.7M community benefits agreement", "https://binje.com/sectors/tech-ai/inside-coreweaves-26-7m-community-benefits-agreement-with-kenilworth/"],
+        ["Commercial Property Executive — $555M financing", "https://www.commercialsearch.com/news/exclusive-coreweave-lands-555m-for-1-8b-new-jersey-project"]
+      ]
+    },
+    "DataOne Vineland (Nebius)": {
+      builder: "DataOne Vineland LLC — 'AI factory designer, builder, owner and operator'. Construction led by Northeast Precast (Vineland-based, per Nebius). Nebius is tenant/operator of the GPU halls for Microsoft workloads.",
+      workforce: "~1,000 construction jobs and ~200 permanent on-site jobs (Nebius/DataOne; ~90% of employees local). Rowan University paid co-op pipeline agreed Sep 2026 (first students from spring 2027).",
+      contracts: [
+        { who: "Nebius/Microsoft → DataOne", what: "Build-to-suit AI factory; Nebius deploys/manages servers on DataOne's campus. Contract value not disclosed in public sources.", amount: "Undisclosed", conf: "reported" },
+        { who: "DataOne → NJDEP settlement", what: "Administrative consent order (Dec 2026): settled fine + environmental mitigation fund after unpermitted-generator enforcement", amount: "$486K fine + $1.45M mitigation (~$1.94M total)", conf: "verified" }
+      ],
+      legal: [
+        { what: "NJDEP enforcement (Sep 2026): $1.07M penalty for operating 58–62 natural-gas generators without air permits; consent order requires 16 generators shut by 1 Jan and all removed by 16 Apr, with continuing fines for non-compliance.", conf: "verified" },
+        { what: "Brown et al. v. DataOne — Cumberland County Superior Court class action (filed Jun 2026, noise/property values); motion to dismiss denied Nov 2026, case proceeds.", conf: "reported" },
+        { what: "Hernandez v. DataOne USA, DataOne Vineland, Nebius Group, Nebius Inc. and Microsoft — federal class action 1:26-cv-15404 (D.N.J., filed 2 Dec 2026), nuisance/negligence over generator noise and vibration. An earlier federal suit (Montgomery) was voluntarily dropped; a separate Cumberland County suit against DataOne alone is also pending.", conf: "verified" },
+        { what: "Earthjustice/Sustain SJ 60-day Clean Air Act notice (21 Oct 2026) over unpermitted engines. Vineland also issued a stop-work order on Bloom fuel-cell units during Phase 2 permitting (Aug 2026).", conf: "reported" }
+      ],
+      sources: [
+        ["Nebius — Vineland project page (builder, jobs)", "https://nebius.com/vinelandnj"],
+        ["Real Estate NJ — $2M DEP consent order", "https://re-nj.com/vineland-data-center-developer-to-pay-2-million-in-dep-settlement-tied-to-generator-violations/"],
+        ["WHYY — third lawsuit names Microsoft/Nebius", "https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/"],
+        ["Complaint, Hernandez v. DataOne (CourtListener)", "https://storage.courtlistener.com/recap/gov.uscourts.njd.614169/gov.uscourts.njd.614169.1.0.pdf"]
+      ]
+    },
+    "QTS Piscataway": {
+      builder: "QTS Data Centers (developer/operator). Acquired the 360,000 sq ft campus from DuPont Fabros in 2016. No GC named in public sources found; expansion topped out Aug 2022 with QTS's construction partners (unnamed).",
+      workforce: "Expansion reporting cites 21,000+ site hours worked (2022). No published construction headcount or permanent-jobs figure found.",
+      contracts: [
+        { who: "QTS ← DuPont Fabros", what: "Acquisition of the Piscataway campus (101 Possumtown Road)", amount: "$125M (2016)", conf: "reported" },
+        { who: "Expansion", what: "Two-story 90,000 sq ft addition (+15 MW) — contract value not disclosed", amount: "Undisclosed", conf: "reported" }
+      ],
+      legal: [
+        { what: "No lawsuit found. Permitting record: preliminary/final site plan approval and variance relief sought from Piscataway for the two-story addition (light-industrial zone).", conf: "reported" }
+      ],
+      sources: [
+        ["QTS — Piscataway expansion update", "https://qtsdatacenters.com/resources/new-builds-ashburn-shellhorn-and-piscataway-nj-expansion"],
+        ["Data Center Dynamics — expansion filing, $125M acquisition", "https://www.datacenterdynamics.com/en/news/qts-files-for-permission-to-expand-piscataway-data-center-in-new-jersey"]
+      ]
+    },
+    "Iron Mountain NJE-1": {
+      builder: "Iron Mountain Data Centers (owner/operator, 3003 Woodbridge Ave, Edison). Named contractors on the public record: Etzel Engineering & Build (infrastructure upgrades — 4th Systecon chiller plant, 4×2.5 MW generators, switchgear replacement); Holder Construction Group as GC with Redpoint Contracting (underground utilities, 2019 phase); TBL Mission Critical (modular data center delivery, $25M, completed Apr 2024).",
+      workforce: "No published construction headcount. Operations hiring is public: Critical Facility Technician roles at $64,800–$81,000 (lead roles $78,400–$98,000), 24×7 shift teams.",
+      contracts: [
+        { who: "Etzel Engineering & Build", what: "Infrastructure upgrades at the operating facility (chiller plant, generators, service-entrance switchgear)", amount: "$28M budget, 28-month duration", conf: "reported" },
+        { who: "TBL Mission Critical", what: "Modular data center delivery/install for Iron Mountain, Edison", amount: "$25M (completed Apr 2024)", conf: "reported" },
+        { who: "Redpoint Contracting (GC: Holder Construction)", what: "Underground utilities package (sewer/storm/fire/domestic) for a 175,651 SF phase", amount: "$1,353,238 (2019)", conf: "reported" }
+      ],
+      legal: [
+        { what: "No lawsuit or enforcement action found in public sources searched. A 4 MW expansion was under construction during 2026 (company supplemental reporting).", conf: "reported" }
+      ],
+      sources: [
+        ["Etzel Engineering & Build — Iron Mountain Edison ($28M)", "https://www.etzelengbld.com/projects/iron-mountain-edison"],
+        ["Redpoint Contracting — $1.35M utilities, GC Holder (2019)", "https://redpointcontracting.com/2024/09/03/iron-mountain-data-center/"],
+        ["Iron Mountain — NJE-1 facility page", "https://www.ironmountain.com/data-centers/locations/na/new-jersey"]
+      ]
+    },
+    "Equinix Secaucus campus": {
+      builder: "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen). Individual building GCs and contract values are not disclosed in public sources found.",
+      workforce: "No published construction headcount for NJ builds. Secaucus/Carteret operations teams are actively hired (Critical Facilities IV/V, customer operations) — roles public, headcount undisclosed.",
+      contracts: [
+        { who: "—", what: "No NJ contract awards or values disclosed in sources searched. Portfolio investment figures published by third-party trackers are modelled estimates and are not used here.", amount: "Undisclosed", conf: "reported" }
+      ],
+      legal: [
+        { what: "No NJ-specific lawsuit or enforcement action found in sources searched. NY12 (Secaucus) was tracked as under construction in 2026 registers.", conf: "reported" }
+      ],
+      sources: [
+        ["Equinix NY5 IBX spec (800 Secaucus Road)", "https://www.equinix.com/content/dam/eqxcorp/en_us/documents/resources/ibx-tech-specs/ibx_ny5_en_feb2021.pdf"]
+      ]
+    },
+    "Digital Realty New Jersey portfolio": {
+      builder: "Digital Realty (owner/operator). Named builder on the public record: DPR Construction — 10 projects at the Piscataway facility since 2009 (62,000 sq ft of delivered data-center/PBB/fit-out work, 9.75 MW critical across four suites), which DPR credits as its entry to the NJ market.",
+      workforce: "No published NJ construction headcount found. Operations hiring public (Clifton/Piscataway roles).",
+      contracts: [
+        { who: "DPR Construction ← Digital Realty", what: "10 Piscataway projects since 2009 (suites, fit-outs, powered base buildings). Values not published by DPR.", amount: "Undisclosed", conf: "verified" }
+      ],
+      legal: [
+        { what: "No NJ-specific lawsuit found in sources searched.", conf: "reported" }
+      ],
+      sources: [
+        ["DPR Construction — Digital Realty Piscataway (10 projects)", "https://www.dpr.com/projects/digital-realty-365-south-randolphville-road-data-center"]
+      ]
+    },
+    "Centersquare EWR3-A": {
+      builder: "Centersquare (Brookfield-backed owner/operator; formerly Cyxtera campuses). EWR2 Weehawken (300 JFK Blvd E / 1919 Park Ave) and EWR3 Piscataway (3 Corporate Place). Building contractors and contract values not disclosed in public sources found.",
+      workforce: "Not disclosed for NJ sites in sources searched. 24/7 remote-hands operations staffing is standard for the portfolio; no headcount published.",
+      contracts: [
+        { who: "—", what: "Acquisition/construction contract values for the NJ campuses not disclosed in sources searched.", amount: "Undisclosed", conf: "reported" }
+      ],
+      legal: [
+        { what: "No lawsuit found. Capacity figures conflict between operator materials (EWR3: 54.8 MW utility power on the spec sheet vs 18 MW in a campus brochure) — both are shown in the register rather than reconciled by guesswork.", conf: "reported" }
+      ],
+      sources: [
+        ["Centersquare EWR spec sheet (45.7 MW / 54.8 MW)", "https://csquare.com/hubfs/CenterSquare/docs/Centersquare-EWR-SpecSheet.pdf"]
+      ]
+    },
+    "CyrusOne NYM1": {
+      builder: "CyrusOne (owner/operator). NYM1 Somerset (800 Cottontail Lane) and NYM2 Totowa. The dossier previously listed NYM1's location as undisclosed; CyrusOne's own site pages now publish both addresses — the register coordinates have been corrected accordingly (Somerset/Totowa, see site map).",
+      workforce: "Not disclosed in sources searched for either NJ site.",
+      contracts: [
+        { who: "—", what: "Construction contract values not disclosed. CyrusOne publishes capacities instead: NYM1 23 MW total IT (430,000 sq ft), NYM2 6 MW critical IT (200,000 sq ft) — third-party registers list NYM2 at 16 MW, which CyrusOne's own figure does not support.", amount: "Undisclosed", conf: "verified" }
+      ],
+      legal: [
+        { what: "No lawsuit or enforcement action found in sources searched.", conf: "reported" }
+      ],
+      sources: [
+        ["CyrusOne — NYM1 Somerset (23 MW, 430,000 sq ft)", "https://www.cyrusone.com/data-centers/north-america/somerset-nj"],
+        ["CyrusOne — NYM2 Totowa (6 MW)", "https://www.cyrusone.com/data-centers/north-america/totowa-nj-nym2"]
+      ]
+    },
+    "T-Mobile Parsippany": {
+      builder: "Correction to the dossier: the Parsippany site (4 Sylvan Way) is T-Mobile's regional switching/office facility per the EPA facility registry — not a commercial colocation data center. T-Mobile is owner/operator; no outside builder named.",
+      workforce: "Not disclosed as a data-center workforce. The campus is a regional office/switching operation; a third-party tracker's '40 MW East Coast Hub' listing was withdrawn in Nov 2026 for lack of a public source.",
+      contracts: [
+        { who: "—", what: "No construction contracts found. The 105,135 sq ft HQ building was marketed for sale at ~$16M expectation (long-term net lease to T-Mobile) — a property transaction, not a data-center build.", amount: "Undisclosed", conf: "reported" }
+      ],
+      legal: [
+        { what: "No lawsuit found. The '40 MW' figure in older trackers is unconfirmed by any primary source and should not be quoted as established capacity.", conf: "reported" }
+      ],
+      sources: [
+        ["EPA facility registry via Data Center Record — 4 Sylvan Way switching facility", "https://datacenterrecord.org/projects/t-mobile-usa-inc-parsippany-data-center-nj"],
+        ["Inside Towers — T-Mobile selling Parsippany regional HQ (~$16M)", "https://insidetowers.com/cell-tower-news-t-mobile-selling-regional-hq-in-new-jersey"]
+      ]
+    },
+    "CoreWeave Edison": {
+      builder: "Reported as a CoreWeave ~100 MW build in Edison (Middlesex County). No address, GC, permits or company announcement found in public sources searched — treat as reported/unconfirmed until a primary source appears.",
+      workforce: "Undisclosed — no construction or permanent jobs figure found in any source searched.",
+      contracts: [
+        { who: "—", what: "No contracts, financing or land transaction found in public sources searched.", amount: "Undisclosed", conf: "reported" }
+      ],
+      legal: [
+        { what: "No legal or permitting record found in sources searched.", conf: "reported" }
+      ],
+      sources: [
+        ["USDataMap — CoreWeave Edison NJ (100 MW, under construction)", "https://usdatamap.com/facility/coreweave-edison-nj-nj-cw-2"],
+        ["ElectricChoice NJ register — CoreWeave Edison 100 MW listed", "https://www.electricchoice.com/datacenters/new-jersey/"]
+      ]
+    }
+  },
+  statewideLegal: [
+    { what: "Hexa Builders v. Monroe Township (Gloucester Co.) — developer suit filed Jun 2026 after the township removed data centers from the redevelopment zone and banned them townwide; transferred to federal court (Camden). Damages sought exceed $300M per the complaint as reported.", conf: "reported" },
+    { what: "E. Kahn Development v. Montgomery Township (Somerset Co., SOM-L-001072-26, filed 31 Jul 2026) — challenge to the township's data-center ban; the widely repeated '$300M' figure was corrected on the record as not being in the complaint.", conf: "reported" },
+    { what: "National Land Developers v. Andover Township (Sussex Co., filed 10 Jul 2026) — challenged Ordinance 2026-13 banning data centers; dismissed with prejudice at the developer's election (reported 2026).", conf: "reported" },
+    { what: "State layer: Data Center Fair Share Act (P.L.2026 c.32, signed 7 Jul 2026) — >50 MW facilities face the 85% power-cost guarantee, separate rate class and priority curtailment; BPU large-load proceedings follow from it.", conf: "verified" }
+  ]
+};
