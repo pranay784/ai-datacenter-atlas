@@ -51,6 +51,12 @@ Method: field-by-field inspection of `data.js` (33 campuses), `nj.js` (10 NJ pro
 - T-Mobile Parsippany "40 MW": unconfirmed; EPA registry describes a switching/office facility;
   one tracker withdrew its listing (Nov 2026).
 
+## Update — Dec 2026 backfill sprint
+
+- 33 campuses: anchor (33/33, customers-evidenced + researched contracts for Rainier/Stargate/Hyperion/Colossus), cx field 33/33 (all undisclosed by name — recorded, not invented), legal populated 7/33 (Hyperion PSC/Evest, Colossus-1/2 Clean Air Act suits, Rainier contested approvals, Clonee moratorium context, Dalles water debate, QTS FAST-41).
+- NJ-110: 25/110 rows operator-matched to deep NJ projects carry builder/tenant/legal/maintenance notes (company-token + proximity; proximity-only matching was tested and rejected as misattribution).
+- Remaining: legal/trades for the other 26 campuses, commissioning agents (0 named anywhere), NJ-110 deep fields for 85 unmatched rows.
+
 ## Research order from here
 
 1. NJ-10 trade packages + OEMs (§6 deepening) — contractor self-publication mining.

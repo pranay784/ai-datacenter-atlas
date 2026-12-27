@@ -461,7 +461,9 @@
       <div class="drawer-section">
         <h3>Origin &amp; legal record</h3>
         <div class="note" style="margin-bottom:8px"><b style="color:var(--cyan)">Origin (§1):</b> ${esc(c.origin || "Undisclosed in current research.")}</div>
-        <div class="note"><b style="color:var(--cyan)">Legal (§5):</b> ${esc(c.legal || "No legal record in current research — undisclosed, not none.")}</div>
+        <div class="note" style="margin-bottom:8px"><b style="color:var(--cyan)">Anchor tenant / contract (§8):</b> ${esc(c.anchor || "Undisclosed in current research.")}</div>
+        <div class="note" style="margin-bottom:8px"><b style="color:var(--cyan)">Legal (§5):</b> ${esc(c.legal || "No legal record in current research — undisclosed, not none.")}</div>
+        <div class="note"><b style="color:var(--cyan)">Commissioning (§7):</b> ${esc(c.cx || "Undisclosed in current research.")}</div>
       </div>
 
       <div class="drawer-section">
@@ -1146,6 +1148,11 @@
           ${row("Type", f.type)}
           ${row("Tier", f.tier)}
           ${row("Source tier", f.srcTier)}
+          ${f.deepProject ? row("Deep project", f.deepProject) : ""}
+          ${f.builder ? row("Builder", f.builder) : ""}
+          ${f.tenantNote ? row("Tenant", f.tenantNote) : ""}
+          ${f.legalNote ? row("Legal", f.legalNote) : ""}
+          ${f.maintNote ? row("Maintenance", f.maintNote) : ""}
           <div class="nv"><span>Coordinates</span><b class="mono"><a class="maplink" href="${mapsHref(f, 14)}" target="_blank" rel="noopener">${coordsOf(f)}</a></b></div>
           <div class="nv"><span>Precision</span><b>${(PRECISION[precisionOf(f)] || PRECISION.municipality).label}</b></div>
           <div class="sd-foot">Source: ${esc(f.source)} register · confidence <span class="conf conf-reported">${esc(f.confidence)}</span> · <a class="maplink" href="https://dcmap.us/?id=${10000000 + Number(f.id)}" target="_blank" rel="noopener">dcmap.us record</a></div>
@@ -1602,7 +1609,7 @@
   function exportCsv() {
     if (state.view === "sites") {
       if (state.siteLayer === "njall") {
-        const cols = ["id", "name", "company", "city", "county", "mw", "status", "type", "tier", "srcTier", "lat", "lon", "locPrecision", "confidence", "source"];
+        const cols = ["id", "name", "company", "city", "county", "mw", "status", "type", "tier", "srcTier", "deepProject", "builder", "tenantNote", "legalNote", "maintNote", "lat", "lon", "locPrecision", "confidence", "source"];
         downloadCsv("ai-datacenter-new-jersey-all-facilities.csv", cols, NJ_ALL, `Exported ${NJ_ALL.length} New Jersey facilities as CSV`);
       } else if (state.siteLayer === "nj") {
         const cols = ["name", "city", "mw", "status", "developer", "gc", "power", "cooling", "land", "detail", "confidence", "lat", "lon", "locPrecision"];
@@ -1632,7 +1639,7 @@
     }
     const cols = ["name", "operator", "customers", "city", "state", "country", "region", "mw", "inv", "status",
       "start", "online", "acres", "sqft", "buildings", "chips", "gpuCount", "phases", "peak", "total", "months",
-      "gc", "land", "foundation", "walls", "mep", "power", "cooling", "compute", "notes", "lat", "lon", "locPrecision"];
+      "gc", "land", "foundation", "walls", "mep", "power", "cooling", "compute", "notes", "origin", "anchor", "legal", "cx", "lat", "lon", "locPrecision"];
     downloadCsv("ai-datacenter-atlas.csv", cols, C, `Exported ${C.length} campuses as CSV`);
   }
 

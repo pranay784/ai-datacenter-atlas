@@ -601,7 +601,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "neocloud",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "CoreWeave NEST 11",
+   "builder": "CoreWeave, self-developing (affiliate CW NEST Tenant LLC / CW Grosbeaks Nest Urban Renewal LLC).",
+   "tenantNote": "CoreWeave self-operated GPU cloud (no external tenant).",
+   "legalNote": "No lawsuit found against the project as of this cut.",
+   "maintNote": "In-house CoreWeave Global Data Center Operations.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2667,
@@ -621,7 +627,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "CoreWeave NEST 11",
+   "builder": "CoreWeave, self-developing (affiliate CW NEST Tenant LLC / CW Grosbeaks Nest Urban Renewal LLC).",
+   "tenantNote": "CoreWeave self-operated GPU cloud (no external tenant).",
+   "legalNote": "No lawsuit found against the project as of this cut.",
+   "maintNote": "In-house CoreWeave Global Data Center Operations.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2626,
@@ -741,7 +753,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "CyrusOne NYM1",
+   "builder": "CyrusOne (owner/operator).",
+   "tenantNote": "Regulated-industry tenants (financial, healthcare, tech per CyrusOne).",
+   "legalNote": "No lawsuit or enforcement action found in sources searched.",
+   "maintNote": "In-house CyrusOne 24/7/365 Operations & Maintenance organisation — Critical Environments Operator levels 1–4 at Somerset/Totowa, and a Chief Engineer at 800 Cottontail Lane responsible for all electrical/mechanical maintenance and daily operations.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2671,
@@ -821,7 +839,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "neocloud",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "DataOne Vineland (Nebius)",
+   "builder": "DataOne Vineland LLC — 'AI factory designer, builder, owner and operator'.",
+   "tenantNote": "Anchor contract: Microsoft–Nebius $17.4B over 5 years (to 2031, expandable to $19.4B), announced Sep 2025 — Microsoft buys dedicated GPU capacity, first delivered from Vineland.",
+   "legalNote": "NJDEP enforcement (Sep 2026): $1.07M penalty for operating 58–62 natural-gas generators without air permits; consent order requires 16 generators shut by 1 Jan and all removed by 16 Apr, with continuing fines for non-compliance.",
+   "maintNote": "In-house DataOne operations in Vineland (Operations Director posting: 'own the day-to-day running of our AI Factories, 24/7').",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2643,
@@ -861,7 +885,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Digital Realty New Jersey portfolio",
+   "builder": "Digital Realty (owner/operator).",
+   "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
+   "legalNote": "No NJ-specific lawsuit found in sources searched.",
+   "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2650,
@@ -881,7 +911,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Digital Realty New Jersey portfolio",
+   "builder": "Digital Realty (owner/operator).",
+   "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
+   "legalNote": "No NJ-specific lawsuit found in sources searched.",
+   "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2653,
@@ -901,7 +937,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Digital Realty New Jersey portfolio",
+   "builder": "Digital Realty (owner/operator).",
+   "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
+   "legalNote": "No NJ-specific lawsuit found in sources searched.",
+   "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2654,
@@ -921,7 +963,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Digital Realty New Jersey portfolio",
+   "builder": "Digital Realty (owner/operator).",
+   "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
+   "legalNote": "No NJ-specific lawsuit found in sources searched.",
+   "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2706,
@@ -941,7 +989,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Digital Realty New Jersey portfolio",
+   "builder": "Digital Realty (owner/operator).",
+   "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
+   "legalNote": "No NJ-specific lawsuit found in sources searched.",
+   "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2686,
@@ -961,7 +1015,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Digital Realty New Jersey portfolio",
+   "builder": "Digital Realty (owner/operator).",
+   "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
+   "legalNote": "No NJ-specific lawsuit found in sources searched.",
+   "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2687,
@@ -981,7 +1041,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Digital Realty New Jersey portfolio",
+   "builder": "Digital Realty (owner/operator).",
+   "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
+   "legalNote": "No NJ-specific lawsuit found in sources searched.",
+   "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2672,
@@ -1001,7 +1067,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Digital Realty New Jersey portfolio",
+   "builder": "Digital Realty (owner/operator).",
+   "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
+   "legalNote": "No NJ-specific lawsuit found in sources searched.",
+   "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2673,
@@ -1021,7 +1093,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Digital Realty New Jersey portfolio",
+   "builder": "Digital Realty (owner/operator).",
+   "tenantNote": "Wholesale/colo suites + interconnection (EWR-series).",
+   "legalNote": "No NJ-specific lawsuit found in sources searched.",
+   "maintNote": "In-house facility engineering and operations (Clifton-based Manager, Facility Engineering role held since 2010; Senior Critical Facility Engineers in Clifton).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2669,
@@ -1041,7 +1119,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Equinix Secaucus campus",
+   "builder": "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen).",
+   "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
+   "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
+   "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2677,
@@ -1061,7 +1145,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "colocation",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Equinix Secaucus campus",
+   "builder": "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen).",
+   "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
+   "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
+   "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2696,
@@ -1081,7 +1171,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Equinix Secaucus campus",
+   "builder": "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen).",
+   "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
+   "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
+   "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2694,
@@ -1101,7 +1197,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Equinix Secaucus campus",
+   "builder": "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen).",
+   "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
+   "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
+   "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2689,
@@ -1121,7 +1223,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Equinix Secaucus campus",
+   "builder": "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen).",
+   "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
+   "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
+   "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2692,
@@ -1141,7 +1249,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Equinix Secaucus campus",
+   "builder": "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen).",
+   "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
+   "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
+   "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2693,
@@ -1161,7 +1275,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Equinix Secaucus campus",
+   "builder": "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen).",
+   "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
+   "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
+   "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2716,
@@ -1181,7 +1301,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "colo",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Equinix Secaucus campus",
+   "builder": "Equinix (owner/operator; NY2/NY4/NY5/NY6/NY9/NY11/NY12 in Secaucus, Carteret and North Bergen).",
+   "tenantNote": "Financial-services and cloud on-ramps (AWS Direct Connect etc.); Carrier-neutral IBX.",
+   "legalNote": "No NJ-specific lawsuit or enforcement action found in sources searched.",
+   "maintNote": "In-house Critical Facilities teams in Secaucus/Carteret run and maintain HVAC, power, plumbing, fire/life-safety and grounds.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2697,
@@ -1381,7 +1507,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "Iron Mountain NJE-1",
+   "builder": "Iron Mountain Data Centers (owner/operator, 3003 Woodbridge Ave, Edison).",
+   "tenantNote": "Multi-tenant colo + modular suites (named suites in public listings include LexisNexis).",
+   "legalNote": "No lawsuit or enforcement action found in public sources searched.",
+   "maintNote": "In-house IMDC operations: 24/7 Critical Facilities Technicians (Edison postings, $64,800–$81,000; lead technicians $78,400–$98,000) plus 24/7 Smart Hands for customer hardware work.",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2631,
@@ -1601,7 +1733,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": false,
    "tier": "neocloud",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "DataOne Vineland (Nebius)",
+   "builder": "DataOne Vineland LLC — 'AI factory designer, builder, owner and operator'.",
+   "tenantNote": "Anchor contract: Microsoft–Nebius $17.4B over 5 years (to 2031, expandable to $19.4B), announced Sep 2025 — Microsoft buys dedicated GPU capacity, first delivered from Vineland.",
+   "legalNote": "NJDEP enforcement (Sep 2026): $1.07M penalty for operating 58–62 natural-gas generators without air permits; consent order requires 16 generators shut by 1 Jan and all removed by 16 Apr, with continuing fines for non-compliance.",
+   "maintNote": "In-house DataOne operations in Vineland (Operations Director posting: 'own the day-to-day running of our AI Factories, 24/7').",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2615,
@@ -1621,7 +1759,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "hyperscale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "DataOne Vineland (Nebius)",
+   "builder": "DataOne Vineland LLC — 'AI factory designer, builder, owner and operator'.",
+   "tenantNote": "Anchor contract: Microsoft–Nebius $17.4B over 5 years (to 2031, expandable to $19.4B), announced Sep 2025 — Microsoft buys dedicated GPU capacity, first delivered from Vineland.",
+   "legalNote": "NJDEP enforcement (Sep 2026): $1.07M penalty for operating 58–62 natural-gas generators without air permits; consent order requires 16 generators shut by 1 Jan and all removed by 16 Apr, with continuing fines for non-compliance.",
+   "maintNote": "In-house DataOne operations in Vineland (Operations Director posting: 'own the day-to-day running of our AI Factories, 24/7').",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2644,
@@ -1801,7 +1945,13 @@ window.NJ_FACILITIES = {
    "matchKm": null,
    "additive": true,
    "tier": "wholesale",
-   "srcTier": "primary-register (dcmap.us)"
+   "srcTier": "primary-register (dcmap.us)",
+   "deepProject": "QTS Piscataway",
+   "builder": "QTS Data Centers (developer/operator).",
+   "tenantNote": "Multi-tenant wholesale/colo (QTS Piscataway 1, 101 Possumtown Rd; 65 MW+ critical power, LEED Gold, ENERGY STAR).",
+   "legalNote": "No lawsuit found.",
+   "maintNote": "In-house QTS operations ('Powered by People'; ITIL-certified operations personnel, 24/7 on-site security).",
+   "srcResearch": "NJ dossier deep research (Dec 2026)"
   },
   {
    "id": 2709,
