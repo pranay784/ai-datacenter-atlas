@@ -22,8 +22,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "11:11 Systems Carlstadt (777 Central Blvd): 326,000 sq ft recovery and colocation complex (96,000 sq ft main raised floor + 75,000 sq ft recovery space), acquired from Sungard in Nov 2022; two diverse PSE&G feeds, nine utility substations, eight 2 MW diesel generators, 13 UPS systems and ~2,900-3,500 tons redundant cooling with 24/7 on-site HVAC support. 2026 operator datasheet lists colocation, managed services and workplace recovery."
   },
   {
    "id": 2633,
@@ -288,8 +289,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Chirisa/Digital Fortress Piscataway campus (201 Centennial Ave, ~20 acres): Digital Fortress PNJ (9,700 sq ft white space, 1.8 MW) is the former Verizon EWR2 / Equinix NY12 facility sold to Chirisa in 2019 and remains the operating colocation site. Chirisa Technology Parks plans PNJ-01/PNJ-02 (adaptive reuse plus two-story greenfield) with a 90 MW campus target and delivery targeted 2026-27; Piscataway designated the property a non-condemnation area in need of redevelopment in Nov 2025."
   },
   {
    "id": 2612,
@@ -310,8 +312,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Cogent's own NJ service-location list names four Cogent Data Centers: Franklin (254 State Hwy 23), Hackensack (280 State St), Pennsauken (4101 Maple Ave) and Sparta (500 Weldon Rd); dcmap's register rows are labelled Hackensack, Pennsauken, Jefferson Twp and Hardyston Twp, so municipal labels may differ from Cogent's building address. Operator brochures (2025-26): Hackensack 7,700 sq ft, 800 kW utility, 24/7 card access and surveillance, N+1 HVAC, 24-hour generator runtime, remote hands; Pennsauken 39,601 sq ft, two 1,250 kW standby generators, 24/7/365 building security, VESDA clean-agent suppression, carrier-neutral up to 100GE."
   },
   {
    "id": 2710,
@@ -332,8 +335,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Cogent's own NJ service-location list names four Cogent Data Centers: Franklin (254 State Hwy 23), Hackensack (280 State St), Pennsauken (4101 Maple Ave) and Sparta (500 Weldon Rd); dcmap's register rows are labelled Hackensack, Pennsauken, Jefferson Twp and Hardyston Twp, so municipal labels may differ from Cogent's building address. Operator brochures (2025-26): Hackensack 7,700 sq ft, 800 kW utility, 24/7 card access and surveillance, N+1 HVAC, 24-hour generator runtime, remote hands; Pennsauken 39,601 sq ft, two 1,250 kW standby generators, 24/7/365 building security, VESDA clean-agent suppression, carrier-neutral up to 100GE."
   },
   {
    "id": 2627,
@@ -354,8 +358,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Cogent's own NJ service-location list names four Cogent Data Centers: Franklin (254 State Hwy 23), Hackensack (280 State St), Pennsauken (4101 Maple Ave) and Sparta (500 Weldon Rd); dcmap's register rows are labelled Hackensack, Pennsauken, Jefferson Twp and Hardyston Twp, so municipal labels may differ from Cogent's building address. Operator brochures (2025-26): Hackensack 7,700 sq ft, 800 kW utility, 24/7 card access and surveillance, N+1 HVAC, 24-hour generator runtime, remote hands; Pennsauken 39,601 sq ft, two 1,250 kW standby generators, 24/7/365 building security, VESDA clean-agent suppression, carrier-neutral up to 100GE."
   },
   {
    "id": 2632,
@@ -376,8 +381,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Cogent's own NJ service-location list names four Cogent Data Centers: Franklin (254 State Hwy 23), Hackensack (280 State St), Pennsauken (4101 Maple Ave) and Sparta (500 Weldon Rd); dcmap's register rows are labelled Hackensack, Pennsauken, Jefferson Twp and Hardyston Twp, so municipal labels may differ from Cogent's building address. Operator brochures (2025-26): Hackensack 7,700 sq ft, 800 kW utility, 24/7 card access and surveillance, N+1 HVAC, 24-hour generator runtime, remote hands; Pennsauken 39,601 sq ft, two 1,250 kW standby generators, 24/7/365 building security, VESDA clean-agent suppression, carrier-neutral up to 100GE."
   },
   {
    "id": 2656,
@@ -511,8 +517,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Continent 8 has operated in New Jersey since 2019 with multiple in-state colocation facilities. Its Atlantic City Convention Center data center opened June 2019 and expanded to ~15,000 sq ft / ~120 racks with DC3 in April 2023: purpose-built Tier 3, N+1 power/cooling, 24/7 remote hands, DGE-compliant and the only independent licensed facility hosting gaming infrastructure outside a casino; dual-site capability meets NJ backup-equipment rules. Register carries two Atlantic City rows."
   },
   {
    "id": 2658,
@@ -533,8 +540,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Continent 8 has operated in New Jersey since 2019 with multiple in-state colocation facilities. Its Atlantic City Convention Center data center opened June 2019 and expanded to ~15,000 sq ft / ~120 racks with DC3 in April 2023: purpose-built Tier 3, N+1 power/cooling, 24/7 remote hands, DGE-compliant and the only independent licensed facility hosting gaming infrastructure outside a casino; dual-site capability meets NJ backup-equipment rules. Register carries two Atlantic City rows."
   },
   {
    "id": 2659,
@@ -768,8 +776,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Csquare's New York/New Jersey market page (2026) reports 295,000+ sq ft raised floor, 127.2 MW combined utility power and 32 networks across EWR2 Weehawken (199,110 sq ft, 45.7 MW, 24/7 remote hands), EWR5 Secaucus (59,572 sq ft, 26.3 MW, 24/7 on-site staffing, AI CCTV, six-layer security, 11 carriers) and EWR3 Piscataway. dcmap also carries an inactive Jersey City 13.2 MW Csquare row; third-party directories list the prior Cyxtera EWR1-A site at 210 Hudson St (74,222 sq ft, N+2 UPS), but Csquare's current site list does not market Jersey City as active."
   },
   {
    "id": 2717,
@@ -790,8 +799,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Csquare's New York/New Jersey market page (2026) reports 295,000+ sq ft raised floor, 127.2 MW combined utility power and 32 networks across EWR2 Weehawken (199,110 sq ft, 45.7 MW, 24/7 remote hands), EWR5 Secaucus (59,572 sq ft, 26.3 MW, 24/7 on-site staffing, AI CCTV, six-layer security, 11 carriers) and EWR3 Piscataway. dcmap also carries an inactive Jersey City 13.2 MW Csquare row; third-party directories list the prior Cyxtera EWR1-A site at 210 Hudson St (74,222 sq ft, N+2 UPS), but Csquare's current site list does not market Jersey City as active."
   },
   {
    "id": 2695,
@@ -812,8 +822,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Csquare's New York/New Jersey market page (2026) reports 295,000+ sq ft raised floor, 127.2 MW combined utility power and 32 networks across EWR2 Weehawken (199,110 sq ft, 45.7 MW, 24/7 remote hands), EWR5 Secaucus (59,572 sq ft, 26.3 MW, 24/7 on-site staffing, AI CCTV, six-layer security, 11 carriers) and EWR3 Piscataway. dcmap also carries an inactive Jersey City 13.2 MW Csquare row; third-party directories list the prior Cyxtera EWR1-A site at 210 Hudson St (74,222 sq ft, N+2 UPS), but Csquare's current site list does not market Jersey City as active."
   },
   {
    "id": 2637,
@@ -862,8 +873,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "CyrusOne Totowa (NYM2, 50 Madison Rd): 200,000 sq ft across two buildings with 50,000 sq ft raised-floor colo plus 60,000 sq ft work-area recovery; 16 MW utility power, 2,500 tons N+1 cooling, 99.999% design, 24/7 on-site security/video surveillance, 24/7 NOC and remote hands. CyrusOne posted 24/7/365 Critical Environments Operator (night shift) and Operating Engineer roles for Totowa in 2026 covering electrical/mechanical/HVAC preventive maintenance under CMMS and SOP/MOP/EOP procedures."
   },
   {
    "id": 2651,
@@ -958,8 +970,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Chirisa/Digital Fortress Piscataway campus (201 Centennial Ave, ~20 acres): Digital Fortress PNJ (9,700 sq ft white space, 1.8 MW) is the former Verizon EWR2 / Equinix NY12 facility sold to Chirisa in 2019 and remains the operating colocation site. Chirisa Technology Parks plans PNJ-01/PNJ-02 (adaptive reuse plus two-story greenfield) with a 90 MW campus target and delivery targeted 2026-27; Piscataway designated the property a non-condemnation area in need of redevelopment in Nov 2025."
   },
   {
    "id": 2652,
@@ -1456,8 +1469,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Evocative EWR1 (1 Enterprise Ave N, Secaucus): 105,000 sq ft, 10 MW total from two 5 MW diverse feeds expandable to 20 MW; 4x1.4 MW APC UPS, 4x2 MW generators N+1 (48 hours at full load), 4x400-ton air-cooled chillers N+1 and 600 gpm closed-loop pump room; 24x7x365 access control, surveillance and monitoring; MegaIX New York on site. Operator page verified in 2026."
   },
   {
    "id": 2711,
@@ -1544,8 +1558,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "H5 New Jersey (200B Meadowlands Pkwy, Secaucus, ~38,000 sq ft Tier III colo): operator lists 24x7 on-site security, two-factor access, 24x7 monitored cameras and 10 on-net carriers; SOC 2 (A-LIGN), ISO 27001 and PCI DSS; 2N UPS, multiple diesel generators with 48-hour runtime, N+1 chillers/cooling towers/CRACs. A third-party profile adds on-site bell-system-trained technicians 24x7x365."
   },
   {
    "id": 2655,
@@ -1836,8 +1851,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "NJFX Wall Township campus: Tier 3 carrier-neutral cable landing station with four subsea cable systems, 35+ network operators and 24/7 on-site staff/security plus on-call rotation. NJFX's in-house operations team installed and tested a new N+1 MW power block (ASTS units, transformers, UPS, battery cabinets, BMS) under its annual electrical permit in 2025. The campus is marketed at 64,000 sq ft and 12 MW; 2026 careers page listed four open roles including data-center technicians (entry $60K+) and site-access associates ($21-25/hr)."
   },
   {
    "id": 2702,
@@ -1858,8 +1874,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "NJFX Wall Township campus: Tier 3 carrier-neutral cable landing station with four subsea cable systems, 35+ network operators and 24/7 on-site staff/security plus on-call rotation. NJFX's in-house operations team installed and tested a new N+1 MW power block (ASTS units, transformers, UPS, battery cabinets, BMS) under its annual electrical permit in 2025. The campus is marketed at 64,000 sq ft and 12 MW; 2026 careers page listed four open roles including data-center technicians (entry $60K+) and site-access associates ($21-25/hr)."
   },
   {
    "id": 2683,
@@ -1980,8 +1997,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "OneNeck's Somerset/Franklin site at 125 Belmont Drive is listed by datacenterHawk as a 56,000 sq ft retrofit colocation facility with N+2 cooling and Zayo/Comcast/AT&T fiber. US Signal acquired OneNeck in Sept 2024. Caveat: US Signal/OneNeck's current data-center list (Dec 2026) names six sites in AZ, CO, IA, MN, OR and WI and omits New Jersey, so current operating status is third-party-reported and not operator-confirmed."
   },
   {
    "id": 2642,
@@ -2090,8 +2108,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "QTS reports its data centers are staffed 24x7x365 by QTS engineers and technicians with on-site security guards, biometric access and 24x7 remote monitoring. East Windsor DC1 (159 Princeton-Hightstown Rd) is a ~553,930 sq ft campus on ~52 acres with 70 MW critical load, 2N power/cooling and a 14.1 MW solar field; certifications include SOC 1/2, HITRUST, ISO 27001 and ISO 22301. Jersey City JCY1 is listed at 7 MW in this register; the separate East Windsor expansion row remains planned."
   },
   {
    "id": 2636,
@@ -2112,8 +2131,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "QTS reports its data centers are staffed 24x7x365 by QTS engineers and technicians with on-site security guards, biometric access and 24x7 remote monitoring. East Windsor DC1 (159 Princeton-Hightstown Rd) is a ~553,930 sq ft campus on ~52 acres with 70 MW critical load, 2N power/cooling and a 14.1 MW solar field; certifications include SOC 1/2, HITRUST, ISO 27001 and ISO 22301. Jersey City JCY1 is listed at 7 MW in this register; the separate East Windsor expansion row remains planned."
   },
   {
    "id": 2645,
@@ -2162,8 +2182,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "QTS reports its data centers are staffed 24x7x365 by QTS engineers and technicians with on-site security guards, biometric access and 24x7 remote monitoring. East Windsor DC1 (159 Princeton-Hightstown Rd) is a ~553,930 sq ft campus on ~52 acres with 70 MW critical load, 2N power/cooling and a 14.1 MW solar field; certifications include SOC 1/2, HITRUST, ISO 27001 and ISO 22301. Jersey City JCY1 is listed at 7 MW in this register; the separate East Windsor expansion row remains planned."
   },
   {
    "id": 2640,
@@ -2184,8 +2205,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Rackspace operates two Franklin Township/Somerset NJ facilities: NYC1 at 178 Campus Drive (11,000 sq ft raised floor, 2 MW utility / 1.2 MW UPS-backed, 500 tons N+1 cooling) and NYC2 at 125 Belmont Drive (former Datapipe site acquired Nov 2017; ~35,000 sq ft colo/managed hosting, 2.7 MW live per DC Atlas). Rackspace's RackConnect documentation lists NYC2 as a Rackspace-operated data center; third-party directories describe Rackspace data centers as manned 24x7x365."
   },
   {
    "id": 2641,
@@ -2206,8 +2228,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Rackspace operates two Franklin Township/Somerset NJ facilities: NYC1 at 178 Campus Drive (11,000 sq ft raised floor, 2 MW utility / 1.2 MW UPS-backed, 500 tons N+1 cooling) and NYC2 at 125 Belmont Drive (former Datapipe site acquired Nov 2017; ~35,000 sq ft colo/managed hosting, 2.7 MW live per DC Atlas). Rackspace's RackConnect documentation lists NYC2 as a Rackspace-operated data center; third-party directories describe Rackspace data centers as manned 24x7x365."
   },
   {
    "id": 2707,
@@ -2250,8 +2273,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Sentinel Princeton Nurseries DC-1 (4405 Route 1, ~341,000 sq ft on ~143 acres): Sentinel states its 24x7 critical-facilities teams are direct Sentinel employees, not outsourced; it added 20 facility engineers company-wide in 2026. South Brunswick approved the site in May 2025; NJDEP draft air permit PCP250001 for 12 diesel emergency generators closed for comment 9 Nov 2026 and was still pending in late Nov 2026. A contractor portfolio placed shell work under way in Sep 2026. Filings name Bloomberg LP as tenant and Sentinel as operator."
   },
   {
    "id": 2609,
@@ -2294,8 +2318,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "operator-noted (operator/public pages, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Steadfast's Edison suite sits inside Iron Mountain NJE-1 at 3003 Woodbridge Ave: an 830,000 sq ft, 43-acre TIA-942 certified building with >65 MW of power, where Steadfast leases 10 MW (SOC 2, SSAE 18, Tier 3 design). Steadfast has been a ColoHouse brand since the 2021-22 acquisition. Facility-wide operations and maintenance are Iron Mountain's (see NJE-1 record); Steadfast provides the colocation/cloud service inside its suite."
   },
   {
    "id": 2629,

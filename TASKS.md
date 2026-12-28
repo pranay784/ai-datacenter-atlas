@@ -56,3 +56,14 @@ Goal: move from the 10 curated NJ projects to a **complete list of data centers 
 6. ✅ **Verify & publish** — browser-verified: 10 trade blocks, 35 actor rows, drawer Origin/Legal, NJ-110 tier detail, 110 pins, no overflow; pushed to GitHub. — browser-check every new block, counts computed from data,
    sync the clean publish folder, commit and push after each completed task.
 
+---
+
+# Part 3 — Close the final high-level gaps (current)
+
+## Tasks
+
+1. [x] **Legal/permit records for the last 11 campuses** — research and write a legal/permitting/incentive record from primary or public sources for: Quincy, Stargate Abilene, Hamina, Equinix Ashburn, Digital Realty Ashburn, CyrusOne DFW, Stargate UAE, Humain Riyadh, Reliance Jamnagar, Alibaba Zhangbei, Huawei Gui'an. Each record must state permit/incentive facts and explicitly say "no facility lawsuit found" only where searches returned none.
+2. [x] **Validate campus data** — `node --check data.js` and count `legal` populated (target 33/33).
+3. [x] **Extend NJ-110 register-only rows (batch 1: 25 rows; 50 remain register-only)** — group the 75 register-only rows by operator and add `opsNote`/`researchStatus` from operator pages or public records where an operator-level source exists (no invented site-level facts).
+4. [x] **Update docs and UI** — render new notes, update `GAP_AUDIT.md` counts/status, bump `?v=` cache version.
+5. [ ] **Verify and publish** — browser-evaluate counts and sample campus drawers/NJ-110 detail; check no overflow; sync clean publish copy, commit and push.
