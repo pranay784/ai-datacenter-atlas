@@ -58,7 +58,9 @@ Goal: move from the 10 curated NJ projects to a **complete list of data centers 
 
 ---
 
-# Part 3 — Close the final high-level gaps (current)
+# Part 3 — Close the final high-level gaps (complete)
+
+> All five tasks are complete and pushed (`12159a7`). NJ-110 now has zero register-only rows: 25 deep-researched + 85 public-record noted. Remaining gaps are recorded in `GAP_AUDIT.md` (commissioning agents, per-field legal/maintenance for non-dossier NJ rows, trade-package $ splits, deeper 33-campus lifecycle).
 
 ## Tasks
 
@@ -66,4 +68,4 @@ Goal: move from the 10 curated NJ projects to a **complete list of data centers 
 2. [x] **Validate campus data** — `node --check data.js` and count `legal` populated (target 33/33).
 3. [x] **Extend NJ-110 register-only rows (batch 1: 25 rows; batch 2: final 50 rows)** — batch 1 (25 operator-noted) pushed in `bc91dff`; batch 2 upgraded the last 50 rows to `public-record noted (operator/filings/news, Dec 2026)` with `opsNote` from operator pages, SEC/bankruptcy filings, NJ BPU orders, court dockets and local news. Coverage now 25 deep-researched + 85 public-record noted (35 operator-noted + 50 public-record noted) + 0 register-only; 85/110 rows carry `opsNote`. Conflicts and unverified register figures (PSE&G Bridgewater, Verizon Wall, Prism 65 MW, Matrix 20 MW, Metrobloks 100 MW, Stalwart 150 MW, LeFrak 1 vs 18 MW, BNY Mellon 8 vs 40 MW) are stated in the notes, not averaged.
 4. [x] **Update docs and UI** — `GAP_AUDIT.md` and `TASKS.md` counts/status updated, cache bumped to `?v=18`; new notes render via the existing `Operator notes`/`Research status` rows and the NJ-110 CSV export.
-5. [ ] **Verify and publish** — browser-evaluate counts and sample NJ-110 detail panes at `?v=18`; check no overflow/console errors; sync clean publish copy, commit and push.
+5. [x] **Verify and publish** — browser-verified at `?v=18`: NJ 110 rows, deep 25, operator-noted 35 (10 + 25), public-record noted 50, register-only 0, `opsNote` 85; detail panes for 14 sampled rows (incl. Steel Orca, PSE&G, Whitelabel, Planet, LeFrak, Hexa, Credit Suisse Plainsboro, Verizon Wall, Tellurian, Jersey-Sandford, Tishman, Credit Suisse Clifton, Barclays Piscataway, Nasdaq) show Operator notes + Research status; additive meta `110 facilities · 17 counties · 1.61 GW reported (additive)`; no overflow, only pre-existing favicon 404. Pushed to GitHub `pranay784/ai-datacenter-atlas` as `12159a7` after `bc91dff`.
