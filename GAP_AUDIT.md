@@ -1,6 +1,6 @@
 # Gap Audit — what an analyst would ask that we cannot yet answer
 
-Cut: 27 Dec 2026. Scored against `RESEARCH_BRIEF.md` (14 sections).
+Cut: 27 Dec 2026 (refreshed 28 Dec 2026 after Part 3). Scored against `RESEARCH_BRIEF.md` (14 sections).
 Method: field-by-field inspection of `data.js` (33 campuses), `nj.js` (10 NJ projects),
 `njresearch.js` (§§5/6/9 + new §§1/4/7/8/11), `njfacilities.js` (110 NJ facilities).
 
@@ -8,15 +8,18 @@ Method: field-by-field inspection of `data.js` (33 campuses), `nj.js` (10 NJ pro
 
 | Dataset | Named GC/builder | Disclosed cost | Land chain | Originator | Design team | Maintenance | Legal |
 |---|---|---|---|---|---|---|---|
-| 33 global campuses | 29/33 (text often modeled) | 33/33 headline capex (scope varies) | 33/33 text | 0/33 structured | 0/33 | 0/33 | 0/33 structured |
+| 33 global campuses | 33/33 `gc` field (text, often modeled) | 33/33 headline capex (`inv`, scope varies) | 33/33 text | 0/33 structured (`origin` is only a pointer to the land record) | 0/33 structured | 0/33 | 33/33 narrative `legal` (avg 423 chars, 144–720) |
 | NJ-10 projects | 2/10 in dossier; +named builders in research for QTS/DataOne/IronMtn/DigitalRealty | 2/10 in dossier; research adds priced lines for 6/10 | 6/10 detailed | 10/10 (Dec 2026 sprint) | 3/10 named (Highland, NEP partners, Ostergaard review) | 10/10 model documented | 10/10 (Vineland deep; others "none found") |
-| NJ-110 register | 0/110 | MW only 59/110 | 0/110 | 0/110 | 0/110 | 0/110 | 0/110 |
+| NJ-110 register | 25/110 (dossier-matched rows) | 0/110 disclosed cost (MW only on 59/110) | 0/110 structured | 25/110 (via dossier match) | 0/110 | 25/110 deep fields + narrative `opsNote` on 85/110 | 25/110 deep fields + narrative `opsNote` on 85/110 |
+
+All 33 campuses also carry `anchor` 33/33 and `cx` 33/33 (commissioning agent text = "undisclosed by name"); NJ-110 carries `researchStatus` 110/110 — 25 deep-researched, 35 operator-noted, 50 public-record noted, 0 register-only — with `cx` recorded as undisclosed for all 110.
 
 ## Key details a builder/analyst spots missing (prioritised)
 
 1. **Whose idea / sponsor** — now researched for NJ-10 (Onyx→CoreWeave; Ruga/NEP→DataOne;
    DuPont Fabros→QTS; IO→Iron Mountain; Switch&Data→Equinix; Digital Realty 2008 buy;
-   Brookfield/Cyxtera→Centersquare; Sentinel→CyrusOne). Missing for all 33 + 110.
+   Brookfield/Cyxtera→Centersquare). NJ-110: 25 dossiers-matched rows inherit origin; 85 carry
+   narrative public-record notes. Still missing as a structured field for the 33 campuses.
 2. **Anchor tenant contracts** — found for Vineland (Microsoft–Nebius $17.4B/5yr, to $19.4B).
    Missing elsewhere: who pre-leased what, at what $/kW, term.
 3. **Design team & delivery model** — named only where firms self-publish (Highland/
