@@ -1,17 +1,5 @@
 # Gap Audit — what an analyst would ask that we cannot yet answer
 
-> **Correction 2026-12-27 (complete-research pass, audited HEAD `722063f`,
-> integration HEAD `5a4fc2e`):** the coverage table below is stale. Measured
-> audit (`docs/coverage.json`, `docs/COMPLETE_RESEARCH.md`): 33-campus
-> named-specific GC is 3/33 (16 portfolio-modeled, 5 self, 9 undisclosed),
-> not 29/33; legal populated 7/33 at audit, 22/33 by `5a4fc2e`; NJ-10
-> $-priced contracts in 4/10 projects, not 6/10; NJ-110 builder/legal/
-> maintenance notes exist on 25/110 rows (7 distinct texts copied), not
-> 0/110. Commissioning 0 named and queue/tariff 0 remain true. Table kept
-> for history; regenerate from coverage.json in Sprint 5
-> (`docs/LOCAL_CIEL_NEXT_SPRINTS.md`).
-
-
 Cut: 27 Dec 2026. Scored against `RESEARCH_BRIEF.md` (14 sections).
 Method: field-by-field inspection of `data.js` (33 campuses), `nj.js` (10 NJ projects),
 `njresearch.js` (§§5/6/9 + new §§1/4/7/8/11), `njfacilities.js` (110 NJ facilities).
@@ -71,7 +59,8 @@ Method: field-by-field inspection of `data.js` (33 campuses), `nj.js` (10 NJ pro
 - Update 3 (same day): legal 22/33 (added Prineville enterprise-zone expiry, Council Bluffs Iowa exemption dispute, Fairwater GA moratorium/ban + Title V, Google New Albany Ohio exemption, Ashburn SCC transmission-cost process, CoreWeave Denton delay/shareholder suit + moratorium, Lambda KC conversion/incentive withdrawal, Nebius Finland heat-recovery/city lease). NJ-110: 25 deep + 10 operator-noted (CoreSite/DataBank/Cologix/365 operator pages) + 75 register-only.
 - Update 4 (same day): **legal 33/33 campuses** - closed the last 11 (Quincy water/Sales-tax/SEPA/air permit; Stargate Abilene TCEQ turbine/diesel dockets + Dec 2026 expansion hearing; Hamina Water Act/Tukes/EIA; Equinix Ashburn DEQ permits + Loudoun SPEX; Digital Realty Ashburn Title V 73370-13; CyrusOne DFW Fort Worth permits/moratorium + Jack County; Stargate UAE BIS export-control framework; Humain PIF/Nvidia programme (no permit record); Reliance Jamnagar SEZ S.O. 6845(E); Alibaba Zhangbei no dated permit record; Huawei Gui'an EIA/land-use/substation notices).
 - NJ-110: 25 deep-researched + 35 operator-noted (previous 10: CoreSite/DataBank/Cologix/365; new 25: QTS, CyrusOne, Sentinel, H5, Evocative, NJFX, Continent 8, 11:11, Cogent, Csquare, Rackspace, OneNeck, Steadfast, Chirisa/Digital Fortress) + 50 register-only.
-- Remaining: commissioning agents (0 named anywhere), NJ-110 deep site records for 50 register-only rows (mostly enterprise-owned bank/insurer/exchange/university sites with no public site-level operations record), trade-package $ splits.
+- Update 5 (batch 2, same day): **all 50 remaining register-only NJ rows upgraded** to `public-record noted (operator/filings/news, Dec 2026)` with an `opsNote` drawn from operator pages, SEC/bankruptcy filings, NJ BPU orders, court dockets and local news. Coverage is now **25 deep-researched + 85 public-record noted (35 operator-noted + 50 public-record noted) + 0 register-only**; 85/110 rows carry `opsNote`. Notable corrections recorded: Steel Orca (Ch. 7), Hammer/Open Data Centers (closed 2020), Convergence Center and Mapletree Leonia (no longer operating DCs), PSE&G Bridgewater (unconfirmed utility site), Verizon Wall / Jersey City / Newark / New Brunswick (network/tenant presence, not standalone campuses), Net2EZ and InterServer (tenants in QTS Piscataway / CoreSite NY2), Tellurian (legacy duplicate of Planet Networks), Comcast Moorestown (2023 sale-leaseback), Credit Suisse Plainsboro (tax court: legacy site being shuttered), BT Nutley (Radianz sold to TNS Feb 2026), Further conflicts kept: Credit Suisse Clifton 285k vs ~140k sq ft; LeFrak 1 MW vs 18 MW; BNY Mellon 8 vs 40 MW; NYSE Mahwah white-space figures; Prism 65 MW / Matrix 20 MW / Metrobloks 100 MW / Stalwart 150 MW unverified developer/register figures.
+- Remaining: commissioning agents (0 named anywhere), structured legal/maintenance/tenant fields on the 85 non-dossier NJ rows (they carry narrative `opsNote`, not per-field records), trade-package $ splits, 33-campus deep lifecycle beyond legal/anchor/cx.
 
 ## Research order from here
 

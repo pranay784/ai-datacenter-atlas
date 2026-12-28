@@ -91,8 +91,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Agile Data Sites opened an 8,000 sq ft colocation center at 865 Ridge Rd, Monmouth Junction/South Brunswick, in March 2016, with dual 13.2 kV PSE&G feeds, dual generators and UPS, N+1 CRACs and a second generator added September 2016. Baxtel now lists the site as decommissioned; DataBridge Sites is the renamed ESite Systems, which acquired Agile's Maryland and Pennsylvania data centers in 2019. Register status inactive; some third-party trackers still list the site as operating, so closure should be treated as reported, not operator-confirmed."
   },
   {
    "id": 2611,
@@ -113,8 +114,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "American Tower proposed a 4 MW, 15,895 sq ft single-story unmanned data storage facility at 114 Mantua Rd in the Mount Royal section of East Greenwich Township, on wooded land at its existing cell-tower site (about 6.2 acres, residentially zoned). The application drew a petition of more than 5,800 signatures and formal Sierra Club opposition; American Tower withdrew it on 9 June 2026, cancelling the hearing, and the township then adopted a data-center ban. Register status inactive; the site was never built."
   },
   {
    "id": 2688,
@@ -135,8 +137,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "telecom",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "The Wall Township row labelled Apollo is the Manasquan Cable Landing Station at 1941 State Route 34, built by Cable & Wireless USA for the Apollo transatlantic cable and now owned/operated by Vodafone. It terminates submarine line equipment, repeater power-feed equipment and onward backhaul; it is carrier/cable infrastructure, not a colocation campus. No public MW capacity is disclosed (OSM footprint about 25,800 sq ft); dcmap's operator label \"Apollo\" masks Vodafone as the operator."
   },
   {
    "id": 2634,
@@ -157,8 +160,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "enterprise",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "BNY Mellon's Somerset data center at 636 Pierce St is a single-story powered shell built in 2001, renovated 2003, with 108,336 sq ft gross and 61,990 sq ft raised floor on about 19.6 acres, used for BNY Mellon's own operations. Digital Realty bought the property in December 2013, contributed it to its Prudential joint venture in 2014, and sold it to BNY Mellon on 21 September 2021 for $81.5M (third-party property record). Ask the Grid cites 8 MW gross and N+1; another directory's 40 MW figure is unreconciled and likely a different basis. Utility: PSE&G."
   },
   {
    "id": 2685,
@@ -179,8 +183,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "BT Americas is the sole long-term tenant of the roughly 130,000 sq ft office/data center at 492 River Road, Nutley, renovated 2000 and updated 2009; the building has 13 telecom providers across two meet-me rooms and an expandable onsite substation. GI Partners bought the property in February 2018. The site was a core BT Radianz Compute location for capital-markets platforms, but BT's 2026 annual report says the sale of BT Radianz to Transaction Network Services closed on 1 February 2026, so current operator/occupancy needs re-verification. Capacity is not publicly stated."
   },
   {
    "id": 2648,
@@ -201,8 +206,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "enterprise",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Barclays' Piscataway data center at 40 Corporate Place South came with its September 2008 acquisition of Lehman Brothers' North American business; a bankruptcy court record valued the two New Jersey data centers (Piscataway and Cranford) at $330M of the $1.29B real-estate consideration. datacenter.fyi lists 8.1 MW facility power and 4.86 MW IT load on PSE&G, but these are third-party derived figures, not Barclays disclosures. Barclays publishes no square footage, capacity or operating details for the site."
   },
   {
    "id": 2665,
@@ -223,8 +229,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "enterprise",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Barclays Capital's Cranford data center at 27 Commerce Drive is a single-story building built in 2008 by Lehman Brothers in under nine months and acquired by Barclays with Lehman's North American business in September 2008. It is ENERGY STAR certified 2023-2026 (about 103,823 sq ft); a 2021 NJ BPU order awarded a $523,648.20 incentive toward a $4.18M chiller-replacement project. EPA ICIS-AIR lists it as operating, and a May 2024 formal enforcement action carried a $200 penalty. Barclays does not publish MW or critical-load figures."
   },
   {
    "id": 2621,
@@ -245,8 +252,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Blue Hill Data Services' New Jersey facility is at 3434 US Route 22, Branchburg, inside a 42,653 sq ft multi-tenant building on 6.53 acres; Blue Hill renewed a 7,642 sq ft lease there in April 2023. Operator lists 10,000+ sq ft, diverse 69 kV power feeds, UPS/generator redundancy, A/C and fire systems, carriers including Verizon Business/Core and Crown Castle, and 24/365 security with guard, video and motion sensors. It offers colocation, managed hosting and disaster recovery; no MW or rack count is published."
   },
   {
    "id": 2674,
@@ -267,8 +275,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "C I Host opened its Newark data center in 2005 at 535-541 Martin Luther King Jr Blvd, initially described as 10,000 sq ft with a private fiber link to the company's London facility for backup, geographic load balancing and content distribution. The site is listed as operating by third-party registries with a footprint around 3.3 MW, but C I Host publishes no current power, floor-area, redundancy or staffing data; C I Host's own website presence is sparse."
   },
   {
    "id": 2646,
@@ -473,8 +482,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Comcast's Moorestown facility at 650 Centerton Rd is a three-story, 74,240 sq ft building built in 2001 on 5.1 acres. The first floor is built out as a data center with a majority raised floor, 14 Liebert HVAC units, four Liebert battery systems and four Liebert power systems; it has also been identified as a Comcast Cybersecurity Operations Center. The building was marketed in November 2023 as a sale-leaseback with only an initial 12-month lease on the data-center space, so current occupancy is unconfirmed even though directories list it as operating."
   },
   {
    "id": 2617,
@@ -495,8 +505,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Comcast Cable's Clinton project converts the former TD Bank branch at 92 W. Main St, a 2,170 sq ft building on a 1.28-acre lot vacant for 8-10 years, into a data processing center. The Clinton Town Land Use Board approved the conversion in 2025; Comcast will remove the rear drive-thru. A witness told the board there would be minimal staffing and no employees working there every day. Register status planned; no power, cooling or capacity figures have been published."
   },
   {
    "id": 2661,
@@ -563,8 +574,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "other",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Convergence Centers' Whippany campus at 115 S Jefferson Rd (Hanover Township) is a 67-acre, 650,000 sq ft multi-tenant technology and office campus in five buildings with mission-critical infrastructure and move-in-ready space. The property listing is archived and the register row is inactive; no MW, current tenant or operating data-center status is published."
   },
   {
    "id": 2638,
@@ -585,8 +597,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Core Services Corp (an Oracle Platinum Partner) acquired the 50,000 sq ft building at 130 Belmont Drive, Somerset, in 2010 from a major Wall Street bank and opened it as a dual-path 2N data center; it announced the facility on 22 February 2010 and said it was fully operational in late December 2010. The building had previously served as the bank's alternative trading floor and disaster-recovery center. The site hosted Core Services' Oracle applications hosting, cloud managed services and DR services. Register lists 10 MW as an estimated figure; the operator did not publish a capacity figure."
   },
   {
    "id": 2698,
@@ -732,8 +745,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "enterprise",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Credit Suisse's legacy Plainsboro data center at 700 College Road East is listed inactive. Forest Electric built the facility with three 750 kVA UPS modules and a 1,750 kW 15 kV generator; a 2016 NJ BPU order approved a $2M incentive for three 250 kW Bloom Energy ES-5710 fuel cells (750 kW total) under a $9.7M lease financed through Bank of America. A June 2026 NJ Tax Court opinion names Trustees of Princeton University (UBS as successor to Credit Suisse) as tenant taxpayer and quotes the taxpayer calling it an obsolete, legacy center with little demand that is being shuttered in the future; conversion to office is described as prohibitively expensive."
   },
   {
    "id": 2684,
@@ -754,8 +768,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Credit Suisse's Clifton data center at 201 Main Ave was built by Russo Development on a former ADP site and opened in 2011; DCD reported it at 285,000 sq ft, while mapped-footprint datasets put the building near 140,000 sq ft (conflict stated, not averaged). DXC Technology acquired the data center from Credit Suisse in May 2019 and signed a 13-plus-year managed colocation agreement; Credit Suisse merged into UBS in 2023. The register row still carries the legacy Credit Suisse operator label, so DXC/UBS's current roles should be confirmed."
   },
   {
    "id": 2715,
@@ -1492,8 +1507,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Garden State Backup, part of Carroll-Net Inc., runs its Hackensack HQ at 905 Main St; the family-run New Jersey business has operated since 1994 and also runs a Weehawken site. The Hackensack facility was its first purpose-built data center, with generator-backed power, UPS connections for colocated servers, data-center-grade HVAC, firewalled colocation and remote-hands support for reboots, BIOS and OS work. The operator publishes no MW, rack count, carrier list or redundancy details."
   },
   {
    "id": 2623,
@@ -1514,8 +1530,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "enterprise",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Goldman Sachs' Bridgewater campus at 755/765 US Highway 202 comprises roughly 275,000-277,000 sq ft of data center space built for its own operations. Contractor JW Carrigan's portfolio describes the DC2 build as 22 UPS modules and seven 2.2 MW, 15 kV standby generators on 26 kV service, a figure not confirmed by Goldman. NJ BPU LEUP orders in 2015-2017 included Bridgewater chiller-plant optimization, cold-aisle containment and economizer work, and a 2022 order covered generator-enclosure heater controls. The 2026 local-press reference calls the Route 202 site a back-office operation in the former Olivetti facility; no operator capacity disclosure found."
   },
   {
    "id": 2668,
@@ -1536,8 +1553,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "enterprise",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Goldman Sachs' Carteret facility at 1300 Federal Blvd is an enterprise data center, not a marketed colocation site. NJ BPU LEUP orders (2015, 2016, 2017 and 2022) included Carteret chiller-plant optimization, VFD retrofits, economizer conversion, lighting and generator-enclosure controls across Goldman's Jersey City, Carteret and Bridgewater sites. Landmark's Argus lists 2.2 MW at Carteret as a third-party figure; Goldman publishes no capacity or staffing."
   },
   {
    "id": 2690,
@@ -1581,8 +1599,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "This row is the former Open Data Centers facility at 15 Corporate Place South, Suite 100, Piscataway. Hammer Technology Holdings acquired Open Data Centers in November 2018; its 2020 S-1 described a carrier-neutral 10,000 sq ft site with 2N+1 design, nine fiber providers and 26 resident carriers. Hammer shut the Piscataway data center on 1 May 2020, classified it as a discontinued operation and dissolved Open Data Centers LLC on 30 December 2020. It is not an operating data center today despite legacy directory listings."
   },
   {
    "id": 2616,
@@ -1603,8 +1622,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "hyperscale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Hexa Builders sought to build a roughly 1 million sq ft data center plus a 522,000 sq ft warehouse on about 161-172 acres at 3043 S Black Horse Pike, Monroe Township (Gloucester). After public opposition, Monroe adopted ordinances O:20-2026 and O:25-2026 on 22 April 2026 removing data centers from the Hexa redevelopment plan and banning them township-wide; the Planning Board found the amended application incomplete on 12 May 2026. Hexa and 3043 Williamstown Urban Renewal sued on 5 June 2026 seeking more than $300M; the case was removed to federal court (D.N.J. 1:26-cv-08284) and a Pinelands appeal is pending. Register status inactive; no tenant named."
   },
   {
    "id": 2680,
@@ -1625,8 +1645,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Inspired by Somerset Development (Ralph Zucker) filed a July 24, 2026 planning-board application for a 108,000 sq ft, 40 MW data center in an existing two-story building at 101 Crawfords Corner Rd on the Bell Works campus, Holmdel. The Township Committee introduced a data-center ban on July 21, 2026, adopted it August 11, and residents packed the November 24, 2026 committee meeting in opposition. Register status planned; approval and construction are not established and the project faces a municipal ban."
   },
   {
    "id": 2691,
@@ -1647,8 +1668,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "InterServer's New Jersey presence is in Secaucus at CoreSite NY2 / TEB 5, 2 Emerson Lane; InterServer sells VPS, dedicated servers and colocation from its New Jersey data centers there. The register pin matches the Secaucus cluster, but the company appears to lease space in CoreSite's carrier hotel rather than operate its own standalone building. Treat as a colocation customer/service presence at CoreSite NY2, not additive capacity."
   },
   {
    "id": 2662,
@@ -1697,8 +1719,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Lumen's Monmouth Junction 1 colocation site is at 4260 US Route 1 North, South Brunswick/Monmouth Junction: 35,734 sq ft total building, 1,412 sq ft built-out colocation, 25-ft ceilings, N+1 cooling, generator and battery backup, dry-pipe pre-action suppression, multi-layer security and cabinets/cages connected to Lumen IP transit, Ethernet, wavelengths and dark fiber. Lumen's 2025 colocation location sheet names Monmouth Junction among its New Jersey sites."
   },
   {
    "id": 2712,
@@ -1719,8 +1742,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "The register lists Lumen at 1 Evertrust Plaza, Jersey City, at 3 MW. Lumen's 2025 colocation location sheet names Newark, Weehawken and Monmouth Junction among its New Jersey colocation sites; third-party directories classify 1 Evertrust Plaza as a Level(3)/Lumen network site. Current retail colocation availability at Evertrust Plaza is not confirmed, so treat the 3 MW figure and colocation status as directory-reported rather than operator-confirmed."
   },
   {
    "id": 2679,
@@ -1741,8 +1765,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Lumen Newark occupies space (listed as the 9th floor) in the 165 Halsey Street carrier hotel, Newark; 165 Halsey is a 1.2M sq ft, 80+ MW carrier-neutral building with 60+ networks. Lumen's 2025 colocation location sheet names Newark among its New Jersey colocation sites, offering cabinets, cages and connectivity to Lumen IP transit, Ethernet, wavelengths and dark fiber. Lumen is a tenant/colocation provider inside the Tishman-owned building, not the building owner."
   },
   {
    "id": 2718,
@@ -1763,8 +1788,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Mapletree Industrial Trust owns 2 Christie Heights St, Leonia (67,000 sq ft lettable) and still lists it in its Data Centre portfolio as of the 2025/26 annual report. The building was a former Infocrossing data center later run by Ensono; Ensono's lease ran to June 2022, and Baxtel reports it is being repurposed as an adult day care center. The register marks it inactive. The REIT's portfolio classification appears to lag the operating use, so the property is best treated as a former data center."
   },
   {
    "id": 2681,
@@ -1785,8 +1811,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Matrix Development Group's RiverPark Tech Connection at 2 City Dock St, Newark, is proposed as an approximately 150,000 sq ft data center with up to 20 MW. Newark's Municipal Council adopted a one-year moratorium on data centers larger than 5,000 sq ft on 16 December 2026 (8-0, after a 9-0 first reading on 2 December); the city cannot accept or act on applications, permits, licenses, conditional uses, rezonings or certificates of occupancy during the pause. News reports said it was not immediately clear whether the moratorium would affect this proposal. Register status paused."
   },
   {
    "id": 2610,
@@ -1807,8 +1834,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "hyperscale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "The register lists Metrobloks' PHL-MB01 at 285 Swedesboro Road, Gibbstown (Greenwich Township, Gloucester County), at 100 MW and planned. The suedatacenters registry, reviewing public sources in October 2026, found only a single unverified source and could not establish power capacity, land, investment or announcement date, with no reception on record. Treat the 100 MW figure as unverified and the project as a single-source proposal."
   },
   {
    "id": 2670,
@@ -1829,8 +1857,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Nasdaq's primary US data center is in Equinix NY11 at 1400 Federal Blvd, Carteret: 91,418 sq ft of colocation space, N+1 power/UPS/generators with 30+ hours of fuel, N+2 cooling and on-site solar. Nasdaq broke ground on the 63,000 sq ft NY11-4 expansion in May 2022 (Carteret estimated $13.5M in tax revenue over 30 years), and a September 2026 Federal Register filing establishes liquid-cooled cabinet fees in NY11-5 for Q4 2026. Equinix, Nasdaq and AWS are partners in scaling the site for cloud infrastructure. Nasdaq is the anchor tenant, not the building owner."
   },
   {
    "id": 2701,
@@ -1897,8 +1926,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "NYSE Mahwah is the U.S. Liquidity Center (USLC) at 1700 MacArthur Blvd: 398,000 sq ft on 28 acres, housing NYSE markets since 2010. ICE's January 2026 technical specification describes a Tier 4 guided design with 2N or N+2 critical infrastructure, 28 MW total site electrical power, 48 hours of generator fuel and cooling-tower water at full load, armed security and 99.995% availability target. White space is listed as scalable to 20,000 sq ft at 150 W/sq ft (an older ICE profile said 100,000 sq ft at 15 W/sq ft; the figures are not reconciled). It offers customer colocation alongside ICE Global Network and third-party market services."
   },
   {
    "id": 2613,
@@ -1975,8 +2005,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Net2EZ (renamed Net Data Centers) leased 2.275 MW of critical load at DuPont Fabros' NJ1 data center, 101 Possumtown Road, Piscataway, in 2010 as its first New York/New Jersey data center. Net Data Centers filed Chapter 11 in February 2015 and sought to sell its East Coast data centers; DuPont Fabros sold the Piscataway campus to QTS in June 2016. QTS's Piscataway specification sheet lists Net2EZ as a network carrier at the site, so this row is best understood as a tenant/network presence within QTS Piscataway (not additive capacity), not a standalone operating facility today."
   },
   {
    "id": 2639,
@@ -2020,8 +2051,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "enterprise",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "The register row labelled PSE&G is the PSE&G Delivery Emergency Response Center near Park Avenue, Bridgewater/Bound Brook. Third-party registries carry it as a data center because OpenStreetMap added the building in August 2019 with a \"new utility facility (data center)\" changeset and a telecom=data_center tag; no PSE&G disclosure confirms a data center, capacity or project status. Register status planned, while directories call it active/operating; treat the site's identity as an emergency-response/utility facility whose data-center status is unconfirmed."
   },
   {
    "id": 2619,
@@ -2042,8 +2074,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Planet Networks' Newton data center at 4 Park Pl is a carrier-neutral colocation site in a 1929 former Sussex County records building restored in 2008, with new infrastructure dated to 2009 in directories; the company traces its first Newton purpose-built data center to 1999. It lists 1 MW full-build capacity, 0.3 MW live, 1,250 sq ft whitespace, a 300 kVA Kohler diesel generator, A+B N+1 UPS, redundant HVAC, 3-factor access, 24/7 security and dark fiber/10G-100G waves to New York metro data centers. Planet was founded in 1994 as Garden Networks, became Tellurian Networks, then Planet Networks."
   },
   {
    "id": 2624,
@@ -2064,8 +2097,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "institutional",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Princeton University's High-Performance Computing Research Center (HPCRC) is on its Forrestal campus at 151 Forrestal Rd, Plainsboro: a 47,000 sq ft, two-story building opened November 2011 (fully online February 2012), with a 12,000 sq ft data hall, 5 MW facility and up to 3 MW conditioned power. Princeton's research-computing page describes 1.8 MW in use with a project to reach 2.4 MW and room for 3.0 MW. It houses the TIGRESS research cluster and administrative systems, a 300-GPU Nvidia H100 cluster in 2024, three chillers, four air handlers and a 97,000-gallon pre-cooled water tank; Gensler designed it and Automated Logic supplied controls."
   },
   {
    "id": 2682,
@@ -2086,8 +2120,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Prism Capital Partners' ON3 campus: in July 2025 Clifton and Nutley approved redevelopment-plan changes allowing up to 1,074 apartments, about 90,000 sq ft of retail, a 150,000 sq ft R&D building and an 11-acre parcel at 275 Kingsland St, Nutley, slated for a major data center or other permitted use. The register lists 65 MW and planned, but Prism has not announced a data-center tenant, operator, capacity or construction start; the 11-acre site is approved for a data center or other permitted use, so the 65 MW figure is unverified."
   },
   {
    "id": 2635,
@@ -2251,8 +2286,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "other",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Russo Development's Carlstadt data center at 600 Commerce Blvd is a 249,640 sq ft building in Russo Corporate Park. Sources conflict on origin: Russo's own timeline dates its first Carlstadt data center to 1996 for JPMorgan Chase, while NJBiz/Baxtel say this building was built in 2008 (DCD notes the discrepancy). Russo's website and NJBiz both describe purpose-built space for JPMorgan Chase; in March 2026 Cresa arranged a full-building lease to an undisclosed tenant after continual upgrades. Russo also owns the adjoining 777 Central Blvd building occupied by 11:11 Systems."
   },
   {
    "id": 2625,
@@ -2296,8 +2332,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "hyperscale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "The register lists Stalwart Development's Earth Station-76 on Route 130, Logan Township, at 150 MW and paused. The suedatacenters registry's October 2026 review found the record rests on a single unverified source and could not establish power capacity, land, investment or announcement date, with no reception on record. Treat 150 MW, the project's status and even the site's active development as unverified; no primary filing or operator disclosure was found."
   },
   {
    "id": 2663,
@@ -2341,8 +2378,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Steel Orca announced a $650M, 300,000 sq ft data center at 565 Ridge Rd, South Brunswick, on the former Pfizer site in 2014, targeting 45 MW of grid power, 12,000 racks and a Villanova research lab. Steel Orca filed Chapter 7 bankruptcy in December 2015; DCD identifies the New Jersey site as its only facility and reports the company went bust. The register says inactive, while dcmap says operating; the bankruptcy record supports inactive/decommissioned, not operating."
   },
   {
    "id": 2620,
@@ -2363,8 +2401,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Tellurian is the former name of Planet Networks (Garden Networks, then Tellurian Networks, then Planet Networks). This Newton row duplicates the Planet Networks campus at 4 Park Pl (some directories also list 172 Spring St, an address not reconciled with the 4 Park Pl PeeringDB/operator record). Operator history dates the Newton data center to 1999, with later records listing new infrastructure in 2009. Treat this as a legacy-name duplicate of the Planet Networks facility, not separate capacity."
   },
   {
    "id": 2713,
@@ -2385,8 +2424,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "LeFrak's Newport Financial Center at 111 Town Square Place (also referenced as 111 Pavonia Ave), Jersey City, is a 15-story, 480,000 sq ft former warehouse converted in the late 1980s with data-center-grade power; LeFrak says it has eight times the power load of a typical office building. The register lists 1 MW, while third-party broker Inflect lists 18 MW with N+2 UPS and N+2 generators, an unreconciled conflict. It is tracked as an enterprise/colocation building, active in PeeringDB; LeFrak publishes no capacity or colocation specification."
   },
   {
    "id": 2676,
@@ -2407,8 +2447,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "wholesale",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Tishman Real Estate's 165 Halsey Street, Newark, is a 1.2 million sq ft, 14-floor former Bamberger's department store converted to a carrier hotel starting in 1996, with 80-82 MW total power, about 360,000 sq ft of active colocation, 1,650+ cabinets, six meet-me rooms, 60+ networks, no MRC cross-connect fees and SOC 1/2 compliance. Tenants/colocation providers include Morgan Stanley, Verizon, Equinix NY1, Lumen (9th floor), DataBank and Zayo. The register lists 80 MW; the operator says 23.5 MW was available at the time of its 2026 site-page update."
   },
   {
    "id": 2628,
@@ -2429,8 +2470,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Treetop Companies, through 1200 Route 22 LLC, considered a colocation data center on the Greymark redevelopment site, a 27.89-acre former office complex on eastbound Route 22 between Woodside Lane and Adamsville Road, Bridgewater. At an August 20, 2026 council meeting Treetop's development director said no formal application had been filed, the project would be smaller than hyperscale, use self-contained cooling and was discussing power with PSE&G. On October 15 the Township Council introduced an ordinance removing data centers from permitted uses in the Greymark plan; litigation followed. Register status paused."
   },
   {
    "id": 2703,
@@ -2451,8 +2493,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "The register lists a Verizon site in Wall Township as an operational data center with no capacity figure. Public records and Verizon's own pages do not identify a colocation or data-center product at this location; Verizon's New Jersey enterprise/network data-center footprint is documented more clearly at Branchburg (145 Chubb Way), Freehold (999 W Main St), Newark (165 Halsey St) and New Brunswick (wireline network building). Treat the Wall row as an unverified network/enterprise site with site-level details undisclosed."
   },
   {
    "id": 2664,
@@ -2473,8 +2516,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "enterprise",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Verizon's Freehold data center is at 999 W Main St on a roughly 59-acre parcel owned by New Jersey Bell Telephone Co, with a mapped building footprint around 97,000 sq ft. AECOM Tishman served as construction manager for conversion of 5,000 sq ft of administrative office space into a data center for Verizon. Utility: JCP&L; register status operational. Capacity, redundancy and current staffing are not publicly disclosed; this is an enterprise/network facility."
   },
   {
    "id": 2657,
@@ -2495,8 +2539,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "other",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "The register lists Verizon's New Brunswick site as \"Verizon Wireline Network Building\"; dcmap likewise classifies it as a Verizon wireline network building, not a colocation facility. No operator specifications, capacity or staffing are published. Treat it as network/central-office infrastructure rather than a commercial data center."
   },
   {
    "id": 2622,
@@ -2517,8 +2562,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "other",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Verizon's Branchburg NEC data center is listed at 145 Chubb Way (some profiles say 131-141 Industrial Parkway), Branchburg; USGBC records a LEED v4 O+M: Data Centers Gold certification, 252,966 sq ft, on 12 November 2021. Baxtel reports offices, a technical block, fenced generator yard and cooling units, and notes a 2017 state settlement over generator testing covering at least 13 emergency generators. Utility: JCP&L. Coordinate sets differ between the register pin and the Chubb Way/Industrial Parkway profiles, so exact site identity should be treated as approximate; capacity is undisclosed."
   },
   {
    "id": 2714,
@@ -2539,8 +2585,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "The register lists Verizon in Jersey City at coordinates matching 111 Town Square Place, the LeFrak-owned Newport building (zipdatamaps also labels a Verizon colocation entry at 111 Town Square Place). No Verizon facility page, capacity, floor or role is published; it is likely a tenant/network node inside the multi-tenant building rather than a standalone Verizon data center. Treat as unverified/non-additive."
   },
   {
    "id": 2678,
@@ -2561,8 +2608,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colocation",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "The register's Verizon Newark site matches 165 Halsey Street; tenant lists show Verizon occupying the 3rd floor of that carrier hotel. datacenter.fyi attributes 3.775 MW facility power and 2.265 MW IT load to Verizon Business Global LLC at 165 Halsey St on PSE&G, but that record relies on third-party/derived data and is not confirmed by Verizon. Treat as a tenant/network data-center presence inside the Tishman-owned carrier hotel, not a standalone building."
   },
   {
    "id": 2704,
@@ -2583,8 +2631,9 @@ window.NJ_FACILITIES = {
    "additive": true,
    "tier": "colo",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "Whitelabel IT Solutions operates an 18,000 sq ft colocation data center at 150 Atlantic St, Hackensack: 4,000 kW (4 MW) utility capacity from multiple PSE&G substations, redundant Liebert UPS/PDU distribution, N+1 generators, N+5 Liebert cooling, 600 gallons of on-site generator fuel plus refueling contracts, 200 lb/sq ft floor loading, roof rights, and a site outside the 500-year flood plain. PeeringDB lists 3 networks and 1 internet exchange, with Zayo, GTT and Cogent named carriers. Security includes 24/7 video and biometric key-card access."
   },
   {
    "id": 2649,
@@ -2605,8 +2654,9 @@ window.NJ_FACILITIES = {
    "additive": false,
    "tier": "other",
    "srcTier": "primary-register (dcmap.us)",
-   "researchStatus": "register-only — no primary-source deep record",
-   "cx": "Undisclosed by name in current research."
+   "researchStatus": "public-record noted (operator/filings/news, Dec 2026)",
+   "cx": "Undisclosed by name in current research.",
+   "opsNote": "This row is the Jersey-Sandford redevelopment proposal at about 100 Jersey Ave, New Brunswick, within a 22-acre tract along Jersey Avenue between Sandford Street and Mitchell/Railroad avenues. A 27,000 sq ft data center was included in the redevelopment plan, with the developer/operator undisclosed; isadatacentercoming reports the underlying parcels are controlled by Florida-based Amzak Capital Management. On 18 February 2026 the City Council voted 5-0 to amend the plan to remove data centers and require a public park; the plan now calls for about 660 apartments, commercial space and a 4-acre park."
   }
  ]
 };
